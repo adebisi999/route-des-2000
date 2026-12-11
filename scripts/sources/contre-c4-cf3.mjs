@@ -1,0 +1,62 @@
+export default {
+  id: 'contre-c4-cf3',
+  nom: 'Contre 1.c4 et 1.Cf3',
+  couleur: 'noirs',
+  description: 'Contre l’Anglaise et l’ouverture Réti : des réponses simples au centre.',
+  notes: {
+    c4: 'Partie anglaise : les Blancs prennent la case d5 depuis le côté.',
+    'c4 e5': 'On prend le centre comme contre 1.e4 : c’est une Sicilienne avec les couleurs inversées.',
+    'c4 e5 Nc3 Nf6': 'On développe et on surveille d5 et e4.',
+    'c4 e5 Nc3 Nf6 Nf3 Nc6': 'Les deux Cavaliers sont sortis : on défend e5 et on vise d4.',
+    'c4 e5 Nc3 Nf6 Nf3 Nc6 g3 d5':
+      'On frappe au centre comme dans une Sicilienne inversée.',
+    Nf3: 'Ouverture Réti : les Blancs attendent pour choisir leur plan.',
+    'Nf3 d5': 'On prend le centre avec le pion d5.',
+    'Nf3 d5 c4': 'Les Blancs attaquent d5 depuis le côté.',
+    'Nf3 d5 c4 e6': 'On tient d5 avec le pion e6, comme dans le Gambit Dame refusé.',
+  },
+  chapitres: [
+    {
+      id: 'c4',
+      nom: '1.c4 e5 : l’Anglaise',
+      description: 'On joue e5 et on développe les Cavaliers.',
+      base: 'c4 e5',
+      ensuite: {
+        placement: 'Cavaliers c6 et f6, pion d5 si possible, Fou en c5, b4 ou e7, petit roque.',
+        plan: 'Prendre le centre avec d5, puis contrôler d4 avec nos pièces.',
+        piege: 'Le Fou blanc en g2 vise b7 et la grande diagonale : ne pas laisser de pièce sans défense dessus.',
+      },
+      lignes: [
+        { nom: '2.Cc3 Cf6 3.Cf3 Cc6 4.g3', coups: 'Nc3 Nf6 Nf3 Nc6 g3 d5 cxd5 Nxd5 Bg2 Nb6 O-O Be7 a3 O-O b4 Be6 Rb1 f6 d3 a5' },
+        { nom: '2.Cc3 Cf6 3.Cf3 Cc6 4.e3', coups: 'Nc3 Nf6 Nf3 Nc6 e3 Bb4 Qc2 Bxc3 Qxc3 Qe7 a3 d5 d4 exd4 Nxd4 Nxd4 Qxd4 c5 Qh4 dxc4' },
+        { nom: '2.Cc3 Cf6 3.Cf3 Cc6 4.d3', coups: 'Nc3 Nf6 Nf3 Nc6 d3 d5 cxd5 Nxd5 g3 Be7 Bg2 Nb6 O-O O-O Be3 Be6 Rc1 f5 a3 Kh8' },
+        { nom: '2.Cc3 Cf6 3.Cf3 Cc6 4.a3', coups: 'Nc3 Nf6 Nf3 Nc6 a3 d5 cxd5 Nxd5 Qc2 Be7 e3 O-O Nxd5 Qxd5 Bd3 Kh8 b4 f5 Bb2 e4' },
+        { nom: '2.Cc3 Cf6 3.g3', coups: 'Nc3 Nf6 g3 Bb4 Bg2 O-O Nf3 Re8 O-O e4 Nd4 Nc6 Nc2 Bxc3 dxc3 h6 Ne3 d6 Qc2 a5' },
+        { nom: '2.Cc3 Cf6 3.e4', coups: 'Nc3 Nf6 e4 Bc5 g3 d6 h3 Nc6 Bg2 a6 d3 O-O Nge2 b5 O-O Rb8 b3 Nd4 Be3' },
+        { nom: '2.g3', coups: 'g3 Nf6 Bg2 d5 cxd5 Nxd5 Nc3 Nb6 Nf3 Nc6 O-O Be7 a3 O-O b4 Be6 Rb1 f6 d3 a5' },
+        { nom: '2.Cf3 e4', coups: 'Nf3 e4 Nd4 Nc6 e3 Nf6 Nc3 Bb4 Qb3 Nxd4 exd4 a5 a3 Bxc3 dxc3 a4 Qc2 O-O Be2 Re8' },
+      ],
+    },
+    {
+      id: 'cf3',
+      nom: '1.Cf3 d5 : la Réti',
+      description: 'On prend le centre avec d5. Contre c4, on tient avec e6.',
+      base: 'Nf3 d5',
+      ensuite: {
+        placement: 'Pions d5 et e6 (ou c6), Cavalier f6, Fou en e7 ou d6, petit roque.',
+        plan: 'Garder un centre solide, puis jouer c5 ou e5 pour prendre plus d’espace.',
+        piege: 'Contre le Fou en g2, la diagonale vers b7 compte : un pion en c6 la bloque.',
+      },
+      lignes: [
+        { nom: '2.g3', coups: 'g3 Nf6 Bg2 c6 O-O Bg4 d3 Nbd7 Nbd2 e5 e4 dxe4 dxe4 Bc5 h3 Bh5 Qe1 O-O Nc4 Re8' },
+        { nom: '2.c4 e6 3.g3', coups: 'c4 e6 g3 Nf6 Bg2 Be7 O-O O-O b3 c5 Bb2 Nc6 e3 b6 Nc3 Bb7 cxd5 Nxd5 Nxd5 Qxd5' },
+        { nom: '2.c4 e6 3.d4', coups: 'c4 e6 d4 Nf6 Nc3 Be7 Bg5 h6 Bh4 O-O e3 b6 Be2 Bb7 Bxf6 Bxf6 cxd5 exd5 b4 c6' },
+        { nom: '2.c4 e6 3.b3', coups: 'c4 e6 b3 Nf6 Bb2 Be7 g3 O-O Bg2 c5 O-O Nc6 e3 b6 Nc3 Bb7 cxd5 Nxd5 Nxd5 Qxd5' },
+        { nom: '2.c4 e6 3.e3', coups: 'c4 e6 e3 Nf6 b3 Be7 Bb2 O-O Nc3 c5 cxd5 exd5 d4 Nc6 Be2 Ne4 dxc5 Bf6 Rc1 Qa5' },
+        { nom: '2.d4', coups: 'd4 Nf6 c4 e6 Nc3 Be7 Bg5 h6 Bh4 O-O e3 b6 Be2 Bb7 Bxf6 Bxf6 cxd5 exd5 b4 c6' },
+        { nom: '2.e3', coups: 'e3 Nf6 c4 e6 b3 Be7 Bb2 O-O Nc3 c5 cxd5 exd5 d4 Nc6 Be2 Ne4 dxc5 Bf6 Rc1 Qa5' },
+        { nom: '2.b3', coups: 'b3 Nf6 Bb2 e6 e3 Be7 c4 O-O Nc3 c5 cxd5 exd5 d4 Nc6 Be2 Ne4 dxc5 Bf6 Rc1 Qa5' },
+      ],
+    },
+  ],
+};

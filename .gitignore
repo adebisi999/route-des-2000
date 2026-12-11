@@ -1,0 +1,9 @@
+# Livres de référence : sous droits, jamais dans le dépôt public
+docs/*.pdf
+node_modules/
+.DS_Store
+Thumbs.db
+
+# Outils de génération (gros fichiers, hors du site)
+outils/
+dist/

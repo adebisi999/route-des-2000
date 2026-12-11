@@ -1,0 +1,1512 @@
+{
+ "id": "evans",
+ "nom": "Gambit Évans",
+ "couleur": "blancs",
+ "description": "Dans l’italienne, le pion b4 est offert pour gagner du temps et ouvrir le jeu.",
+ "chapitres": [
+  {
+   "id": "accepte",
+   "nom": "Gambit accepté : 4…Fxb4 5.c3",
+   "description": "Les Noirs prennent le pion. On chasse le Fou avec c3 et on ouvre le centre avec d4.",
+   "lignes": [
+    {
+     "id": "accepte-1",
+     "nom": "5…Fa5 6.d4 d6",
+     "coups": [
+      {
+       "san": "e4",
+       "explication": "Le pion du Roi prend le centre. Il ouvre aussi la route à la Dame et au Fou de f1."
+      },
+      {
+       "san": "e5",
+       "explication": "Les Noirs répondent pareil : leur pion bloque le pion e4 et prend sa part du centre."
+      },
+      {
+       "san": "Nf3",
+       "explication": "Le Cavalier sort vers le centre et attaque tout de suite le pion e5."
+      },
+      {
+       "san": "Nc6",
+       "explication": "Le Cavalier protège le pion e5 en se développant : deux choses en un coup."
+      },
+      {
+       "san": "Bc4",
+       "explication": "Le Fou vise f7, la case la plus faible des Noirs : elle n’est protégée que par le Roi."
+      },
+      {
+       "san": "Bc5",
+       "explication": "Les Noirs copient l’idée : leur Fou vise f2, le point faible des Blancs."
+      },
+      {
+       "san": "b4",
+       "explication": "Le gambit Évans : on offre le pion b4. Si le Fou le prend, on jouera c3 avec gain de temps, puis d4."
+      },
+      {
+       "san": "Bxb4",
+       "explication": "Les Noirs acceptent : ils ont un pion de plus, mais leur Fou va devoir bouger encore."
+      },
+      {
+       "san": "c3",
+       "explication": "Le pion chasse le Fou et prépare d4. C’est tout le sens du gambit : gagner du temps."
+      },
+      {
+       "san": "Ba5",
+       "explication": "La retraite la plus jouée : le Fou garde un œil sur c3 et sur le Roi blanc."
+      },
+      {
+       "san": "d4",
+       "explication": "Le centre s’ouvre : nos pièces sortent plus vite que les pièces noires."
+      },
+      {
+       "san": "d6",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      },
+      {
+       "san": "Qb3",
+       "explication": "La Dame va sur une case plus active pour la suite."
+      },
+      {
+       "san": "Qd7",
+       "explication": "La Dame va sur une case plus active pour la suite."
+      },
+      {
+       "san": "O-O",
+       "explication": "Le Roi se met à l’abri et la Tour rejoint le jeu."
+      },
+      {
+       "san": "Bb6",
+       "explication": "Le Fou va sur une case plus active pour la suite."
+      },
+      {
+       "san": "Nbd2",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Na5",
+       "explication": "Attaque la Dame en b3, qui vaut plus que la pièce qui l’attaque."
+      },
+      {
+       "san": "Qc2",
+       "explication": "La Dame était attaquée : elle se met à l’abri en c2."
+      },
+      {
+       "san": "Ne7",
+       "explication": "Développement : une pièce de plus entre dans la partie. Le petit roque est maintenant possible."
+      },
+      {
+       "san": "dxe5",
+       "explication": "Prend le pion en e5 : c’est un échange, l’autre camp peut reprendre."
+      }
+     ],
+     "ensuite": {
+      "placement": "Roque, Dame en b3 pour viser f7, Fou c1 en a3 ou b2, Tour en d1 ou e1.",
+      "plan": "Le pion en moins se paie par l’attaque : ouvrir le centre et viser le Roi noir avant qu’il soit à l’abri.",
+      "piege": "La batterie Dame b3 + Fou c4 contre f7 gagne souvent du matériel si les Noirs roquent trop tard."
+     }
+    },
+    {
+     "id": "accepte-2",
+     "nom": "5…Fa5 6.d4 exd4",
+     "coups": [
+      {
+       "san": "e4",
+       "explication": "Le pion du Roi prend le centre. Il ouvre aussi la route à la Dame et au Fou de f1."
+      },
+      {
+       "san": "e5",
+       "explication": "Les Noirs répondent pareil : leur pion bloque le pion e4 et prend sa part du centre."
+      },
+      {
+       "san": "Nf3",
+       "explication": "Le Cavalier sort vers le centre et attaque tout de suite le pion e5."
+      },
+      {
+       "san": "Nc6",
+       "explication": "Le Cavalier protège le pion e5 en se développant : deux choses en un coup."
+      },
+      {
+       "san": "Bc4",
+       "explication": "Le Fou vise f7, la case la plus faible des Noirs : elle n’est protégée que par le Roi."
+      },
+      {
+       "san": "Bc5",
+       "explication": "Les Noirs copient l’idée : leur Fou vise f2, le point faible des Blancs."
+      },
+      {
+       "san": "b4",
+       "explication": "Le gambit Évans : on offre le pion b4. Si le Fou le prend, on jouera c3 avec gain de temps, puis d4."
+      },
+      {
+       "san": "Bxb4",
+       "explication": "Les Noirs acceptent : ils ont un pion de plus, mais leur Fou va devoir bouger encore."
+      },
+      {
+       "san": "c3",
+       "explication": "Le pion chasse le Fou et prépare d4. C’est tout le sens du gambit : gagner du temps."
+      },
+      {
+       "san": "Ba5",
+       "explication": "La retraite la plus jouée : le Fou garde un œil sur c3 et sur le Roi blanc."
+      },
+      {
+       "san": "d4",
+       "explication": "Le centre s’ouvre : nos pièces sortent plus vite que les pièces noires."
+      },
+      {
+       "san": "exd4",
+       "explication": "Prend le pion en d4 : c’est un échange, l’autre camp peut reprendre."
+      },
+      {
+       "san": "O-O",
+       "explication": "Le Roi se met à l’abri et la Tour rejoint le jeu."
+      },
+      {
+       "san": "Nge7",
+       "explication": "Développement : une pièce de plus entre dans la partie. Le petit roque est maintenant possible."
+      },
+      {
+       "san": "Ng5",
+       "explication": "Vise le pion f7, le point faible près du Roi."
+      },
+      {
+       "san": "d5",
+       "explication": "Le pion s’installe au centre et prend de l’espace. Attaque le Fou en c4, qui n’est pas défendu : il faut réagir."
+      },
+      {
+       "san": "exd5",
+       "explication": "Prend le pion en d5 : c’est un échange, l’autre camp peut reprendre. Attaque le Cavalier en c6, qui vaut plus que la pièce qui l’attaque."
+      },
+      {
+       "san": "Ne5",
+       "explication": "Le Cavalier était attaqué : il se met à l’abri en e5. Attaque le Fou en c4, qui n’est pas défendu : il faut réagir."
+      },
+      {
+       "san": "Qxd4",
+       "explication": "Prend le pion en d4, qui ne peut pas être repris. Attaque le Cavalier en e5, qui n’est pas défendu : il faut réagir. Protège le Fou en c4, qui était attaqué."
+      },
+      {
+       "san": "f6",
+       "explication": "Attaque le Cavalier en g5, qui vaut plus que la pièce qui l’attaque. Protège le Cavalier en e5, qui était attaqué."
+      },
+      {
+       "san": "Re1",
+       "explication": "La Tour prend la colonne e, où elle a le champ libre."
+      }
+     ],
+     "ensuite": {
+      "placement": "Roque, Dame en b3 pour viser f7, Fou c1 en a3 ou b2, Tour en d1 ou e1.",
+      "plan": "Le pion en moins se paie par l’attaque : ouvrir le centre et viser le Roi noir avant qu’il soit à l’abri.",
+      "piege": "La batterie Dame b3 + Fou c4 contre f7 gagne souvent du matériel si les Noirs roquent trop tard."
+     }
+    },
+    {
+     "id": "accepte-3",
+     "nom": "5…Fa5 6.d4 Fb6",
+     "coups": [
+      {
+       "san": "e4",
+       "explication": "Le pion du Roi prend le centre. Il ouvre aussi la route à la Dame et au Fou de f1."
+      },
+      {
+       "san": "e5",
+       "explication": "Les Noirs répondent pareil : leur pion bloque le pion e4 et prend sa part du centre."
+      },
+      {
+       "san": "Nf3",
+       "explication": "Le Cavalier sort vers le centre et attaque tout de suite le pion e5."
+      },
+      {
+       "san": "Nc6",
+       "explication": "Le Cavalier protège le pion e5 en se développant : deux choses en un coup."
+      },
+      {
+       "san": "Bc4",
+       "explication": "Le Fou vise f7, la case la plus faible des Noirs : elle n’est protégée que par le Roi."
+      },
+      {
+       "san": "Bc5",
+       "explication": "Les Noirs copient l’idée : leur Fou vise f2, le point faible des Blancs."
+      },
+      {
+       "san": "b4",
+       "explication": "Le gambit Évans : on offre le pion b4. Si le Fou le prend, on jouera c3 avec gain de temps, puis d4."
+      },
+      {
+       "san": "Bxb4",
+       "explication": "Les Noirs acceptent : ils ont un pion de plus, mais leur Fou va devoir bouger encore."
+      },
+      {
+       "san": "c3",
+       "explication": "Le pion chasse le Fou et prépare d4. C’est tout le sens du gambit : gagner du temps."
+      },
+      {
+       "san": "Ba5",
+       "explication": "La retraite la plus jouée : le Fou garde un œil sur c3 et sur le Roi blanc."
+      },
+      {
+       "san": "d4",
+       "explication": "Le centre s’ouvre : nos pièces sortent plus vite que les pièces noires."
+      },
+      {
+       "san": "Bb6",
+       "explication": "Le Fou va sur une case plus active pour la suite."
+      },
+      {
+       "san": "O-O",
+       "explication": "Le Roi se met à l’abri et la Tour rejoint le jeu."
+      },
+      {
+       "san": "d6",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      },
+      {
+       "san": "dxe5",
+       "explication": "Prend le pion en e5 : c’est un échange, l’autre camp peut reprendre."
+      },
+      {
+       "san": "dxe5",
+       "explication": "Prend le pion en e5 : c’est un échange, l’autre camp peut reprendre."
+      },
+      {
+       "san": "Qxd8+",
+       "explication": "Prend la Dame en d8 : c’est un échange, l’autre camp peut reprendre. Échec : le Roi adverse doit réagir tout de suite."
+      },
+      {
+       "san": "Nxd8",
+       "explication": "Prend la Dame en d8, qui ne peut pas être repris."
+      },
+      {
+       "san": "Nxe5",
+       "explication": "Prend le pion en e5, qui ne peut pas être repris. Vise le pion f7, le point faible près du Roi."
+      },
+      {
+       "san": "Be6",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      }
+     ],
+     "ensuite": {
+      "placement": "Roque, Dame en b3 pour viser f7, Fou c1 en a3 ou b2, Tour en d1 ou e1.",
+      "plan": "Le pion en moins se paie par l’attaque : ouvrir le centre et viser le Roi noir avant qu’il soit à l’abri.",
+      "piege": "La batterie Dame b3 + Fou c4 contre f7 gagne souvent du matériel si les Noirs roquent trop tard."
+     }
+    },
+    {
+     "id": "accepte-4",
+     "nom": "5…Fa5 6.d4 exd4 7.O-O Cf6",
+     "coups": [
+      {
+       "san": "e4",
+       "explication": "Le pion du Roi prend le centre. Il ouvre aussi la route à la Dame et au Fou de f1."
+      },
+      {
+       "san": "e5",
+       "explication": "Les Noirs répondent pareil : leur pion bloque le pion e4 et prend sa part du centre."
+      },
+      {
+       "san": "Nf3",
+       "explication": "Le Cavalier sort vers le centre et attaque tout de suite le pion e5."
+      },
+      {
+       "san": "Nc6",
+       "explication": "Le Cavalier protège le pion e5 en se développant : deux choses en un coup."
+      },
+      {
+       "san": "Bc4",
+       "explication": "Le Fou vise f7, la case la plus faible des Noirs : elle n’est protégée que par le Roi."
+      },
+      {
+       "san": "Bc5",
+       "explication": "Les Noirs copient l’idée : leur Fou vise f2, le point faible des Blancs."
+      },
+      {
+       "san": "b4",
+       "explication": "Le gambit Évans : on offre le pion b4. Si le Fou le prend, on jouera c3 avec gain de temps, puis d4."
+      },
+      {
+       "san": "Bxb4",
+       "explication": "Les Noirs acceptent : ils ont un pion de plus, mais leur Fou va devoir bouger encore."
+      },
+      {
+       "san": "c3",
+       "explication": "Le pion chasse le Fou et prépare d4. C’est tout le sens du gambit : gagner du temps."
+      },
+      {
+       "san": "Ba5",
+       "explication": "La retraite la plus jouée : le Fou garde un œil sur c3 et sur le Roi blanc."
+      },
+      {
+       "san": "d4",
+       "explication": "Le centre s’ouvre : nos pièces sortent plus vite que les pièces noires."
+      },
+      {
+       "san": "exd4",
+       "explication": "Prend le pion en d4 : c’est un échange, l’autre camp peut reprendre."
+      },
+      {
+       "san": "O-O",
+       "explication": "Le Roi se met à l’abri et la Tour rejoint le jeu."
+      },
+      {
+       "san": "Nf6",
+       "explication": "Développement : une pièce de plus entre dans la partie. Attaque le pion en e4, qui n’est pas défendu : il faut réagir. Le petit roque est maintenant possible."
+      },
+      {
+       "san": "Ba3",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "d6",
+       "explication": "Le petit roque est maintenant possible."
+      },
+      {
+       "san": "e5",
+       "explication": "Le pion s’installe au centre et prend de l’espace. Attaque le Cavalier en f6, qui vaut plus que la pièce qui l’attaque."
+      },
+      {
+       "san": "Ne4",
+       "explication": "Le Cavalier était attaqué : il se met à l’abri en e4. Vise le pion f2, le point faible près du Roi."
+      },
+      {
+       "san": "exd6",
+       "explication": "Prend le pion en d6 : c’est un échange, l’autre camp peut reprendre."
+      },
+      {
+       "san": "cxd6",
+       "explication": "Prend le pion en d6 : c’est un échange, l’autre camp peut reprendre."
+      },
+      {
+       "san": "Qe2",
+       "explication": "Attaque le Cavalier en e4, qui n’est pas défendu : il faut réagir."
+      }
+     ],
+     "ensuite": {
+      "placement": "Roque, Dame en b3 pour viser f7, Fou c1 en a3 ou b2, Tour en d1 ou e1.",
+      "plan": "Le pion en moins se paie par l’attaque : ouvrir le centre et viser le Roi noir avant qu’il soit à l’abri.",
+      "piege": "La batterie Dame b3 + Fou c4 contre f7 gagne souvent du matériel si les Noirs roquent trop tard."
+     }
+    },
+    {
+     "id": "accepte-5",
+     "nom": "5…Fe7 6.d4 Ca5",
+     "coups": [
+      {
+       "san": "e4",
+       "explication": "Le pion du Roi prend le centre. Il ouvre aussi la route à la Dame et au Fou de f1."
+      },
+      {
+       "san": "e5",
+       "explication": "Les Noirs répondent pareil : leur pion bloque le pion e4 et prend sa part du centre."
+      },
+      {
+       "san": "Nf3",
+       "explication": "Le Cavalier sort vers le centre et attaque tout de suite le pion e5."
+      },
+      {
+       "san": "Nc6",
+       "explication": "Le Cavalier protège le pion e5 en se développant : deux choses en un coup."
+      },
+      {
+       "san": "Bc4",
+       "explication": "Le Fou vise f7, la case la plus faible des Noirs : elle n’est protégée que par le Roi."
+      },
+      {
+       "san": "Bc5",
+       "explication": "Les Noirs copient l’idée : leur Fou vise f2, le point faible des Blancs."
+      },
+      {
+       "san": "b4",
+       "explication": "Le gambit Évans : on offre le pion b4. Si le Fou le prend, on jouera c3 avec gain de temps, puis d4."
+      },
+      {
+       "san": "Bxb4",
+       "explication": "Les Noirs acceptent : ils ont un pion de plus, mais leur Fou va devoir bouger encore."
+      },
+      {
+       "san": "c3",
+       "explication": "Le pion chasse le Fou et prépare d4. C’est tout le sens du gambit : gagner du temps."
+      },
+      {
+       "san": "Be7",
+       "explication": "Retraite solide (idée de Lasker) : le Fou défend le Roi noir."
+      },
+      {
+       "san": "d4",
+       "explication": "Le pion s’installe au centre et prend de l’espace."
+      },
+      {
+       "san": "Na5",
+       "explication": "Attaque le Fou en c4, qui n’est pas défendu : il faut réagir."
+      },
+      {
+       "san": "Be2",
+       "explication": "Le Fou était attaqué : il se met à l’abri en e2."
+      },
+      {
+       "san": "d6",
+       "explication": "Protège le pion en e5, qui était attaqué."
+      },
+      {
+       "san": "Qa4+",
+       "explication": "Échec : le Roi adverse doit réagir tout de suite. Attaque le Cavalier en a5, qui n’est pas défendu : il faut réagir."
+      },
+      {
+       "san": "c6",
+       "explication": "Protège le Cavalier en a5, qui était attaqué."
+      },
+      {
+       "san": "dxe5",
+       "explication": "Prend le pion en e5 : c’est un échange, l’autre camp peut reprendre."
+      },
+      {
+       "san": "dxe5",
+       "explication": "Prend le pion en e5 : c’est un échange, l’autre camp peut reprendre."
+      },
+      {
+       "san": "Nxe5",
+       "explication": "Prend le pion en e5, qui ne peut pas être repris. Vise le pion f7, le point faible près du Roi."
+      },
+      {
+       "san": "Nf6",
+       "explication": "Développement : une pièce de plus entre dans la partie. Le petit roque est maintenant possible."
+      },
+      {
+       "san": "O-O",
+       "explication": "Le Roi se met à l’abri et la Tour rejoint le jeu."
+      }
+     ],
+     "ensuite": {
+      "placement": "Roque, Dame en b3 pour viser f7, Fou c1 en a3 ou b2, Tour en d1 ou e1.",
+      "plan": "Le pion en moins se paie par l’attaque : ouvrir le centre et viser le Roi noir avant qu’il soit à l’abri.",
+      "piege": "La batterie Dame b3 + Fou c4 contre f7 gagne souvent du matériel si les Noirs roquent trop tard."
+     }
+    },
+    {
+     "id": "accepte-6",
+     "nom": "5…Fe7 6.d4 d6",
+     "coups": [
+      {
+       "san": "e4",
+       "explication": "Le pion du Roi prend le centre. Il ouvre aussi la route à la Dame et au Fou de f1."
+      },
+      {
+       "san": "e5",
+       "explication": "Les Noirs répondent pareil : leur pion bloque le pion e4 et prend sa part du centre."
+      },
+      {
+       "san": "Nf3",
+       "explication": "Le Cavalier sort vers le centre et attaque tout de suite le pion e5."
+      },
+      {
+       "san": "Nc6",
+       "explication": "Le Cavalier protège le pion e5 en se développant : deux choses en un coup."
+      },
+      {
+       "san": "Bc4",
+       "explication": "Le Fou vise f7, la case la plus faible des Noirs : elle n’est protégée que par le Roi."
+      },
+      {
+       "san": "Bc5",
+       "explication": "Les Noirs copient l’idée : leur Fou vise f2, le point faible des Blancs."
+      },
+      {
+       "san": "b4",
+       "explication": "Le gambit Évans : on offre le pion b4. Si le Fou le prend, on jouera c3 avec gain de temps, puis d4."
+      },
+      {
+       "san": "Bxb4",
+       "explication": "Les Noirs acceptent : ils ont un pion de plus, mais leur Fou va devoir bouger encore."
+      },
+      {
+       "san": "c3",
+       "explication": "Le pion chasse le Fou et prépare d4. C’est tout le sens du gambit : gagner du temps."
+      },
+      {
+       "san": "Be7",
+       "explication": "Retraite solide (idée de Lasker) : le Fou défend le Roi noir."
+      },
+      {
+       "san": "d4",
+       "explication": "Le pion s’installe au centre et prend de l’espace."
+      },
+      {
+       "san": "d6",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      },
+      {
+       "san": "Qb3",
+       "explication": "La Dame va sur une case plus active pour la suite."
+      },
+      {
+       "san": "Na5",
+       "explication": "Attaque la Dame en b3, qui vaut plus que la pièce qui l’attaque."
+      },
+      {
+       "san": "Bxf7+",
+       "explication": "Prend le pion en f7 : c’est un échange, l’autre camp peut reprendre. Échec : le Roi adverse doit réagir tout de suite."
+      },
+      {
+       "san": "Kf8",
+       "explication": "Le Roi va sur une case plus active pour la suite."
+      },
+      {
+       "san": "Qa4",
+       "explication": "La Dame était attaquée : elle se met à l’abri en a4. Attaque le Cavalier en a5, qui n’est pas défendu : il faut réagir."
+      },
+      {
+       "san": "Kxf7",
+       "explication": "Prend le Fou en f7, qui ne peut pas être repris."
+      },
+      {
+       "san": "Qxa5",
+       "explication": "Prend le Cavalier en a5, qui ne peut pas être repris."
+      },
+      {
+       "san": "exd4",
+       "explication": "Prend le pion en d4 : c’est un échange, l’autre camp peut reprendre."
+      },
+      {
+       "san": "cxd4",
+       "explication": "Prend le pion en d4, qui ne peut pas être repris."
+      }
+     ],
+     "ensuite": {
+      "placement": "Roque, Dame en b3 pour viser f7, Fou c1 en a3 ou b2, Tour en d1 ou e1.",
+      "plan": "Le pion en moins se paie par l’attaque : ouvrir le centre et viser le Roi noir avant qu’il soit à l’abri.",
+      "piege": "La batterie Dame b3 + Fou c4 contre f7 gagne souvent du matériel si les Noirs roquent trop tard."
+     }
+    },
+    {
+     "id": "accepte-7",
+     "nom": "5…Fc5",
+     "coups": [
+      {
+       "san": "e4",
+       "explication": "Le pion du Roi prend le centre. Il ouvre aussi la route à la Dame et au Fou de f1."
+      },
+      {
+       "san": "e5",
+       "explication": "Les Noirs répondent pareil : leur pion bloque le pion e4 et prend sa part du centre."
+      },
+      {
+       "san": "Nf3",
+       "explication": "Le Cavalier sort vers le centre et attaque tout de suite le pion e5."
+      },
+      {
+       "san": "Nc6",
+       "explication": "Le Cavalier protège le pion e5 en se développant : deux choses en un coup."
+      },
+      {
+       "san": "Bc4",
+       "explication": "Le Fou vise f7, la case la plus faible des Noirs : elle n’est protégée que par le Roi."
+      },
+      {
+       "san": "Bc5",
+       "explication": "Les Noirs copient l’idée : leur Fou vise f2, le point faible des Blancs."
+      },
+      {
+       "san": "b4",
+       "explication": "Le gambit Évans : on offre le pion b4. Si le Fou le prend, on jouera c3 avec gain de temps, puis d4."
+      },
+      {
+       "san": "Bxb4",
+       "explication": "Les Noirs acceptent : ils ont un pion de plus, mais leur Fou va devoir bouger encore."
+      },
+      {
+       "san": "c3",
+       "explication": "Le pion chasse le Fou et prépare d4. C’est tout le sens du gambit : gagner du temps."
+      },
+      {
+       "san": "Bc5",
+       "explication": "Le Fou était attaqué : il se met à l’abri en c5. Vise le pion f2, le point faible près du Roi."
+      },
+      {
+       "san": "d4",
+       "explication": "Le pion s’installe au centre et prend de l’espace. Attaque le Fou en c5, qui n’est pas défendu : il faut réagir."
+      },
+      {
+       "san": "exd4",
+       "explication": "Prend le pion en d4 : c’est un échange, l’autre camp peut reprendre."
+      },
+      {
+       "san": "O-O",
+       "explication": "Le Roi se met à l’abri et la Tour rejoint le jeu."
+      },
+      {
+       "san": "d6",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      },
+      {
+       "san": "cxd4",
+       "explication": "Prend le pion en d4 : c’est un échange, l’autre camp peut reprendre. Attaque le Fou en c5, qui vaut plus que la pièce qui l’attaque."
+      },
+      {
+       "san": "Bb6",
+       "explication": "Le Fou était attaqué : il se met à l’abri en b6."
+      },
+      {
+       "san": "Nc3",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Na5",
+       "explication": "Attaque le Fou en c4, qui n’est pas défendu : il faut réagir."
+      },
+      {
+       "san": "Bd3",
+       "explication": "Le Fou était attaqué : il se met à l’abri en d3."
+      },
+      {
+       "san": "Ne7",
+       "explication": "Développement : une pièce de plus entre dans la partie. Le petit roque est maintenant possible."
+      },
+      {
+       "san": "h3",
+       "explication": "Le pion h3 enlève la case g4 au Fou et au Cavalier adverses."
+      }
+     ],
+     "ensuite": {
+      "placement": "Roque, Dame en b3 pour viser f7, Fou c1 en a3 ou b2, Tour en d1 ou e1.",
+      "plan": "Le pion en moins se paie par l’attaque : ouvrir le centre et viser le Roi noir avant qu’il soit à l’abri.",
+      "piege": "La batterie Dame b3 + Fou c4 contre f7 gagne souvent du matériel si les Noirs roquent trop tard."
+     }
+    },
+    {
+     "id": "accepte-8",
+     "nom": "5…Fd6",
+     "coups": [
+      {
+       "san": "e4",
+       "explication": "Le pion du Roi prend le centre. Il ouvre aussi la route à la Dame et au Fou de f1."
+      },
+      {
+       "san": "e5",
+       "explication": "Les Noirs répondent pareil : leur pion bloque le pion e4 et prend sa part du centre."
+      },
+      {
+       "san": "Nf3",
+       "explication": "Le Cavalier sort vers le centre et attaque tout de suite le pion e5."
+      },
+      {
+       "san": "Nc6",
+       "explication": "Le Cavalier protège le pion e5 en se développant : deux choses en un coup."
+      },
+      {
+       "san": "Bc4",
+       "explication": "Le Fou vise f7, la case la plus faible des Noirs : elle n’est protégée que par le Roi."
+      },
+      {
+       "san": "Bc5",
+       "explication": "Les Noirs copient l’idée : leur Fou vise f2, le point faible des Blancs."
+      },
+      {
+       "san": "b4",
+       "explication": "Le gambit Évans : on offre le pion b4. Si le Fou le prend, on jouera c3 avec gain de temps, puis d4."
+      },
+      {
+       "san": "Bxb4",
+       "explication": "Les Noirs acceptent : ils ont un pion de plus, mais leur Fou va devoir bouger encore."
+      },
+      {
+       "san": "c3",
+       "explication": "Le pion chasse le Fou et prépare d4. C’est tout le sens du gambit : gagner du temps."
+      },
+      {
+       "san": "Bd6",
+       "explication": "Le Fou était attaqué : il se met à l’abri en d6."
+      },
+      {
+       "san": "d4",
+       "explication": "Le pion s’installe au centre et prend de l’espace."
+      },
+      {
+       "san": "Nf6",
+       "explication": "Développement : une pièce de plus entre dans la partie. Attaque le pion en e4, qui n’est pas défendu : il faut réagir. Le petit roque est maintenant possible."
+      },
+      {
+       "san": "O-O",
+       "explication": "Le Roi se met à l’abri et la Tour rejoint le jeu."
+      },
+      {
+       "san": "O-O",
+       "explication": "Le Roi se met à l’abri et la Tour rejoint le jeu."
+      },
+      {
+       "san": "Re1",
+       "explication": "Protège le pion en e4, qui était attaqué."
+      },
+      {
+       "san": "h6",
+       "explication": "Le pion h6 enlève la case g5 au Fou et au Cavalier adverses."
+      },
+      {
+       "san": "Nbd2",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Re8",
+       "explication": "La Tour va sur une case plus active pour la suite."
+      },
+      {
+       "san": "Qb3",
+       "explication": "La Dame va sur une case plus active pour la suite."
+      },
+      {
+       "san": "Qe7",
+       "explication": "La Dame va sur une case plus active pour la suite."
+      },
+      {
+       "san": "Bd3",
+       "explication": "Le Fou va sur une case plus active pour la suite."
+      }
+     ],
+     "ensuite": {
+      "placement": "Roque, Dame en b3 pour viser f7, Fou c1 en a3 ou b2, Tour en d1 ou e1.",
+      "plan": "Le pion en moins se paie par l’attaque : ouvrir le centre et viser le Roi noir avant qu’il soit à l’abri.",
+      "piege": "La batterie Dame b3 + Fou c4 contre f7 gagne souvent du matériel si les Noirs roquent trop tard."
+     }
+    }
+   ]
+  },
+  {
+   "id": "refuse",
+   "nom": "Gambit refusé et défenses moins jouées",
+   "description": "Les Noirs refusent le pion avec 4…Fb6, ou l’acceptent avec une suite moins connue.",
+   "lignes": [
+    {
+     "id": "refuse-1",
+     "nom": "4…Fb6 5.a4 a6",
+     "coups": [
+      {
+       "san": "e4",
+       "explication": "Le pion du Roi prend le centre. Il ouvre aussi la route à la Dame et au Fou de f1."
+      },
+      {
+       "san": "e5",
+       "explication": "Les Noirs répondent pareil : leur pion bloque le pion e4 et prend sa part du centre."
+      },
+      {
+       "san": "Nf3",
+       "explication": "Le Cavalier sort vers le centre et attaque tout de suite le pion e5."
+      },
+      {
+       "san": "Nc6",
+       "explication": "Le Cavalier protège le pion e5 en se développant : deux choses en un coup."
+      },
+      {
+       "san": "Bc4",
+       "explication": "Le Fou vise f7, la case la plus faible des Noirs : elle n’est protégée que par le Roi."
+      },
+      {
+       "san": "Bc5",
+       "explication": "Les Noirs copient l’idée : leur Fou vise f2, le point faible des Blancs."
+      },
+      {
+       "san": "b4",
+       "explication": "Le gambit Évans : on offre le pion b4. Si le Fou le prend, on jouera c3 avec gain de temps, puis d4."
+      },
+      {
+       "san": "Bb6",
+       "explication": "Gambit refusé : les Noirs ne prennent pas et gardent leur Fou sur la belle diagonale."
+      },
+      {
+       "san": "a4",
+       "explication": "On menace a5 pour enfermer le Fou noir : les Noirs doivent réagir."
+      },
+      {
+       "san": "a6",
+       "explication": "Le pion a6 enlève la case b5 au Fou et au Cavalier adverses."
+      },
+      {
+       "san": "Nc3",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Nf6",
+       "explication": "Développement : une pièce de plus entre dans la partie. Le petit roque est maintenant possible."
+      },
+      {
+       "san": "Nd5",
+       "explication": "Protège le pion en b4, qui était attaqué."
+      },
+      {
+       "san": "Nxd5",
+       "explication": "Prend le Cavalier en d5 : c’est un échange, l’autre camp peut reprendre. Attaque le pion en b4, qui n’est pas défendu : il faut réagir."
+      },
+      {
+       "san": "exd5",
+       "explication": "Prend le Cavalier en d5, qui ne peut pas être repris. Attaque le Cavalier en c6, qui vaut plus que la pièce qui l’attaque."
+      },
+      {
+       "san": "Nd4",
+       "explication": "Le Cavalier était attaqué : il se met à l’abri en d4."
+      },
+      {
+       "san": "a5",
+       "explication": "Attaque le Fou en b6, qui vaut plus que la pièce qui l’attaque."
+      },
+      {
+       "san": "Ba7",
+       "explication": "Le Fou était attaqué : il se met à l’abri en a7."
+      },
+      {
+       "san": "d6",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      },
+      {
+       "san": "cxd6",
+       "explication": "Prend le pion en d6, qui ne peut pas être repris. Protège le pion en e5, qui était attaqué."
+      }
+     ],
+     "ensuite": {
+      "placement": "Petit roque, pions c3 et d4 si possible, Cavalier b1 en d2 ou c3.",
+      "plan": "On a gagné de l’espace à l’aile dame : en profiter avec a4-a5, et garder l’œil sur f7.",
+      "piege": "Si le Fou b6 reste sans case, a4-a5 peut le capturer."
+     }
+    },
+    {
+     "id": "refuse-2",
+     "nom": "4…Fb6 5.a4 a5",
+     "coups": [
+      {
+       "san": "e4",
+       "explication": "Le pion du Roi prend le centre. Il ouvre aussi la route à la Dame et au Fou de f1."
+      },
+      {
+       "san": "e5",
+       "explication": "Les Noirs répondent pareil : leur pion bloque le pion e4 et prend sa part du centre."
+      },
+      {
+       "san": "Nf3",
+       "explication": "Le Cavalier sort vers le centre et attaque tout de suite le pion e5."
+      },
+      {
+       "san": "Nc6",
+       "explication": "Le Cavalier protège le pion e5 en se développant : deux choses en un coup."
+      },
+      {
+       "san": "Bc4",
+       "explication": "Le Fou vise f7, la case la plus faible des Noirs : elle n’est protégée que par le Roi."
+      },
+      {
+       "san": "Bc5",
+       "explication": "Les Noirs copient l’idée : leur Fou vise f2, le point faible des Blancs."
+      },
+      {
+       "san": "b4",
+       "explication": "Le gambit Évans : on offre le pion b4. Si le Fou le prend, on jouera c3 avec gain de temps, puis d4."
+      },
+      {
+       "san": "Bb6",
+       "explication": "Gambit refusé : les Noirs ne prennent pas et gardent leur Fou sur la belle diagonale."
+      },
+      {
+       "san": "a4",
+       "explication": "On menace a5 pour enfermer le Fou noir : les Noirs doivent réagir."
+      },
+      {
+       "san": "a5",
+       "explication": "Attaque le pion en b4, qui n’est pas défendu : il faut réagir."
+      },
+      {
+       "san": "b5",
+       "explication": "Attaque le Cavalier en c6, qui vaut plus que la pièce qui l’attaque."
+      },
+      {
+       "san": "Nd4",
+       "explication": "Le Cavalier était attaqué : il se met à l’abri en d4."
+      },
+      {
+       "san": "Nxd4",
+       "explication": "Prend le Cavalier en d4 : c’est un échange, l’autre camp peut reprendre."
+      },
+      {
+       "san": "Bxd4",
+       "explication": "Prend le Cavalier en d4, qui ne peut pas être repris. Attaque la Tour en a1, qui n’est pas défendue : il faut réagir. Vise le pion f2, le point faible près du Roi."
+      },
+      {
+       "san": "c3",
+       "explication": "Attaque le Fou en d4, qui vaut plus que la pièce qui l’attaque."
+      },
+      {
+       "san": "Bb6",
+       "explication": "Le Fou était attaqué : il se met à l’abri en b6."
+      },
+      {
+       "san": "d4",
+       "explication": "Le pion s’installe au centre et prend de l’espace. Attaque le pion en e5, qui n’est pas défendu : il faut réagir."
+      },
+      {
+       "san": "Qe7",
+       "explication": "Protège le pion en e5, qui était attaqué."
+      },
+      {
+       "san": "O-O",
+       "explication": "Le Roi se met à l’abri et la Tour rejoint le jeu."
+      },
+      {
+       "san": "Nf6",
+       "explication": "Développement : une pièce de plus entre dans la partie. Attaque le pion en e4, qui n’est pas défendu : il faut réagir. Le petit roque est maintenant possible."
+      }
+     ],
+     "ensuite": {
+      "placement": "Petit roque, pions c3 et d4 si possible, Cavalier b1 en d2 ou c3.",
+      "plan": "On a gagné de l’espace à l’aile dame : en profiter avec a4-a5, et garder l’œil sur f7.",
+      "piege": "Si le Fou b6 reste sans case, a4-a5 peut le capturer."
+     }
+    },
+    {
+     "id": "refuse-3",
+     "nom": "4…Fb6 5.a4 a6 6.Cc3 d6",
+     "coups": [
+      {
+       "san": "e4",
+       "explication": "Le pion du Roi prend le centre. Il ouvre aussi la route à la Dame et au Fou de f1."
+      },
+      {
+       "san": "e5",
+       "explication": "Les Noirs répondent pareil : leur pion bloque le pion e4 et prend sa part du centre."
+      },
+      {
+       "san": "Nf3",
+       "explication": "Le Cavalier sort vers le centre et attaque tout de suite le pion e5."
+      },
+      {
+       "san": "Nc6",
+       "explication": "Le Cavalier protège le pion e5 en se développant : deux choses en un coup."
+      },
+      {
+       "san": "Bc4",
+       "explication": "Le Fou vise f7, la case la plus faible des Noirs : elle n’est protégée que par le Roi."
+      },
+      {
+       "san": "Bc5",
+       "explication": "Les Noirs copient l’idée : leur Fou vise f2, le point faible des Blancs."
+      },
+      {
+       "san": "b4",
+       "explication": "Le gambit Évans : on offre le pion b4. Si le Fou le prend, on jouera c3 avec gain de temps, puis d4."
+      },
+      {
+       "san": "Bb6",
+       "explication": "Gambit refusé : les Noirs ne prennent pas et gardent leur Fou sur la belle diagonale."
+      },
+      {
+       "san": "a4",
+       "explication": "On menace a5 pour enfermer le Fou noir : les Noirs doivent réagir."
+      },
+      {
+       "san": "a6",
+       "explication": "Le pion a6 enlève la case b5 au Fou et au Cavalier adverses."
+      },
+      {
+       "san": "Nc3",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "d6",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      },
+      {
+       "san": "Nd5",
+       "explication": "Protège le pion en b4, qui était attaqué."
+      },
+      {
+       "san": "Ba7",
+       "explication": "Le Fou va sur une case plus active pour la suite."
+      },
+      {
+       "san": "d3",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      },
+      {
+       "san": "h6",
+       "explication": "Le pion h6 enlève la case g5 au Fou et au Cavalier adverses."
+      },
+      {
+       "san": "c3",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      },
+      {
+       "san": "Nf6",
+       "explication": "Développement : une pièce de plus entre dans la partie. Le petit roque est maintenant possible."
+      },
+      {
+       "san": "O-O",
+       "explication": "Le Roi se met à l’abri et la Tour rejoint le jeu."
+      },
+      {
+       "san": "O-O",
+       "explication": "Le Roi se met à l’abri et la Tour rejoint le jeu."
+      }
+     ],
+     "ensuite": {
+      "placement": "Petit roque, pions c3 et d4 si possible, Cavalier b1 en d2 ou c3.",
+      "plan": "On a gagné de l’espace à l’aile dame : en profiter avec a4-a5, et garder l’œil sur f7.",
+      "piege": "Si le Fou b6 reste sans case, a4-a5 peut le capturer."
+     }
+    },
+    {
+     "id": "refuse-4",
+     "nom": "5…Fa5 6.d4 De7",
+     "coups": [
+      {
+       "san": "e4",
+       "explication": "Le pion du Roi prend le centre. Il ouvre aussi la route à la Dame et au Fou de f1."
+      },
+      {
+       "san": "e5",
+       "explication": "Les Noirs répondent pareil : leur pion bloque le pion e4 et prend sa part du centre."
+      },
+      {
+       "san": "Nf3",
+       "explication": "Le Cavalier sort vers le centre et attaque tout de suite le pion e5."
+      },
+      {
+       "san": "Nc6",
+       "explication": "Le Cavalier protège le pion e5 en se développant : deux choses en un coup."
+      },
+      {
+       "san": "Bc4",
+       "explication": "Le Fou vise f7, la case la plus faible des Noirs : elle n’est protégée que par le Roi."
+      },
+      {
+       "san": "Bc5",
+       "explication": "Les Noirs copient l’idée : leur Fou vise f2, le point faible des Blancs."
+      },
+      {
+       "san": "b4",
+       "explication": "Le gambit Évans : on offre le pion b4. Si le Fou le prend, on jouera c3 avec gain de temps, puis d4."
+      },
+      {
+       "san": "Bxb4",
+       "explication": "Les Noirs acceptent : ils ont un pion de plus, mais leur Fou va devoir bouger encore."
+      },
+      {
+       "san": "c3",
+       "explication": "Le pion chasse le Fou et prépare d4. C’est tout le sens du gambit : gagner du temps."
+      },
+      {
+       "san": "Ba5",
+       "explication": "La retraite la plus jouée : le Fou garde un œil sur c3 et sur le Roi blanc."
+      },
+      {
+       "san": "d4",
+       "explication": "Le centre s’ouvre : nos pièces sortent plus vite que les pièces noires."
+      },
+      {
+       "san": "Qe7",
+       "explication": "La Dame va sur une case plus active pour la suite."
+      },
+      {
+       "san": "O-O",
+       "explication": "Le Roi se met à l’abri et la Tour rejoint le jeu."
+      },
+      {
+       "san": "Bb6",
+       "explication": "Le Fou va sur une case plus active pour la suite."
+      },
+      {
+       "san": "Ba3",
+       "explication": "Développement : une pièce de plus entre dans la partie. Attaque la Dame en e7, qui vaut plus que la pièce qui l’attaque."
+      },
+      {
+       "san": "d6",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      },
+      {
+       "san": "Bb5",
+       "explication": "Le Fou va sur une case plus active pour la suite."
+      },
+      {
+       "san": "Bd7",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Bxc6",
+       "explication": "Prend le Cavalier en c6 : c’est un échange, l’autre camp peut reprendre. Attaque le pion en b7, qui n’est pas défendu : il faut réagir."
+      },
+      {
+       "san": "Bxc6",
+       "explication": "Prend le Fou en c6, qui ne peut pas être repris. Attaque le pion en e4, qui n’est pas défendu : il faut réagir."
+      },
+      {
+       "san": "Nxe5",
+       "explication": "Prend le pion en e5 : c’est un échange, l’autre camp peut reprendre. Vise le pion f7, le point faible près du Roi."
+      }
+     ],
+     "ensuite": {
+      "placement": "Petit roque, pions c3 et d4 si possible, Cavalier b1 en d2 ou c3.",
+      "plan": "On a gagné de l’espace à l’aile dame : en profiter avec a4-a5, et garder l’œil sur f7.",
+      "piege": "Si le Fou b6 reste sans case, a4-a5 peut le capturer."
+     }
+    },
+    {
+     "id": "refuse-5",
+     "nom": "5…Fa5 6.d4 exd4 7.O-O dxc3",
+     "coups": [
+      {
+       "san": "e4",
+       "explication": "Le pion du Roi prend le centre. Il ouvre aussi la route à la Dame et au Fou de f1."
+      },
+      {
+       "san": "e5",
+       "explication": "Les Noirs répondent pareil : leur pion bloque le pion e4 et prend sa part du centre."
+      },
+      {
+       "san": "Nf3",
+       "explication": "Le Cavalier sort vers le centre et attaque tout de suite le pion e5."
+      },
+      {
+       "san": "Nc6",
+       "explication": "Le Cavalier protège le pion e5 en se développant : deux choses en un coup."
+      },
+      {
+       "san": "Bc4",
+       "explication": "Le Fou vise f7, la case la plus faible des Noirs : elle n’est protégée que par le Roi."
+      },
+      {
+       "san": "Bc5",
+       "explication": "Les Noirs copient l’idée : leur Fou vise f2, le point faible des Blancs."
+      },
+      {
+       "san": "b4",
+       "explication": "Le gambit Évans : on offre le pion b4. Si le Fou le prend, on jouera c3 avec gain de temps, puis d4."
+      },
+      {
+       "san": "Bxb4",
+       "explication": "Les Noirs acceptent : ils ont un pion de plus, mais leur Fou va devoir bouger encore."
+      },
+      {
+       "san": "c3",
+       "explication": "Le pion chasse le Fou et prépare d4. C’est tout le sens du gambit : gagner du temps."
+      },
+      {
+       "san": "Ba5",
+       "explication": "La retraite la plus jouée : le Fou garde un œil sur c3 et sur le Roi blanc."
+      },
+      {
+       "san": "d4",
+       "explication": "Le centre s’ouvre : nos pièces sortent plus vite que les pièces noires."
+      },
+      {
+       "san": "exd4",
+       "explication": "Prend le pion en d4 : c’est un échange, l’autre camp peut reprendre."
+      },
+      {
+       "san": "O-O",
+       "explication": "Le Roi se met à l’abri et la Tour rejoint le jeu."
+      },
+      {
+       "san": "dxc3",
+       "explication": "Prend le pion en c3 : c’est un échange, l’autre camp peut reprendre."
+      },
+      {
+       "san": "Qb3",
+       "explication": "La Dame va sur une case plus active pour la suite."
+      },
+      {
+       "san": "Qf6",
+       "explication": "La Dame va sur une case plus active pour la suite."
+      },
+      {
+       "san": "e5",
+       "explication": "Le pion s’installe au centre et prend de l’espace. Attaque la Dame en f6, qui vaut plus que la pièce qui l’attaque."
+      },
+      {
+       "san": "Qg6",
+       "explication": "La Dame était attaquée : elle se met à l’abri en g6."
+      },
+      {
+       "san": "Nxc3",
+       "explication": "Prend le pion en c3 : c’est un échange, l’autre camp peut reprendre. Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Nge7",
+       "explication": "Développement : une pièce de plus entre dans la partie. Le petit roque est maintenant possible."
+      },
+      {
+       "san": "Ba3",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      }
+     ],
+     "ensuite": {
+      "placement": "Petit roque, pions c3 et d4 si possible, Cavalier b1 en d2 ou c3.",
+      "plan": "On a gagné de l’espace à l’aile dame : en profiter avec a4-a5, et garder l’œil sur f7.",
+      "piege": "Si le Fou b6 reste sans case, a4-a5 peut le capturer."
+     }
+    },
+    {
+     "id": "refuse-6",
+     "nom": "5…Fa5 6.d4 exd4 7.O-O d6",
+     "coups": [
+      {
+       "san": "e4",
+       "explication": "Le pion du Roi prend le centre. Il ouvre aussi la route à la Dame et au Fou de f1."
+      },
+      {
+       "san": "e5",
+       "explication": "Les Noirs répondent pareil : leur pion bloque le pion e4 et prend sa part du centre."
+      },
+      {
+       "san": "Nf3",
+       "explication": "Le Cavalier sort vers le centre et attaque tout de suite le pion e5."
+      },
+      {
+       "san": "Nc6",
+       "explication": "Le Cavalier protège le pion e5 en se développant : deux choses en un coup."
+      },
+      {
+       "san": "Bc4",
+       "explication": "Le Fou vise f7, la case la plus faible des Noirs : elle n’est protégée que par le Roi."
+      },
+      {
+       "san": "Bc5",
+       "explication": "Les Noirs copient l’idée : leur Fou vise f2, le point faible des Blancs."
+      },
+      {
+       "san": "b4",
+       "explication": "Le gambit Évans : on offre le pion b4. Si le Fou le prend, on jouera c3 avec gain de temps, puis d4."
+      },
+      {
+       "san": "Bxb4",
+       "explication": "Les Noirs acceptent : ils ont un pion de plus, mais leur Fou va devoir bouger encore."
+      },
+      {
+       "san": "c3",
+       "explication": "Le pion chasse le Fou et prépare d4. C’est tout le sens du gambit : gagner du temps."
+      },
+      {
+       "san": "Ba5",
+       "explication": "La retraite la plus jouée : le Fou garde un œil sur c3 et sur le Roi blanc."
+      },
+      {
+       "san": "d4",
+       "explication": "Le centre s’ouvre : nos pièces sortent plus vite que les pièces noires."
+      },
+      {
+       "san": "exd4",
+       "explication": "Prend le pion en d4 : c’est un échange, l’autre camp peut reprendre."
+      },
+      {
+       "san": "O-O",
+       "explication": "Le Roi se met à l’abri et la Tour rejoint le jeu."
+      },
+      {
+       "san": "d6",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      },
+      {
+       "san": "Qb3",
+       "explication": "La Dame va sur une case plus active pour la suite."
+      },
+      {
+       "san": "Qe7",
+       "explication": "Attaque le pion en e4, qui n’est pas défendu : il faut réagir."
+      },
+      {
+       "san": "cxd4",
+       "explication": "Prend le pion en d4 : c’est un échange, l’autre camp peut reprendre."
+      },
+      {
+       "san": "Bb6",
+       "explication": "Le Fou va sur une case plus active pour la suite."
+      },
+      {
+       "san": "Bb5",
+       "explication": "Le Fou va sur une case plus active pour la suite."
+      },
+      {
+       "san": "Bd7",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      }
+     ],
+     "ensuite": {
+      "placement": "Petit roque, pions c3 et d4 si possible, Cavalier b1 en d2 ou c3.",
+      "plan": "On a gagné de l’espace à l’aile dame : en profiter avec a4-a5, et garder l’œil sur f7.",
+      "piege": "Si le Fou b6 reste sans case, a4-a5 peut le capturer."
+     }
+    },
+    {
+     "id": "refuse-7",
+     "nom": "4…Fe7",
+     "coups": [
+      {
+       "san": "e4",
+       "explication": "Le pion du Roi prend le centre. Il ouvre aussi la route à la Dame et au Fou de f1."
+      },
+      {
+       "san": "e5",
+       "explication": "Les Noirs répondent pareil : leur pion bloque le pion e4 et prend sa part du centre."
+      },
+      {
+       "san": "Nf3",
+       "explication": "Le Cavalier sort vers le centre et attaque tout de suite le pion e5."
+      },
+      {
+       "san": "Nc6",
+       "explication": "Le Cavalier protège le pion e5 en se développant : deux choses en un coup."
+      },
+      {
+       "san": "Bc4",
+       "explication": "Le Fou vise f7, la case la plus faible des Noirs : elle n’est protégée que par le Roi."
+      },
+      {
+       "san": "Bc5",
+       "explication": "Les Noirs copient l’idée : leur Fou vise f2, le point faible des Blancs."
+      },
+      {
+       "san": "b4",
+       "explication": "Le gambit Évans : on offre le pion b4. Si le Fou le prend, on jouera c3 avec gain de temps, puis d4."
+      },
+      {
+       "san": "Be7",
+       "explication": "Le Fou était attaqué : il se met à l’abri en e7."
+      },
+      {
+       "san": "b5",
+       "explication": "Attaque le Cavalier en c6, qui vaut plus que la pièce qui l’attaque."
+      },
+      {
+       "san": "Na5",
+       "explication": "Le Cavalier était attaqué : il se met à l’abri en a5. Attaque le Fou en c4, qui n’est pas défendu : il faut réagir."
+      },
+      {
+       "san": "Nxe5",
+       "explication": "Prend le pion en e5, qui ne peut pas être repris. Vise le pion f7, le point faible près du Roi. Protège le Fou en c4, qui était attaqué."
+      },
+      {
+       "san": "Nxc4",
+       "explication": "Prend le Fou en c4 : c’est un échange, l’autre camp peut reprendre. Attaque le Cavalier en e5, qui n’est pas défendu : il faut réagir."
+      },
+      {
+       "san": "Nxc4",
+       "explication": "Prend le Cavalier en c4, qui ne peut pas être repris."
+      },
+      {
+       "san": "d6",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      },
+      {
+       "san": "O-O",
+       "explication": "Le Roi se met à l’abri et la Tour rejoint le jeu."
+      },
+      {
+       "san": "Nf6",
+       "explication": "Développement : une pièce de plus entre dans la partie. Attaque le pion en e4, qui n’est pas défendu : il faut réagir. Le petit roque est maintenant possible."
+      },
+      {
+       "san": "Nc3",
+       "explication": "Développement : une pièce de plus entre dans la partie. Protège le pion en e4, qui était attaqué."
+      },
+      {
+       "san": "O-O",
+       "explication": "Le Roi se met à l’abri et la Tour rejoint le jeu."
+      },
+      {
+       "san": "d3",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      }
+     ],
+     "ensuite": {
+      "placement": "Petit roque, pions c3 et d4 si possible, Cavalier b1 en d2 ou c3.",
+      "plan": "On a gagné de l’espace à l’aile dame : en profiter avec a4-a5, et garder l’œil sur f7.",
+      "piege": "Si le Fou b6 reste sans case, a4-a5 peut le capturer."
+     },
+     "aVerifier": "Fin de ligne écrite à la main (peu de parties de maîtres) : à vérifier."
+    },
+    {
+     "id": "refuse-8",
+     "nom": "4…Fxb4 5.c3 Fa5 6.d4 b5",
+     "coups": [
+      {
+       "san": "e4",
+       "explication": "Le pion du Roi prend le centre. Il ouvre aussi la route à la Dame et au Fou de f1."
+      },
+      {
+       "san": "e5",
+       "explication": "Les Noirs répondent pareil : leur pion bloque le pion e4 et prend sa part du centre."
+      },
+      {
+       "san": "Nf3",
+       "explication": "Le Cavalier sort vers le centre et attaque tout de suite le pion e5."
+      },
+      {
+       "san": "Nc6",
+       "explication": "Le Cavalier protège le pion e5 en se développant : deux choses en un coup."
+      },
+      {
+       "san": "Bc4",
+       "explication": "Le Fou vise f7, la case la plus faible des Noirs : elle n’est protégée que par le Roi."
+      },
+      {
+       "san": "Bc5",
+       "explication": "Les Noirs copient l’idée : leur Fou vise f2, le point faible des Blancs."
+      },
+      {
+       "san": "b4",
+       "explication": "Le gambit Évans : on offre le pion b4. Si le Fou le prend, on jouera c3 avec gain de temps, puis d4."
+      },
+      {
+       "san": "Bxb4",
+       "explication": "Les Noirs acceptent : ils ont un pion de plus, mais leur Fou va devoir bouger encore."
+      },
+      {
+       "san": "c3",
+       "explication": "Le pion chasse le Fou et prépare d4. C’est tout le sens du gambit : gagner du temps."
+      },
+      {
+       "san": "Ba5",
+       "explication": "La retraite la plus jouée : le Fou garde un œil sur c3 et sur le Roi blanc."
+      },
+      {
+       "san": "d4",
+       "explication": "Le centre s’ouvre : nos pièces sortent plus vite que les pièces noires."
+      },
+      {
+       "san": "b5",
+       "explication": "Attaque le Fou en c4, qui n’est pas défendu : il faut réagir."
+      },
+      {
+       "san": "Bxb5",
+       "explication": "Prend le pion en b5, qui ne peut pas être repris."
+      },
+      {
+       "san": "Nxd4",
+       "explication": "Prend le pion en d4 : c’est un échange, l’autre camp peut reprendre. Attaque le Fou en b5, qui n’est pas défendu : il faut réagir."
+      },
+      {
+       "san": "Nxd4",
+       "explication": "Prend le Cavalier en d4 : c’est un échange, l’autre camp peut reprendre."
+      },
+      {
+       "san": "exd4",
+       "explication": "Prend le Cavalier en d4 : c’est un échange, l’autre camp peut reprendre."
+      },
+      {
+       "san": "O-O",
+       "explication": "Le Roi se met à l’abri et la Tour rejoint le jeu."
+      },
+      {
+       "san": "c6",
+       "explication": "Attaque le Fou en b5, qui n’est pas défendu : il faut réagir."
+      },
+      {
+       "san": "Bc4",
+       "explication": "Le Fou était attaqué : il se met à l’abri en c4. Vise le pion f7, le point faible près du Roi."
+      },
+      {
+       "san": "d6",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      }
+     ],
+     "ensuite": {
+      "placement": "Petit roque, pions c3 et d4 si possible, Cavalier b1 en d2 ou c3.",
+      "plan": "On a gagné de l’espace à l’aile dame : en profiter avec a4-a5, et garder l’œil sur f7.",
+      "piege": "Si le Fou b6 reste sans case, a4-a5 peut le capturer."
+     },
+     "aVerifier": "Fin de ligne peu jouée chez les maîtres : à vérifier."
+    }
+   ]
+  }
+ ]
+}

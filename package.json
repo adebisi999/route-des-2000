@@ -1,0 +1,17 @@
+{
+  "name": "route-des-2000",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Entraînement aux échecs pour iPhone : ouvertures, tactique, suivi. Site statique, sans dépendance.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/",
+    "version": "node scripts/sw-version.mjs",
+    "build": "node scripts/build.mjs",
+    "icons": "node scripts/icons.mjs",
+    "serve": "node scripts/serve.mjs"
+  },
+  "dependencies": {
+    "lighthouse": "^13.8.0"
+  }
+}

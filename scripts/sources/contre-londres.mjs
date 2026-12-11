@@ -1,0 +1,61 @@
+export default {
+  id: 'contre-londres',
+  nom: 'Contre le Système de Londres',
+  couleur: 'noirs',
+  description: 'Face au Fou en f4 et au triangle de pions, un plan simple pour égaliser.',
+  notes: {
+    'd4 d5 Bf4': 'Le Système de Londres : le Fou sort avant e3, puis les Blancs bâtissent un triangle c3-d4-e3.',
+    'd4 d5 Bf4 c5': 'On attaque tout de suite le pion d4 : c’est le meilleur moyen de gêner le Londres.',
+    'd4 d5 Bf4 c5 e3 Nc6': 'Le Cavalier attaque d4 une deuxième fois.',
+    'd4 d5 Bf4 c5 e3 Nc6 c3': 'Le triangle de pions est en place : d4 est bien tenu.',
+    'd4 d5 Bf4 c5 e3 Nc6 c3 Qb6':
+      'La Dame vise b2 et d4. Le Fou f4 est parti : la case b2 n’est plus défendue.',
+    'd4 d5 Nf3 Nf6': 'On développe et on surveille e4.',
+    'd4 d5 Nf3 Nf6 Bf4': 'Le Londres par un autre ordre de coups.',
+    'd4 d5 Nf3 Nf6 Bf4 c5': 'Même plan : on attaque d4 tout de suite.',
+  },
+  chapitres: [
+    {
+      id: 'ff4',
+      nom: '2.Ff4 tout de suite',
+      description: 'Le Fou sort au 2e coup. On répond c5, Cavalier c6 et Dame b6.',
+      base: 'd4 d5 Bf4 c5',
+      ensuite: {
+        placement: 'Pions c5 et d5, Cavaliers c6 et f6, Dame b6, pion e6, Fou f8 en d6 ou e7, petit roque.',
+        plan: 'Mettre la pression sur d4 et b2. Si les Blancs restent passifs, Fou d6 pour échanger leur bon Fou f4.',
+        piege: 'Dame b6 attaque b2 : si les Blancs l’oublient, on prend le pion (en vérifiant que la Dame n’est pas enfermée).',
+      },
+      lignes: [
+        { nom: '3.e3 Cc6 4.c3 Db6', coups: 'e3 Nc6 c3 Qb6 Qb3 c4 Qc2 e5 dxe5 Bf5 Qc1 g5 Bg3 h5 h3 Bg7 Nf3 g4' },
+        { nom: '3.e3 Cc6 4.Cf3', coups: 'e3 Nc6 Nf3 Nf6 Nbd2 Qb6 dxc5 Qxb2 Rb1 Qc3 Bb5 e6 O-O Be7 e4 O-O e5 Nd7' },
+        { nom: '3.e4', coups: 'e4 dxe4 d5 Nf6 Nc3 a6 Qe2 g6 O-O-O Bg7 Nxe4 Nxe4 Qxe4 O-O Kb1', aVerifier: 'Fin de ligne écrite à la main (peu de parties de maîtres) : à vérifier.' },
+        { nom: '3.e3 Cc6 4.Cc3', coups: 'e3 Nc6 Nc3 cxd4 exd4 Bf5 Nf3 e6 Ne5 Bb4 Bb5 Nge7 O-O O-O Bxc6 bxc6', aVerifier: 'Fin de ligne écrite à la main (peu de parties de maîtres) : à vérifier.' },
+        { nom: '3.e3 Cc6 4.Cf3 Cf6 5.c3', coups: 'e3 Nc6 Nf3 Nf6 c3 Qb6 Qb3 c4 Qc2 Bf5 Qc1 e6 Nbd2 Be7 Be2 O-O O-O Rfc8' },
+        { nom: '3.c3', coups: 'c3 Nc6 e3 Qb6 Qb3 c4 Qc2 e5 dxe5 Bf5 Qc1 g5 Bg3 h5 h3 Bg7 Nf3 g4' },
+        { nom: '3.dxc5', coups: 'dxc5 Nc6 Nf3 e6 e3 Bxc5 Bd3 Nf6 O-O O-O Nbd2 Qe7 c4 Rd8 a3', aVerifier: 'Fin de ligne écrite à la main (peu de parties de maîtres) : à vérifier.' },
+        { nom: '3.Cc3', coups: 'Nc3 Nc6 e3 cxd4 exd4 Bf5 Nf3 e6 Ne5 Bb4 Bb5 Nge7 O-O O-O Bxc6 bxc6', aVerifier: 'Fin de ligne écrite à la main (peu de parties de maîtres) : à vérifier.' },
+      ],
+    },
+    {
+      id: 'cf3',
+      nom: '2.Cf3 puis 3.Ff4',
+      description: 'Les Blancs sortent d’abord le Cavalier. Le plan noir reste le même.',
+      base: 'd4 d5 Nf3 Nf6',
+      ensuite: {
+        placement: 'Pion c5, Cavalier c6, pion e6, Fou d6, petit roque. Dame b6 si b2 est faible.',
+        plan: 'Attaquer d4, échanger le Fou f4 avec Fou d6, puis jouer au centre avec e5 si possible.',
+        piege: 'Si les Blancs jouent Cavalier e5, ne pas laisser f7 et c6 sans défense.',
+      },
+      lignes: [
+        { nom: '3.Ff4 c5 4.e3 Cc6 5.c3', coups: 'Bf4 c5 e3 Nc6 c3 Qb6 Qb3 c4 Qc2 Bf5 Qc1 e6 Nbd2 Be7 Be2 O-O O-O Rfc8' },
+        { nom: '3.Ff4 c5 4.e3 Cc6 5.Cbd2', coups: 'Bf4 c5 e3 Nc6 Nbd2 Qb6 dxc5 Qxb2 Rb1 Qc3 Bb5 e6 O-O Be7 e4 O-O e5 Nd7' },
+        { nom: '3.Ff4 c5 4.e3 Cc6 5.Fb5', coups: 'Bf4 c5 e3 Nc6 Bb5 cxd4 exd4 Qa5+ Nc3 Bg4 O-O e6 h3 Bxf3 Qxf3', aVerifier: 'Fin de ligne écrite à la main (peu de parties de maîtres) : à vérifier.' },
+        { nom: '3.Ff4 c5 4.c3', coups: 'Bf4 c5 c3 Nc6 e3 Qb6 Qb3 c4 Qc2 Bf5 Qc1 e6 Nbd2 Be7 Be2 O-O O-O Rfc8' },
+        { nom: '3.Ff4 c5 4.dxc5', coups: 'Bf4 c5 dxc5 e6 e3 Bxc5 Be2 O-O O-O Nc6 c4 dxc4 Bxc4 Qe7 Nc3 h6 Ne5' },
+        { nom: '3.e3 (Colle)', coups: 'e3 e6 Bd3 c5 b3 Nc6 O-O Bd6 Bb2 O-O Nbd2 b6 a3 Bb7 Ne5 Rc8 f4 Ne7' },
+        { nom: '3.g3', coups: 'g3 c6 Bg2 Bf5 O-O e6 c4 Nbd7 Nc3 h6 Nd2 Be7 e4 dxe4 Ndxe4 O-O Be3 Nxe4' },
+        { nom: '3.Ff4 c5 4.e3 Cc6 5.Cc3', coups: 'Bf4 c5 e3 Nc6 Nc3 Bg4 Be2 e6 O-O Be7 Ne5 Bxe2 Qxe2 Nxe5 dxe5', aVerifier: 'Fin de ligne écrite à la main (peu de parties de maîtres) : à vérifier.' },
+      ],
+    },
+  ],
+};

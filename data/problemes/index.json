@@ -1,0 +1,352 @@
+{
+ "total": 52,
+ "fichiers": [
+  {
+   "fichier": "combinaison-1200.json",
+   "categorie": "combinaison",
+   "elo": 1200,
+   "n": 2,
+   "coups": {
+    "2": 1,
+    "4": 1
+   }
+  },
+  {
+   "fichier": "combinaison-1300.json",
+   "categorie": "combinaison",
+   "elo": 1300,
+   "n": 1,
+   "coups": {
+    "5": 1
+   }
+  },
+  {
+   "fichier": "combinaison-1400.json",
+   "categorie": "combinaison",
+   "elo": 1400,
+   "n": 3,
+   "coups": {
+    "3": 1,
+    "4": 1,
+    "5": 1
+   }
+  },
+  {
+   "fichier": "combinaison-1600.json",
+   "categorie": "combinaison",
+   "elo": 1600,
+   "n": 2,
+   "coups": {
+    "2": 1,
+    "4": 1
+   }
+  },
+  {
+   "fichier": "combinaison-1700.json",
+   "categorie": "combinaison",
+   "elo": 1700,
+   "n": 1,
+   "coups": {
+    "5": 1
+   }
+  },
+  {
+   "fichier": "combinaison-1800.json",
+   "categorie": "combinaison",
+   "elo": 1800,
+   "n": 1,
+   "coups": {
+    "6": 1
+   }
+  },
+  {
+   "fichier": "combinaison-1900.json",
+   "categorie": "combinaison",
+   "elo": 1900,
+   "n": 1,
+   "coups": {
+    "4": 1
+   }
+  },
+  {
+   "fichier": "combinaison-2000.json",
+   "categorie": "combinaison",
+   "elo": 2000,
+   "n": 2,
+   "coups": {
+    "3": 1,
+    "5": 1
+   }
+  },
+  {
+   "fichier": "combinaison-2200.json",
+   "categorie": "combinaison",
+   "elo": 2200,
+   "n": 1,
+   "coups": {
+    "4": 1
+   }
+  },
+  {
+   "fichier": "combinaison-2300.json",
+   "categorie": "combinaison",
+   "elo": 2300,
+   "n": 2,
+   "coups": {
+    "3": 1,
+    "8": 1
+   }
+  },
+  {
+   "fichier": "combinaison-2400.json",
+   "categorie": "combinaison",
+   "elo": 2400,
+   "n": 2,
+   "coups": {
+    "4": 1,
+    "6": 1
+   }
+  },
+  {
+   "fichier": "combinaison-2500.json",
+   "categorie": "combinaison",
+   "elo": 2500,
+   "n": 1,
+   "coups": {
+    "6": 1
+   }
+  },
+  {
+   "fichier": "combinaison-2600.json",
+   "categorie": "combinaison",
+   "elo": 2600,
+   "n": 1,
+   "coups": {
+    "8": 1
+   }
+  },
+  {
+   "fichier": "finale-1000.json",
+   "categorie": "finale",
+   "elo": 1000,
+   "n": 2,
+   "coups": {
+    "2": 1,
+    "4": 1
+   }
+  },
+  {
+   "fichier": "finale-1100.json",
+   "categorie": "finale",
+   "elo": 1100,
+   "n": 1,
+   "coups": {
+    "6": 1
+   }
+  },
+  {
+   "fichier": "finale-1200.json",
+   "categorie": "finale",
+   "elo": 1200,
+   "n": 1,
+   "coups": {
+    "4": 1
+   }
+  },
+  {
+   "fichier": "finale-1300.json",
+   "categorie": "finale",
+   "elo": 1300,
+   "n": 1,
+   "coups": {
+    "8": 1
+   }
+  },
+  {
+   "fichier": "finale-1400.json",
+   "categorie": "finale",
+   "elo": 1400,
+   "n": 1,
+   "coups": {
+    "5": 1
+   }
+  },
+  {
+   "fichier": "finale-1500.json",
+   "categorie": "finale",
+   "elo": 1500,
+   "n": 1,
+   "coups": {
+    "2": 1
+   }
+  },
+  {
+   "fichier": "finale-1700.json",
+   "categorie": "finale",
+   "elo": 1700,
+   "n": 1,
+   "coups": {
+    "5": 1
+   }
+  },
+  {
+   "fichier": "finale-1800.json",
+   "categorie": "finale",
+   "elo": 1800,
+   "n": 1,
+   "coups": {
+    "4": 1
+   }
+  },
+  {
+   "fichier": "finale-1900.json",
+   "categorie": "finale",
+   "elo": 1900,
+   "n": 1,
+   "coups": {
+    "7": 1
+   }
+  },
+  {
+   "fichier": "finale-2000.json",
+   "categorie": "finale",
+   "elo": 2000,
+   "n": 2,
+   "coups": {
+    "4": 1,
+    "5": 1
+   }
+  },
+  {
+   "fichier": "finale-2100.json",
+   "categorie": "finale",
+   "elo": 2100,
+   "n": 1,
+   "coups": {
+    "3": 1
+   }
+  },
+  {
+   "fichier": "finale-2300.json",
+   "categorie": "finale",
+   "elo": 2300,
+   "n": 1,
+   "coups": {
+    "6": 1
+   }
+  },
+  {
+   "fichier": "finale-2500.json",
+   "categorie": "finale",
+   "elo": 2500,
+   "n": 2,
+   "coups": {
+    "2": 1,
+    "4": 1
+   }
+  },
+  {
+   "fichier": "mat-1000.json",
+   "categorie": "mat",
+   "elo": 1000,
+   "n": 1,
+   "coups": {
+    "2": 1
+   }
+  },
+  {
+   "fichier": "mat-1300.json",
+   "categorie": "mat",
+   "elo": 1300,
+   "n": 1,
+   "coups": {
+    "4": 1
+   }
+  },
+  {
+   "fichier": "mat-1400.json",
+   "categorie": "mat",
+   "elo": 1400,
+   "n": 3,
+   "coups": {
+    "4": 1,
+    "5": 1,
+    "8": 1
+   }
+  },
+  {
+   "fichier": "mat-1500.json",
+   "categorie": "mat",
+   "elo": 1500,
+   "n": 1,
+   "coups": {
+    "3": 1
+   }
+  },
+  {
+   "fichier": "mat-1600.json",
+   "categorie": "mat",
+   "elo": 1600,
+   "n": 1,
+   "coups": {
+    "4": 1
+   }
+  },
+  {
+   "fichier": "mat-1700.json",
+   "categorie": "mat",
+   "elo": 1700,
+   "n": 1,
+   "coups": {
+    "5": 1
+   }
+  },
+  {
+   "fichier": "mat-2000.json",
+   "categorie": "mat",
+   "elo": 2000,
+   "n": 1,
+   "coups": {
+    "5": 1
+   }
+  },
+  {
+   "fichier": "mat-2100.json",
+   "categorie": "mat",
+   "elo": 2100,
+   "n": 3,
+   "coups": {
+    "4": 1,
+    "6": 2
+   }
+  },
+  {
+   "fichier": "mat-2400.json",
+   "categorie": "mat",
+   "elo": 2400,
+   "n": 1,
+   "coups": {
+    "3": 1
+   }
+  },
+  {
+   "fichier": "mat-2500.json",
+   "categorie": "mat",
+   "elo": 2500,
+   "n": 2,
+   "coups": {
+    "3": 1,
+    "4": 1
+   }
+  },
+  {
+   "fichier": "mat-2600.json",
+   "categorie": "mat",
+   "elo": 2600,
+   "n": 1,
+   "coups": {
+    "6": 1
+   }
+  }
+ ]
+}

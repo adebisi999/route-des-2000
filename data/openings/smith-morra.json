@@ -1,0 +1,1524 @@
+{
+ "id": "smith-morra",
+ "nom": "Gambit Smith-Morra",
+ "couleur": "blancs",
+ "description": "Contre la Sicilienne, on offre un pion pour sortir les pièces très vite et attaquer.",
+ "chapitres": [
+  {
+   "id": "accepte",
+   "nom": "Gambit accepté : 3…dxc3",
+   "description": "Les Noirs prennent le pion. Nos pièces sortent : Cavalier c3, Cavalier f3, Fou c4, roque, Dame e2.",
+   "lignes": [
+    {
+     "id": "accepte-1",
+     "nom": "4…Cc6 5.Cf3 d6 6.Fc4 e6",
+     "coups": [
+      {
+       "san": "e4",
+       "explication": "Le pion du Roi prend le centre. Il ouvre aussi la route à la Dame et au Fou de f1."
+      },
+      {
+       "san": "c5",
+       "explication": "Défense sicilienne : les Noirs contestent la case d4 depuis le côté."
+      },
+      {
+       "san": "d4",
+       "explication": "On offre le pion d4 : si les Noirs le prennent, on jouera c3."
+      },
+      {
+       "san": "cxd4",
+       "explication": "Les Noirs prennent."
+      },
+      {
+       "san": "c3",
+       "explication": "Le gambit Smith-Morra : on offre un second pion. En échange, nos pièces sortent très vite."
+      },
+      {
+       "san": "dxc3",
+       "explication": "Gambit accepté : les Noirs ont un pion de plus, mais aucune pièce développée."
+      },
+      {
+       "san": "Nxc3",
+       "explication": "Le Cavalier sort avec gain de temps : les colonnes c et d sont ouvertes pour nos Tours."
+      },
+      {
+       "san": "Nc6",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Nf3",
+       "explication": "Développement : on vise la case d5 et le centre."
+      },
+      {
+       "san": "d6",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      },
+      {
+       "san": "Bc4",
+       "explication": "Le Fou vise f7 et la case d5. Il sera très fort si le centre s’ouvre."
+      },
+      {
+       "san": "e6",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      },
+      {
+       "san": "O-O",
+       "explication": "Le Roi se met à l’abri et la Tour rejoint le jeu."
+      },
+      {
+       "san": "Be7",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Qe2",
+       "explication": "La Dame va sur une case plus active pour la suite."
+      },
+      {
+       "san": "Nf6",
+       "explication": "Développement : une pièce de plus entre dans la partie. Le petit roque est maintenant possible."
+      },
+      {
+       "san": "Rd1",
+       "explication": "La Tour prend la colonne d, où elle a le champ libre."
+      },
+      {
+       "san": "e5",
+       "explication": "Le pion s’installe au centre et prend de l’espace."
+      },
+      {
+       "san": "Be3",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "O-O",
+       "explication": "Le Roi se met à l’abri et la Tour rejoint le jeu."
+      },
+      {
+       "san": "Rac1",
+       "explication": "La Tour prend la colonne c, où elle a le champ libre."
+      }
+     ],
+     "ensuite": {
+      "placement": "Cavaliers c3 et f3, Fou c4, petit roque, Dame e2, Tours en d1 et c1. Toujours le même schéma.",
+      "plan": "Viser le pion d6 sur la colonne d ouverte, et pousser e5 au bon moment.",
+      "piege": "Piège sibérien : après Dame c7, Cavalier g4 et Cavalier d4, ne jamais jouer h3 sans réfléchir (mat en h2)."
+     }
+    },
+    {
+     "id": "accepte-2",
+     "nom": "4…Cc6 5.Cf3 d6 6.Fc4 Cf6",
+     "coups": [
+      {
+       "san": "e4",
+       "explication": "Le pion du Roi prend le centre. Il ouvre aussi la route à la Dame et au Fou de f1."
+      },
+      {
+       "san": "c5",
+       "explication": "Défense sicilienne : les Noirs contestent la case d4 depuis le côté."
+      },
+      {
+       "san": "d4",
+       "explication": "On offre le pion d4 : si les Noirs le prennent, on jouera c3."
+      },
+      {
+       "san": "cxd4",
+       "explication": "Les Noirs prennent."
+      },
+      {
+       "san": "c3",
+       "explication": "Le gambit Smith-Morra : on offre un second pion. En échange, nos pièces sortent très vite."
+      },
+      {
+       "san": "dxc3",
+       "explication": "Gambit accepté : les Noirs ont un pion de plus, mais aucune pièce développée."
+      },
+      {
+       "san": "Nxc3",
+       "explication": "Le Cavalier sort avec gain de temps : les colonnes c et d sont ouvertes pour nos Tours."
+      },
+      {
+       "san": "Nc6",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Nf3",
+       "explication": "Développement : on vise la case d5 et le centre."
+      },
+      {
+       "san": "d6",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      },
+      {
+       "san": "Bc4",
+       "explication": "Le Fou vise f7 et la case d5. Il sera très fort si le centre s’ouvre."
+      },
+      {
+       "san": "Nf6",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "e5",
+       "explication": "Le pion s’installe au centre et prend de l’espace. Attaque le Cavalier en f6, qui vaut plus que la pièce qui l’attaque."
+      },
+      {
+       "san": "dxe5",
+       "explication": "Prend le pion en e5 : c’est un échange, l’autre camp peut reprendre."
+      },
+      {
+       "san": "Qxd8+",
+       "explication": "Prend la Dame en d8 : c’est un échange, l’autre camp peut reprendre. Échec : le Roi adverse doit réagir tout de suite."
+      },
+      {
+       "san": "Nxd8",
+       "explication": "Prend la Dame en d8, qui ne peut pas être repris."
+      },
+      {
+       "san": "Nb5",
+       "explication": "Le Cavalier va sur une case plus active pour la suite."
+      },
+      {
+       "san": "Rb8",
+       "explication": "La Tour va sur une case plus active pour la suite."
+      },
+      {
+       "san": "Nxe5",
+       "explication": "Prend le pion en e5, qui ne peut pas être repris. Vise le pion f7, le point faible près du Roi."
+      },
+      {
+       "san": "e6",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      }
+     ],
+     "ensuite": {
+      "placement": "Cavaliers c3 et f3, Fou c4, petit roque, Dame e2, Tours en d1 et c1. Toujours le même schéma.",
+      "plan": "Viser le pion d6 sur la colonne d ouverte, et pousser e5 au bon moment.",
+      "piege": "Piège sibérien : après Dame c7, Cavalier g4 et Cavalier d4, ne jamais jouer h3 sans réfléchir (mat en h2)."
+     },
+     "aVerifier": "Fin de ligne (après 10.Cb5) très peu jouée chez les maîtres : à vérifier."
+    },
+    {
+     "id": "accepte-3",
+     "nom": "4…Cc6 5.Cf3 d6 6.Fc4 a6",
+     "coups": [
+      {
+       "san": "e4",
+       "explication": "Le pion du Roi prend le centre. Il ouvre aussi la route à la Dame et au Fou de f1."
+      },
+      {
+       "san": "c5",
+       "explication": "Défense sicilienne : les Noirs contestent la case d4 depuis le côté."
+      },
+      {
+       "san": "d4",
+       "explication": "On offre le pion d4 : si les Noirs le prennent, on jouera c3."
+      },
+      {
+       "san": "cxd4",
+       "explication": "Les Noirs prennent."
+      },
+      {
+       "san": "c3",
+       "explication": "Le gambit Smith-Morra : on offre un second pion. En échange, nos pièces sortent très vite."
+      },
+      {
+       "san": "dxc3",
+       "explication": "Gambit accepté : les Noirs ont un pion de plus, mais aucune pièce développée."
+      },
+      {
+       "san": "Nxc3",
+       "explication": "Le Cavalier sort avec gain de temps : les colonnes c et d sont ouvertes pour nos Tours."
+      },
+      {
+       "san": "Nc6",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Nf3",
+       "explication": "Développement : on vise la case d5 et le centre."
+      },
+      {
+       "san": "d6",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      },
+      {
+       "san": "Bc4",
+       "explication": "Le Fou vise f7 et la case d5. Il sera très fort si le centre s’ouvre."
+      },
+      {
+       "san": "a6",
+       "explication": "Le pion a6 enlève la case b5 au Fou et au Cavalier adverses."
+      },
+      {
+       "san": "O-O",
+       "explication": "Le Roi se met à l’abri et la Tour rejoint le jeu."
+      },
+      {
+       "san": "Nf6",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Bf4",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Bg4",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "h3",
+       "explication": "Attaque le Fou en g4, qui vaut plus que la pièce qui l’attaque. Le pion h3 enlève la case g4 au Fou et au Cavalier adverses."
+      },
+      {
+       "san": "Bxf3",
+       "explication": "Prend le Cavalier en f3 : c’est un échange, l’autre camp peut reprendre. Attaque la Dame en d1, qui vaut plus que la pièce qui l’attaque."
+      },
+      {
+       "san": "Qxf3",
+       "explication": "Prend le Fou en f3, qui ne peut pas être repris."
+      },
+      {
+       "san": "e6",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      },
+      {
+       "san": "Rfd1",
+       "explication": "La Tour prend la colonne d, où elle a le champ libre."
+      }
+     ],
+     "ensuite": {
+      "placement": "Cavaliers c3 et f3, Fou c4, petit roque, Dame e2, Tours en d1 et c1. Toujours le même schéma.",
+      "plan": "Viser le pion d6 sur la colonne d ouverte, et pousser e5 au bon moment.",
+      "piege": "Piège sibérien : après Dame c7, Cavalier g4 et Cavalier d4, ne jamais jouer h3 sans réfléchir (mat en h2)."
+     }
+    },
+    {
+     "id": "accepte-4",
+     "nom": "4…Cc6 5.Cf3 e6 6.Fc4 a6",
+     "coups": [
+      {
+       "san": "e4",
+       "explication": "Le pion du Roi prend le centre. Il ouvre aussi la route à la Dame et au Fou de f1."
+      },
+      {
+       "san": "c5",
+       "explication": "Défense sicilienne : les Noirs contestent la case d4 depuis le côté."
+      },
+      {
+       "san": "d4",
+       "explication": "On offre le pion d4 : si les Noirs le prennent, on jouera c3."
+      },
+      {
+       "san": "cxd4",
+       "explication": "Les Noirs prennent."
+      },
+      {
+       "san": "c3",
+       "explication": "Le gambit Smith-Morra : on offre un second pion. En échange, nos pièces sortent très vite."
+      },
+      {
+       "san": "dxc3",
+       "explication": "Gambit accepté : les Noirs ont un pion de plus, mais aucune pièce développée."
+      },
+      {
+       "san": "Nxc3",
+       "explication": "Le Cavalier sort avec gain de temps : les colonnes c et d sont ouvertes pour nos Tours."
+      },
+      {
+       "san": "Nc6",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Nf3",
+       "explication": "Développement : on vise la case d5 et le centre."
+      },
+      {
+       "san": "e6",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      },
+      {
+       "san": "Bc4",
+       "explication": "Développement : une pièce de plus entre dans la partie. Le petit roque est maintenant possible."
+      },
+      {
+       "san": "a6",
+       "explication": "Le pion a6 enlève la case b5 au Fou et au Cavalier adverses."
+      },
+      {
+       "san": "O-O",
+       "explication": "Le Roi se met à l’abri et la Tour rejoint le jeu."
+      },
+      {
+       "san": "Nge7",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Bg5",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "f6",
+       "explication": "Attaque le Fou en g5, qui vaut plus que la pièce qui l’attaque."
+      },
+      {
+       "san": "Be3",
+       "explication": "Le Fou était attaqué : il se met à l’abri en e3."
+      },
+      {
+       "san": "b5",
+       "explication": "Attaque le Fou en c4, qui n’est pas défendu : il faut réagir."
+      },
+      {
+       "san": "Bb3",
+       "explication": "Le Fou était attaqué : il se met à l’abri en b3."
+      },
+      {
+       "san": "Ng6",
+       "explication": "Le Cavalier va sur une case plus active pour la suite."
+      },
+      {
+       "san": "Nd4",
+       "explication": "Le Cavalier va sur une case plus active pour la suite."
+      }
+     ],
+     "ensuite": {
+      "placement": "Cavaliers c3 et f3, Fou c4, petit roque, Dame e2, Tours en d1 et c1. Toujours le même schéma.",
+      "plan": "Viser le pion d6 sur la colonne d ouverte, et pousser e5 au bon moment.",
+      "piege": "Piège sibérien : après Dame c7, Cavalier g4 et Cavalier d4, ne jamais jouer h3 sans réfléchir (mat en h2)."
+     }
+    },
+    {
+     "id": "accepte-5",
+     "nom": "Défense sibérienne (6…Dc7)",
+     "coups": [
+      {
+       "san": "e4",
+       "explication": "Le pion du Roi prend le centre. Il ouvre aussi la route à la Dame et au Fou de f1."
+      },
+      {
+       "san": "c5",
+       "explication": "Défense sicilienne : les Noirs contestent la case d4 depuis le côté."
+      },
+      {
+       "san": "d4",
+       "explication": "On offre le pion d4 : si les Noirs le prennent, on jouera c3."
+      },
+      {
+       "san": "cxd4",
+       "explication": "Les Noirs prennent."
+      },
+      {
+       "san": "c3",
+       "explication": "Le gambit Smith-Morra : on offre un second pion. En échange, nos pièces sortent très vite."
+      },
+      {
+       "san": "dxc3",
+       "explication": "Gambit accepté : les Noirs ont un pion de plus, mais aucune pièce développée."
+      },
+      {
+       "san": "Nxc3",
+       "explication": "Le Cavalier sort avec gain de temps : les colonnes c et d sont ouvertes pour nos Tours."
+      },
+      {
+       "san": "Nc6",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Nf3",
+       "explication": "Développement : on vise la case d5 et le centre."
+      },
+      {
+       "san": "e6",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      },
+      {
+       "san": "Bc4",
+       "explication": "Développement : une pièce de plus entre dans la partie. Le petit roque est maintenant possible."
+      },
+      {
+       "san": "Qc7",
+       "explication": "Un piège connu se prépare (Sibérien) : la Dame et le Cavalier noirs visent notre Roi."
+      },
+      {
+       "san": "O-O",
+       "explication": "Le Roi se met à l’abri et la Tour rejoint le jeu."
+      },
+      {
+       "san": "Nf6",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Nb5",
+       "explication": "Attaque la Dame en c7, qui n’est pas défendue : il faut réagir."
+      },
+      {
+       "san": "Qb8",
+       "explication": "La Dame était attaquée : elle se met à l’abri en b8."
+      },
+      {
+       "san": "e5",
+       "explication": "Le pion s’installe au centre et prend de l’espace. Attaque le Cavalier en f6, qui vaut plus que la pièce qui l’attaque."
+      },
+      {
+       "san": "Ng4",
+       "explication": "Le Cavalier était attaqué : il se met à l’abri en g4. Vise le pion f2, le point faible près du Roi."
+      },
+      {
+       "san": "Bf4",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "a6",
+       "explication": "Attaque le Cavalier en b5, qui vaut plus que la pièce qui l’attaque. Le pion a6 enlève la case b5 au Fou et au Cavalier adverses."
+      },
+      {
+       "san": "Nd6+",
+       "explication": "Le Cavalier était attaqué : il se met à l’abri en d6. Échec : le Roi adverse doit réagir tout de suite. Vise le pion f7, le point faible près du Roi."
+      }
+     ],
+     "ensuite": {
+      "placement": "Cavaliers c3 et f3, Fou c4, petit roque, Dame e2, Tours en d1 et c1. Toujours le même schéma.",
+      "plan": "Viser le pion d6 sur la colonne d ouverte, et pousser e5 au bon moment.",
+      "piege": "Piège sibérien : après Dame c7, Cavalier g4 et Cavalier d4, ne jamais jouer h3 sans réfléchir (mat en h2)."
+     }
+    },
+    {
+     "id": "accepte-6",
+     "nom": "4…Cc6 5.Cf3 g6",
+     "coups": [
+      {
+       "san": "e4",
+       "explication": "Le pion du Roi prend le centre. Il ouvre aussi la route à la Dame et au Fou de f1."
+      },
+      {
+       "san": "c5",
+       "explication": "Défense sicilienne : les Noirs contestent la case d4 depuis le côté."
+      },
+      {
+       "san": "d4",
+       "explication": "On offre le pion d4 : si les Noirs le prennent, on jouera c3."
+      },
+      {
+       "san": "cxd4",
+       "explication": "Les Noirs prennent."
+      },
+      {
+       "san": "c3",
+       "explication": "Le gambit Smith-Morra : on offre un second pion. En échange, nos pièces sortent très vite."
+      },
+      {
+       "san": "dxc3",
+       "explication": "Gambit accepté : les Noirs ont un pion de plus, mais aucune pièce développée."
+      },
+      {
+       "san": "Nxc3",
+       "explication": "Le Cavalier sort avec gain de temps : les colonnes c et d sont ouvertes pour nos Tours."
+      },
+      {
+       "san": "Nc6",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Nf3",
+       "explication": "Développement : on vise la case d5 et le centre."
+      },
+      {
+       "san": "g6",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      },
+      {
+       "san": "Bc4",
+       "explication": "Développement : une pièce de plus entre dans la partie. Vise le pion f7, le point faible près du Roi. Le petit roque est maintenant possible."
+      },
+      {
+       "san": "Bg7",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "e5",
+       "explication": "Le pion s’installe au centre et prend de l’espace."
+      },
+      {
+       "san": "Nh6",
+       "explication": "Développement : une pièce de plus entre dans la partie. Le petit roque est maintenant possible."
+      },
+      {
+       "san": "O-O",
+       "explication": "Le Roi se met à l’abri et la Tour rejoint le jeu."
+      },
+      {
+       "san": "O-O",
+       "explication": "Le Roi se met à l’abri et la Tour rejoint le jeu."
+      },
+      {
+       "san": "Bf4",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "d6",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      },
+      {
+       "san": "exd6",
+       "explication": "Prend le pion en d6 : c’est un échange, l’autre camp peut reprendre."
+      },
+      {
+       "san": "exd6",
+       "explication": "Prend le pion en d6 : c’est un échange, l’autre camp peut reprendre."
+      }
+     ],
+     "ensuite": {
+      "placement": "Cavaliers c3 et f3, Fou c4, petit roque, Dame e2, Tours en d1 et c1. Toujours le même schéma.",
+      "plan": "Viser le pion d6 sur la colonne d ouverte, et pousser e5 au bon moment.",
+      "piege": "Piège sibérien : après Dame c7, Cavalier g4 et Cavalier d4, ne jamais jouer h3 sans réfléchir (mat en h2)."
+     }
+    },
+    {
+     "id": "accepte-7",
+     "nom": "4…e6",
+     "coups": [
+      {
+       "san": "e4",
+       "explication": "Le pion du Roi prend le centre. Il ouvre aussi la route à la Dame et au Fou de f1."
+      },
+      {
+       "san": "c5",
+       "explication": "Défense sicilienne : les Noirs contestent la case d4 depuis le côté."
+      },
+      {
+       "san": "d4",
+       "explication": "On offre le pion d4 : si les Noirs le prennent, on jouera c3."
+      },
+      {
+       "san": "cxd4",
+       "explication": "Les Noirs prennent."
+      },
+      {
+       "san": "c3",
+       "explication": "Le gambit Smith-Morra : on offre un second pion. En échange, nos pièces sortent très vite."
+      },
+      {
+       "san": "dxc3",
+       "explication": "Gambit accepté : les Noirs ont un pion de plus, mais aucune pièce développée."
+      },
+      {
+       "san": "Nxc3",
+       "explication": "Le Cavalier sort avec gain de temps : les colonnes c et d sont ouvertes pour nos Tours."
+      },
+      {
+       "san": "e6",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      },
+      {
+       "san": "Nf3",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "a6",
+       "explication": "Le pion a6 enlève la case b5 au Fou et au Cavalier adverses."
+      },
+      {
+       "san": "Bc4",
+       "explication": "Développement : une pièce de plus entre dans la partie. Le petit roque est maintenant possible."
+      },
+      {
+       "san": "b5",
+       "explication": "Attaque le Fou en c4, qui n’est pas défendu : il faut réagir."
+      },
+      {
+       "san": "Bb3",
+       "explication": "Le Fou était attaqué : il se met à l’abri en b3."
+      },
+      {
+       "san": "Bb7",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "O-O",
+       "explication": "Le Roi se met à l’abri et la Tour rejoint le jeu."
+      },
+      {
+       "san": "d6",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      },
+      {
+       "san": "Qe2",
+       "explication": "La Dame va sur une case plus active pour la suite."
+      },
+      {
+       "san": "Nd7",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Rd1",
+       "explication": "La Tour prend la colonne d, où elle a le champ libre."
+      },
+      {
+       "san": "Ngf6",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Bf4",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      }
+     ],
+     "ensuite": {
+      "placement": "Cavaliers c3 et f3, Fou c4, petit roque, Dame e2, Tours en d1 et c1. Toujours le même schéma.",
+      "plan": "Viser le pion d6 sur la colonne d ouverte, et pousser e5 au bon moment.",
+      "piege": "Piège sibérien : après Dame c7, Cavalier g4 et Cavalier d4, ne jamais jouer h3 sans réfléchir (mat en h2)."
+     }
+    },
+    {
+     "id": "accepte-8",
+     "nom": "4…d6",
+     "coups": [
+      {
+       "san": "e4",
+       "explication": "Le pion du Roi prend le centre. Il ouvre aussi la route à la Dame et au Fou de f1."
+      },
+      {
+       "san": "c5",
+       "explication": "Défense sicilienne : les Noirs contestent la case d4 depuis le côté."
+      },
+      {
+       "san": "d4",
+       "explication": "On offre le pion d4 : si les Noirs le prennent, on jouera c3."
+      },
+      {
+       "san": "cxd4",
+       "explication": "Les Noirs prennent."
+      },
+      {
+       "san": "c3",
+       "explication": "Le gambit Smith-Morra : on offre un second pion. En échange, nos pièces sortent très vite."
+      },
+      {
+       "san": "dxc3",
+       "explication": "Gambit accepté : les Noirs ont un pion de plus, mais aucune pièce développée."
+      },
+      {
+       "san": "Nxc3",
+       "explication": "Le Cavalier sort avec gain de temps : les colonnes c et d sont ouvertes pour nos Tours."
+      },
+      {
+       "san": "d6",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      },
+      {
+       "san": "Bc4",
+       "explication": "Développement : une pièce de plus entre dans la partie. Vise le pion f7, le point faible près du Roi."
+      },
+      {
+       "san": "e6",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      },
+      {
+       "san": "Nf3",
+       "explication": "Développement : une pièce de plus entre dans la partie. Le petit roque est maintenant possible."
+      },
+      {
+       "san": "Be7",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "O-O",
+       "explication": "Le Roi se met à l’abri et la Tour rejoint le jeu."
+      },
+      {
+       "san": "Nf6",
+       "explication": "Développement : une pièce de plus entre dans la partie. Le petit roque est maintenant possible."
+      },
+      {
+       "san": "Qe2",
+       "explication": "La Dame va sur une case plus active pour la suite."
+      },
+      {
+       "san": "O-O",
+       "explication": "Le Roi se met à l’abri et la Tour rejoint le jeu."
+      },
+      {
+       "san": "Rd1",
+       "explication": "La Tour prend la colonne d, où elle a le champ libre."
+      },
+      {
+       "san": "Nbd7",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Bf4",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "e5",
+       "explication": "Le pion s’installe au centre et prend de l’espace. Attaque le Fou en f4, qui n’est pas défendu : il faut réagir."
+      }
+     ],
+     "ensuite": {
+      "placement": "Cavaliers c3 et f3, Fou c4, petit roque, Dame e2, Tours en d1 et c1. Toujours le même schéma.",
+      "plan": "Viser le pion d6 sur la colonne d ouverte, et pousser e5 au bon moment.",
+      "piege": "Piège sibérien : après Dame c7, Cavalier g4 et Cavalier d4, ne jamais jouer h3 sans réfléchir (mat en h2)."
+     }
+    }
+   ]
+  },
+  {
+   "id": "refuse",
+   "nom": "Gambit refusé",
+   "description": "Les Noirs ne prennent pas c3 : ils contre-attaquent le centre.",
+   "lignes": [
+    {
+     "id": "refuse-1",
+     "nom": "3…Cf6 4.e5 Cd5",
+     "coups": [
+      {
+       "san": "e4",
+       "explication": "Le pion du Roi prend le centre. Il ouvre aussi la route à la Dame et au Fou de f1."
+      },
+      {
+       "san": "c5",
+       "explication": "Défense sicilienne : les Noirs contestent la case d4 depuis le côté."
+      },
+      {
+       "san": "d4",
+       "explication": "On offre le pion d4 : si les Noirs le prennent, on jouera c3."
+      },
+      {
+       "san": "cxd4",
+       "explication": "Les Noirs prennent."
+      },
+      {
+       "san": "c3",
+       "explication": "Le gambit Smith-Morra : on offre un second pion. En échange, nos pièces sortent très vite."
+      },
+      {
+       "san": "Nf6",
+       "explication": "Les Noirs refusent le pion et attaquent e4."
+      },
+      {
+       "san": "e5",
+       "explication": "Le pion chasse le Cavalier : on gagne de l’espace avec gain de temps."
+      },
+      {
+       "san": "Nd5",
+       "explication": "Le Cavalier était attaqué : il se met à l’abri en d5."
+      },
+      {
+       "san": "Nf3",
+       "explication": "Développement : une pièce de plus entre dans la partie. Attaque le pion en d4, qui n’est pas défendu : il faut réagir."
+      },
+      {
+       "san": "Nc6",
+       "explication": "Développement : une pièce de plus entre dans la partie. Protège le pion en d4, qui était attaqué."
+      },
+      {
+       "san": "cxd4",
+       "explication": "Prend le pion en d4 : c’est un échange, l’autre camp peut reprendre."
+      },
+      {
+       "san": "d6",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      },
+      {
+       "san": "Bc4",
+       "explication": "Développement : une pièce de plus entre dans la partie. Attaque le Cavalier en d5, qui n’est pas défendu : il faut réagir. Le petit roque est maintenant possible."
+      },
+      {
+       "san": "Nb6",
+       "explication": "Le Cavalier était attaqué : il se met à l’abri en b6. Attaque le Fou en c4, qui n’est pas défendu : il faut réagir."
+      },
+      {
+       "san": "Bb5",
+       "explication": "Le Fou était attaqué : il se met à l’abri en b5."
+      },
+      {
+       "san": "dxe5",
+       "explication": "Prend le pion en e5 : c’est un échange, l’autre camp peut reprendre."
+      },
+      {
+       "san": "Nxe5",
+       "explication": "Prend le pion en e5 : c’est un échange, l’autre camp peut reprendre. Vise le pion f7, le point faible près du Roi."
+      },
+      {
+       "san": "Bd7",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Nxd7",
+       "explication": "Prend le Fou en d7 : c’est un échange, l’autre camp peut reprendre."
+      },
+      {
+       "san": "Qxd7",
+       "explication": "Prend le Cavalier en d7, qui ne peut pas être repris."
+      },
+      {
+       "san": "Nc3",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      }
+     ],
+     "ensuite": {
+      "placement": "Pions d4 et e4 (ou e5), Cavalier f3, Fou en d3 ou c4, petit roque.",
+      "plan": "On a un beau centre sans avoir rien donné : développer et garder l’espace.",
+      "piege": "Contre une Dame noire en d5, Cavalier c3 la chasse avec gain de temps."
+     }
+    },
+    {
+     "id": "refuse-2",
+     "nom": "3…d5",
+     "coups": [
+      {
+       "san": "e4",
+       "explication": "Le pion du Roi prend le centre. Il ouvre aussi la route à la Dame et au Fou de f1."
+      },
+      {
+       "san": "c5",
+       "explication": "Défense sicilienne : les Noirs contestent la case d4 depuis le côté."
+      },
+      {
+       "san": "d4",
+       "explication": "On offre le pion d4 : si les Noirs le prennent, on jouera c3."
+      },
+      {
+       "san": "cxd4",
+       "explication": "Les Noirs prennent."
+      },
+      {
+       "san": "c3",
+       "explication": "Le gambit Smith-Morra : on offre un second pion. En échange, nos pièces sortent très vite."
+      },
+      {
+       "san": "d5",
+       "explication": "Les Noirs refusent et ouvrent le centre tout de suite."
+      },
+      {
+       "san": "exd5",
+       "explication": "Prend le pion en d5 : c’est un échange, l’autre camp peut reprendre."
+      },
+      {
+       "san": "Qxd5",
+       "explication": "Prend le pion en d5, qui ne peut pas être repris. Protège le pion en d4, qui était attaqué."
+      },
+      {
+       "san": "cxd4",
+       "explication": "Prend le pion en d4 : c’est un échange, l’autre camp peut reprendre."
+      },
+      {
+       "san": "Nc6",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Nf3",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "e5",
+       "explication": "Le pion s’installe au centre et prend de l’espace."
+      },
+      {
+       "san": "Nc3",
+       "explication": "Développement : une pièce de plus entre dans la partie. Attaque la Dame en d5, qui n’est pas défendue : il faut réagir."
+      },
+      {
+       "san": "Bb4",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Bd2",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Bxc3",
+       "explication": "Prend le Cavalier en c3 : c’est un échange, l’autre camp peut reprendre. Attaque le pion en b2, qui n’est pas défendu : il faut réagir."
+      },
+      {
+       "san": "Bxc3",
+       "explication": "Prend le Fou en c3, qui ne peut pas être repris."
+      },
+      {
+       "san": "e4",
+       "explication": "Le pion s’installe au centre et prend de l’espace. Attaque le Cavalier en f3, qui vaut plus que la pièce qui l’attaque."
+      },
+      {
+       "san": "Ne5",
+       "explication": "Le Cavalier était attaqué : il se met à l’abri en e5. Vise le pion f7, le point faible près du Roi."
+      },
+      {
+       "san": "Nxe5",
+       "explication": "Prend le Cavalier en e5 : c’est un échange, l’autre camp peut reprendre."
+      },
+      {
+       "san": "dxe5",
+       "explication": "Prend le Cavalier en e5 : c’est un échange, l’autre camp peut reprendre."
+      }
+     ],
+     "ensuite": {
+      "placement": "Pions d4 et e4 (ou e5), Cavalier f3, Fou en d3 ou c4, petit roque.",
+      "plan": "On a un beau centre sans avoir rien donné : développer et garder l’espace.",
+      "piege": "Contre une Dame noire en d5, Cavalier c3 la chasse avec gain de temps."
+     }
+    },
+    {
+     "id": "refuse-3",
+     "nom": "3…d3",
+     "coups": [
+      {
+       "san": "e4",
+       "explication": "Le pion du Roi prend le centre. Il ouvre aussi la route à la Dame et au Fou de f1."
+      },
+      {
+       "san": "c5",
+       "explication": "Défense sicilienne : les Noirs contestent la case d4 depuis le côté."
+      },
+      {
+       "san": "d4",
+       "explication": "On offre le pion d4 : si les Noirs le prennent, on jouera c3."
+      },
+      {
+       "san": "cxd4",
+       "explication": "Les Noirs prennent."
+      },
+      {
+       "san": "c3",
+       "explication": "Le gambit Smith-Morra : on offre un second pion. En échange, nos pièces sortent très vite."
+      },
+      {
+       "san": "d3",
+       "explication": "Les Noirs rendent le pion pour gêner notre développement."
+      },
+      {
+       "san": "Bxd3",
+       "explication": "Prend le pion en d3, qui ne peut pas être repris. Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Nc6",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "c4",
+       "explication": "Ce pion conteste le centre depuis le côté."
+      },
+      {
+       "san": "g6",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      },
+      {
+       "san": "Nf3",
+       "explication": "Développement : une pièce de plus entre dans la partie. Le petit roque est maintenant possible."
+      },
+      {
+       "san": "Bg7",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "O-O",
+       "explication": "Le Roi se met à l’abri et la Tour rejoint le jeu."
+      },
+      {
+       "san": "d6",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      },
+      {
+       "san": "h3",
+       "explication": "Le pion h3 enlève la case g4 au Fou et au Cavalier adverses."
+      },
+      {
+       "san": "Nf6",
+       "explication": "Développement : une pièce de plus entre dans la partie. Le petit roque est maintenant possible."
+      },
+      {
+       "san": "Nc3",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "O-O",
+       "explication": "Le Roi se met à l’abri et la Tour rejoint le jeu."
+      },
+      {
+       "san": "Be3",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Nd7",
+       "explication": "Le Cavalier va sur une case plus active pour la suite."
+      },
+      {
+       "san": "Rc1",
+       "explication": "La Tour va sur une case plus active pour la suite."
+      }
+     ],
+     "ensuite": {
+      "placement": "Pions d4 et e4 (ou e5), Cavalier f3, Fou en d3 ou c4, petit roque.",
+      "plan": "On a un beau centre sans avoir rien donné : développer et garder l’espace.",
+      "piege": "Contre une Dame noire en d5, Cavalier c3 la chasse avec gain de temps."
+     }
+    },
+    {
+     "id": "refuse-4",
+     "nom": "3…e5",
+     "coups": [
+      {
+       "san": "e4",
+       "explication": "Le pion du Roi prend le centre. Il ouvre aussi la route à la Dame et au Fou de f1."
+      },
+      {
+       "san": "c5",
+       "explication": "Défense sicilienne : les Noirs contestent la case d4 depuis le côté."
+      },
+      {
+       "san": "d4",
+       "explication": "On offre le pion d4 : si les Noirs le prennent, on jouera c3."
+      },
+      {
+       "san": "cxd4",
+       "explication": "Les Noirs prennent."
+      },
+      {
+       "san": "c3",
+       "explication": "Le gambit Smith-Morra : on offre un second pion. En échange, nos pièces sortent très vite."
+      },
+      {
+       "san": "e5",
+       "explication": "Le pion s’installe au centre et prend de l’espace. Protège le pion en d4, qui était attaqué."
+      },
+      {
+       "san": "cxd4",
+       "explication": "Prend le pion en d4 : c’est un échange, l’autre camp peut reprendre. Attaque le pion en e5, qui n’est pas défendu : il faut réagir."
+      },
+      {
+       "san": "exd4",
+       "explication": "Prend le pion en d4 : c’est un échange, l’autre camp peut reprendre."
+      },
+      {
+       "san": "Nf3",
+       "explication": "Développement : une pièce de plus entre dans la partie. Attaque le pion en d4, qui n’est pas défendu : il faut réagir."
+      },
+      {
+       "san": "Nc6",
+       "explication": "Développement : une pièce de plus entre dans la partie. Protège le pion en d4, qui était attaqué."
+      },
+      {
+       "san": "Nxd4",
+       "explication": "Prend le pion en d4 : c’est un échange, l’autre camp peut reprendre."
+      },
+      {
+       "san": "Nf6",
+       "explication": "Développement : une pièce de plus entre dans la partie. Attaque le pion en e4, qui n’est pas défendu : il faut réagir."
+      },
+      {
+       "san": "Nc3",
+       "explication": "Développement : une pièce de plus entre dans la partie. Protège le pion en e4, qui était attaqué."
+      },
+      {
+       "san": "Bb4",
+       "explication": "Développement : une pièce de plus entre dans la partie. Le petit roque est maintenant possible."
+      },
+      {
+       "san": "Nxc6",
+       "explication": "Prend le Cavalier en c6 : c’est un échange, l’autre camp peut reprendre. Attaque la Dame en d8, qui vaut plus que la pièce qui l’attaque."
+      },
+      {
+       "san": "bxc6",
+       "explication": "Prend le Cavalier en c6, qui ne peut pas être repris."
+      },
+      {
+       "san": "Bd3",
+       "explication": "Développement : une pièce de plus entre dans la partie. Le petit roque est maintenant possible."
+      },
+      {
+       "san": "d5",
+       "explication": "Le pion s’installe au centre et prend de l’espace."
+      },
+      {
+       "san": "exd5",
+       "explication": "Prend le pion en d5 : c’est un échange, l’autre camp peut reprendre. Attaque le pion en c6, qui n’est pas défendu : il faut réagir."
+      },
+      {
+       "san": "Qe7+",
+       "explication": "Échec : le Roi adverse doit réagir tout de suite."
+      },
+      {
+       "san": "Qe2",
+       "explication": "Le petit roque est maintenant possible."
+      }
+     ],
+     "ensuite": {
+      "placement": "Pions d4 et e4 (ou e5), Cavalier f3, Fou en d3 ou c4, petit roque.",
+      "plan": "On a un beau centre sans avoir rien donné : développer et garder l’espace.",
+      "piege": "Contre une Dame noire en d5, Cavalier c3 la chasse avec gain de temps."
+     }
+    },
+    {
+     "id": "refuse-5",
+     "nom": "3…g6",
+     "coups": [
+      {
+       "san": "e4",
+       "explication": "Le pion du Roi prend le centre. Il ouvre aussi la route à la Dame et au Fou de f1."
+      },
+      {
+       "san": "c5",
+       "explication": "Défense sicilienne : les Noirs contestent la case d4 depuis le côté."
+      },
+      {
+       "san": "d4",
+       "explication": "On offre le pion d4 : si les Noirs le prennent, on jouera c3."
+      },
+      {
+       "san": "cxd4",
+       "explication": "Les Noirs prennent."
+      },
+      {
+       "san": "c3",
+       "explication": "Le gambit Smith-Morra : on offre un second pion. En échange, nos pièces sortent très vite."
+      },
+      {
+       "san": "g6",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      },
+      {
+       "san": "cxd4",
+       "explication": "Prend le pion en d4, qui ne peut pas être repris."
+      },
+      {
+       "san": "d5",
+       "explication": "Le pion s’installe au centre et prend de l’espace. Attaque le pion en e4, qui n’est pas défendu : il faut réagir."
+      },
+      {
+       "san": "exd5",
+       "explication": "Prend le pion en d5 : c’est un échange, l’autre camp peut reprendre."
+      },
+      {
+       "san": "Nf6",
+       "explication": "Développement : une pièce de plus entre dans la partie. Attaque le pion en d5, qui n’est pas défendu : il faut réagir."
+      },
+      {
+       "san": "Nc3",
+       "explication": "Développement : une pièce de plus entre dans la partie. Protège le pion en d5, qui était attaqué."
+      },
+      {
+       "san": "Bg7",
+       "explication": "Développement : une pièce de plus entre dans la partie. Le petit roque est maintenant possible."
+      },
+      {
+       "san": "Bb5+",
+       "explication": "Échec : le Roi adverse doit réagir tout de suite. Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Nbd7",
+       "explication": "Développement : une pièce de plus entre dans la partie. Le petit roque est maintenant possible."
+      },
+      {
+       "san": "d6",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      },
+      {
+       "san": "exd6",
+       "explication": "Prend le pion en d6, qui ne peut pas être repris."
+      },
+      {
+       "san": "Qe2+",
+       "explication": "Échec : le Roi adverse doit réagir tout de suite."
+      },
+      {
+       "san": "Qe7",
+       "explication": "Le petit roque est maintenant possible."
+      },
+      {
+       "san": "Bf4",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Qxe2+",
+       "explication": "Prend la Dame en e2 : c’est un échange, l’autre camp peut reprendre. Échec : le Roi adverse doit réagir tout de suite. Attaque le pion en b2, qui n’est pas défendu : il faut réagir."
+      },
+      {
+       "san": "Bxe2",
+       "explication": "Prend la Dame en e2, qui ne peut pas être repris."
+      }
+     ],
+     "ensuite": {
+      "placement": "Pions d4 et e4 (ou e5), Cavalier f3, Fou en d3 ou c4, petit roque.",
+      "plan": "On a un beau centre sans avoir rien donné : développer et garder l’espace.",
+      "piege": "Contre une Dame noire en d5, Cavalier c3 la chasse avec gain de temps."
+     }
+    },
+    {
+     "id": "refuse-6",
+     "nom": "3…e6",
+     "coups": [
+      {
+       "san": "e4",
+       "explication": "Le pion du Roi prend le centre. Il ouvre aussi la route à la Dame et au Fou de f1."
+      },
+      {
+       "san": "c5",
+       "explication": "Défense sicilienne : les Noirs contestent la case d4 depuis le côté."
+      },
+      {
+       "san": "d4",
+       "explication": "On offre le pion d4 : si les Noirs le prennent, on jouera c3."
+      },
+      {
+       "san": "cxd4",
+       "explication": "Les Noirs prennent."
+      },
+      {
+       "san": "c3",
+       "explication": "Le gambit Smith-Morra : on offre un second pion. En échange, nos pièces sortent très vite."
+      },
+      {
+       "san": "e6",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      },
+      {
+       "san": "cxd4",
+       "explication": "Prend le pion en d4, qui ne peut pas être repris."
+      },
+      {
+       "san": "d5",
+       "explication": "Le pion s’installe au centre et prend de l’espace. Attaque le pion en e4, qui n’est pas défendu : il faut réagir."
+      },
+      {
+       "san": "e5",
+       "explication": "Le pion s’installe au centre et prend de l’espace."
+      },
+      {
+       "san": "Nc6",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Nf3",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Nge7",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Na3",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Nf5",
+       "explication": "Le Cavalier va sur une case plus active pour la suite."
+      },
+      {
+       "san": "Nc2",
+       "explication": "Le Cavalier va sur une case plus active pour la suite."
+      },
+      {
+       "san": "Bd7",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Bd3",
+       "explication": "Développement : une pièce de plus entre dans la partie. Le petit roque est maintenant possible."
+      },
+      {
+       "san": "Qb6",
+       "explication": "La Dame va sur une case plus active pour la suite."
+      },
+      {
+       "san": "O-O",
+       "explication": "Le Roi se met à l’abri et la Tour rejoint le jeu."
+      },
+      {
+       "san": "a5",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      },
+      {
+       "san": "Kh1",
+       "explication": "Le Roi va sur une case plus active pour la suite."
+      }
+     ],
+     "ensuite": {
+      "placement": "Pions d4 et e4 (ou e5), Cavalier f3, Fou en d3 ou c4, petit roque.",
+      "plan": "On a un beau centre sans avoir rien donné : développer et garder l’espace.",
+      "piege": "Contre une Dame noire en d5, Cavalier c3 la chasse avec gain de temps."
+     }
+    },
+    {
+     "id": "refuse-7",
+     "nom": "3…Cc6",
+     "coups": [
+      {
+       "san": "e4",
+       "explication": "Le pion du Roi prend le centre. Il ouvre aussi la route à la Dame et au Fou de f1."
+      },
+      {
+       "san": "c5",
+       "explication": "Défense sicilienne : les Noirs contestent la case d4 depuis le côté."
+      },
+      {
+       "san": "d4",
+       "explication": "On offre le pion d4 : si les Noirs le prennent, on jouera c3."
+      },
+      {
+       "san": "cxd4",
+       "explication": "Les Noirs prennent."
+      },
+      {
+       "san": "c3",
+       "explication": "Le gambit Smith-Morra : on offre un second pion. En échange, nos pièces sortent très vite."
+      },
+      {
+       "san": "Nc6",
+       "explication": "Développement : une pièce de plus entre dans la partie. Protège le pion en d4, qui était attaqué."
+      },
+      {
+       "san": "cxd4",
+       "explication": "Prend le pion en d4 : c’est un échange, l’autre camp peut reprendre."
+      },
+      {
+       "san": "d5",
+       "explication": "Le pion s’installe au centre et prend de l’espace. Attaque le pion en e4, qui n’est pas défendu : il faut réagir."
+      },
+      {
+       "san": "exd5",
+       "explication": "Prend le pion en d5 : c’est un échange, l’autre camp peut reprendre. Attaque le Cavalier en c6, qui vaut plus que la pièce qui l’attaque."
+      },
+      {
+       "san": "Qxd5",
+       "explication": "Prend le pion en d5, qui ne peut pas être repris."
+      },
+      {
+       "san": "Nf3",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "e5",
+       "explication": "Le pion s’installe au centre et prend de l’espace."
+      },
+      {
+       "san": "Nc3",
+       "explication": "Développement : une pièce de plus entre dans la partie. Attaque la Dame en d5, qui n’est pas défendue : il faut réagir."
+      },
+      {
+       "san": "Bb4",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Bd2",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Bxc3",
+       "explication": "Prend le Cavalier en c3 : c’est un échange, l’autre camp peut reprendre. Attaque le pion en b2, qui n’est pas défendu : il faut réagir."
+      },
+      {
+       "san": "Bxc3",
+       "explication": "Prend le Fou en c3, qui ne peut pas être repris."
+      },
+      {
+       "san": "e4",
+       "explication": "Le pion s’installe au centre et prend de l’espace. Attaque le Cavalier en f3, qui vaut plus que la pièce qui l’attaque."
+      },
+      {
+       "san": "Ne5",
+       "explication": "Le Cavalier était attaqué : il se met à l’abri en e5. Vise le pion f7, le point faible près du Roi."
+      },
+      {
+       "san": "Nxe5",
+       "explication": "Prend le Cavalier en e5 : c’est un échange, l’autre camp peut reprendre."
+      },
+      {
+       "san": "dxe5",
+       "explication": "Prend le Cavalier en e5 : c’est un échange, l’autre camp peut reprendre."
+      }
+     ],
+     "ensuite": {
+      "placement": "Pions d4 et e4 (ou e5), Cavalier f3, Fou en d3 ou c4, petit roque.",
+      "plan": "On a un beau centre sans avoir rien donné : développer et garder l’espace.",
+      "piege": "Contre une Dame noire en d5, Cavalier c3 la chasse avec gain de temps."
+     }
+    },
+    {
+     "id": "refuse-8",
+     "nom": "3…Da5",
+     "coups": [
+      {
+       "san": "e4",
+       "explication": "Le pion du Roi prend le centre. Il ouvre aussi la route à la Dame et au Fou de f1."
+      },
+      {
+       "san": "c5",
+       "explication": "Défense sicilienne : les Noirs contestent la case d4 depuis le côté."
+      },
+      {
+       "san": "d4",
+       "explication": "On offre le pion d4 : si les Noirs le prennent, on jouera c3."
+      },
+      {
+       "san": "cxd4",
+       "explication": "Les Noirs prennent."
+      },
+      {
+       "san": "c3",
+       "explication": "Le gambit Smith-Morra : on offre un second pion. En échange, nos pièces sortent très vite."
+      },
+      {
+       "san": "Qa5",
+       "explication": "La Dame va sur une case plus active pour la suite."
+      },
+      {
+       "san": "Nf3",
+       "explication": "Développement : une pièce de plus entre dans la partie. Attaque le pion en d4, qui n’est pas défendu : il faut réagir."
+      },
+      {
+       "san": "Nc6",
+       "explication": "Développement : une pièce de plus entre dans la partie. Protège le pion en d4, qui était attaqué."
+      },
+      {
+       "san": "b4",
+       "explication": "Attaque la Dame en a5, qui vaut plus que la pièce qui l’attaque."
+      },
+      {
+       "san": "Qc7",
+       "explication": "La Dame était attaquée : elle se met à l’abri en c7."
+      },
+      {
+       "san": "b5",
+       "explication": "Attaque le Cavalier en c6, qui vaut plus que la pièce qui l’attaque."
+      },
+      {
+       "san": "Ne5",
+       "explication": "Le Cavalier était attaqué : il se met à l’abri en e5."
+      },
+      {
+       "san": "Nxe5",
+       "explication": "Prend le Cavalier en e5 : c’est un échange, l’autre camp peut reprendre. Vise le pion f7, le point faible près du Roi."
+      },
+      {
+       "san": "Qxe5",
+       "explication": "Prend le Cavalier en e5, qui ne peut pas être repris. Attaque le pion en e4, qui n’est pas défendu : il faut réagir. Protège le pion en d4, qui était attaqué."
+      },
+      {
+       "san": "Qxd4",
+       "explication": "Prend le pion en d4 : c’est un échange, l’autre camp peut reprendre. Attaque la Dame en e5, qui n’est pas défendue : il faut réagir. Protège le pion en e4, qui était attaqué."
+      },
+      {
+       "san": "Qc7",
+       "explication": "La Dame était attaquée : elle se met à l’abri en c7."
+      },
+      {
+       "san": "Bc4",
+       "explication": "Développement : une pièce de plus entre dans la partie. Vise le pion f7, le point faible près du Roi. Le petit roque est maintenant possible."
+      },
+      {
+       "san": "e6",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      },
+      {
+       "san": "O-O",
+       "explication": "Le Roi se met à l’abri et la Tour rejoint le jeu."
+      }
+     ],
+     "ensuite": {
+      "placement": "Pions d4 et e4 (ou e5), Cavalier f3, Fou en d3 ou c4, petit roque.",
+      "plan": "On a un beau centre sans avoir rien donné : développer et garder l’espace.",
+      "piege": "Contre une Dame noire en d5, Cavalier c3 la chasse avec gain de temps."
+     },
+     "aVerifier": "Ligne rare (3…Da5) : suite à vérifier sur l’explorateur Lichess."
+    }
+   ]
+  }
+ ]
+}

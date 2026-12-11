@@ -1,0 +1,154 @@
+{
+  "ouvertures": [
+    {
+      "id": "italienne",
+      "nom": "Partie italienne",
+      "couleur": "blancs",
+      "vague": 1,
+      "statut": "pret",
+      "description": "Le Fou va en c4 viser f7, le point faible des Noirs. Simple, actif, idéal pour attaquer.",
+      "note": 5,
+      "pourquoi": "Le meilleur départ : des principes simples (centre, développement, f7) et beaucoup de pièges à ton niveau."
+    },
+    {
+      "id": "smith-morra",
+      "nom": "Gambit Smith-Morra",
+      "couleur": "blancs",
+      "vague": 1,
+      "statut": "pret",
+      "description": "Contre la Sicilienne, on offre un pion pour sortir les pièces très vite et attaquer.",
+      "note": 4,
+      "pourquoi": "Très efficace en club contre la Sicilienne, que tu verras souvent. Un peu moins solide au-dessus de 2000."
+    },
+    {
+      "id": "contre-italienne",
+      "nom": "Contre la Partie italienne",
+      "couleur": "noirs",
+      "vague": 1,
+      "statut": "pret",
+      "description": "Avec 1…e5, tenir face au Fou en c4 et éviter les pièges sur f7.",
+      "note": 5,
+      "pourquoi": "Indispensable : c’est l’ouverture que tu rencontreras le plus avec les Noirs. Elle protège f7."
+    },
+    {
+      "id": "evans",
+      "nom": "Gambit Évans",
+      "couleur": "blancs",
+      "vague": 2,
+      "statut": "pret",
+      "description": "Dans l'italienne, le pion b4 est offert pour gagner du temps et ouvrir le jeu.",
+      "note": 3,
+      "pourquoi": "Spectaculaire et instructif, mais le pion donné demande de la précision. À garder comme arme surprise."
+    },
+    {
+      "id": "ecossaise",
+      "nom": "Partie écossaise",
+      "couleur": "blancs",
+      "vague": 2,
+      "statut": "pret",
+      "description": "On ouvre le centre dès le 3e coup avec le pion d4 : un jeu clair et actif.",
+      "note": 4,
+      "pourquoi": "Jeu clair dès le 3e coup, moins de théorie que l’Espagnole. Une très bonne alternative à l’Italienne."
+    },
+    {
+      "id": "contre-espagnole",
+      "nom": "Contre l'Espagnole",
+      "couleur": "noirs",
+      "vague": 2,
+      "statut": "pret",
+      "description": "Face au Fou en b5, des positions solides et les réponses aux pièges connus.",
+      "note": 3,
+      "pourquoi": "Solide, mais beaucoup de théorie, et l’Espagnole est moins fréquente à ton niveau."
+    },
+    {
+      "id": "francaise-avance",
+      "nom": "Française, variante d'avance",
+      "couleur": "blancs",
+      "vague": 3,
+      "statut": "pret",
+      "description": "Contre 1…e6, on pousse le pion en e5 pour prendre de l'espace et gêner les Noirs.",
+      "note": 4,
+      "pourquoi": "Un plan simple et toujours le même : espace avec e5, chaîne de pions, attaque à l’aile roi."
+    },
+    {
+      "id": "caro-kann-avance",
+      "nom": "Caro-Kann, variante d'avance",
+      "couleur": "blancs",
+      "vague": 3,
+      "statut": "pret",
+      "description": "Contre 1…c6, le pion e5 donne de l'espace et des chances d'attaque à l'aile roi.",
+      "note": 4,
+      "pourquoi": "Même idée que contre la Française : de l’espace et un plan clair, sans théorie lourde."
+    },
+    {
+      "id": "contre-scandinave",
+      "nom": "Contre la Scandinave",
+      "couleur": "blancs",
+      "vague": 3,
+      "statut": "pret",
+      "description": "Quand les Noirs jouent 1…d5, on prend et on gagne du temps en chassant la Dame.",
+      "note": 4,
+      "pourquoi": "Simple et fréquent en ligne : on développe en chassant la Dame noire."
+    },
+    {
+      "id": "contre-pirc-moderne",
+      "nom": "Contre la Pirc et la Moderne",
+      "couleur": "blancs",
+      "vague": 4,
+      "statut": "pret",
+      "description": "Contre g6 et d6 : Fou en e3, Dame en d2, grand roque et attaque sur le Roi.",
+      "note": 3,
+      "pourquoi": "Un plan d’attaque très clair, mais ces défenses sont assez rares à ton niveau."
+    },
+    {
+      "id": "contre-ecossaise",
+      "nom": "Contre l'Écossaise",
+      "couleur": "noirs",
+      "vague": 4,
+      "statut": "pret",
+      "description": "Quand les Blancs ouvrent avec d4, développer vite et contre-attaquer le centre.",
+      "note": 4,
+      "pourquoi": "Des réponses saines et faciles à retenir, avec le piège de la Dame f6 sur f2."
+    },
+    {
+      "id": "contre-gambits",
+      "nom": "Contre les gambits",
+      "couleur": "noirs",
+      "vague": 4,
+      "statut": "pret",
+      "description": "Gambit danois, gambit du Roi, gambit Göring : survivre à l'attaque et garder l'avantage.",
+      "note": 5,
+      "pourquoi": "Prioritaire pour toi : tu subis des attaques rapides avec les Noirs. Ici, on les désamorce avec d5."
+    },
+    {
+      "id": "gambit-dame-refuse",
+      "nom": "Gambit Dame refusé",
+      "couleur": "noirs",
+      "vague": 5,
+      "statut": "pret",
+      "description": "Contre 1.d4, le pion d5 tient le centre : une défense solide et classique.",
+      "note": 4,
+      "pourquoi": "La défense classique contre 1.d4 : solide, logique, avec le plan de libération de Capablanca."
+    },
+    {
+      "id": "contre-londres",
+      "nom": "Contre le Système de Londres",
+      "couleur": "noirs",
+      "vague": 5,
+      "statut": "pret",
+      "description": "Face au Fou en f4 et au triangle de pions, un plan simple pour égaliser.",
+      "note": 4,
+      "pourquoi": "Le Londres est partout en ligne. Un plan simple (c5, Cavalier c6, Dame b6) suffit pour égaliser."
+    },
+    {
+      "id": "contre-c4-cf3",
+      "nom": "Contre 1.c4 et 1.Cf3",
+      "couleur": "noirs",
+      "vague": 5,
+      "statut": "pret",
+      "description": "Contre l'Anglaise et l'ouverture Réti, des positions saines sans théorie lourde.",
+      "note": 3,
+      "pourquoi": "Utile pour ne pas être surpris, mais ces ouvertures sont rares à ton niveau."
+    }
+  ]
+}

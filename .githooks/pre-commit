@@ -1,0 +1,8 @@
+#!/bin/sh
+# Avant chaque commit : tous les tests (dont le rejeu de TOUTES les lignes d'ouverture).
+npm test --silent
+if [ $? -ne 0 ]; then
+  echo ""
+  echo "Tests en échec : commit annulé. Corrige les erreurs ci-dessus (ou lance « npm run version »)."
+  exit 1
+fi

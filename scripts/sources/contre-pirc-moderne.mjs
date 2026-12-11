@@ -1,0 +1,66 @@
+export default {
+  id: 'contre-pirc-moderne',
+  nom: 'Contre la Pirc et la Moderne',
+  couleur: 'blancs',
+  description: 'Contre g6 et d6 : Fou en e3, Dame en d2, grand roque et attaque sur le Roi.',
+  notes: {
+    'e4 d6': 'Défense Pirc : les Noirs laissent le centre aux Blancs pour l’attaquer plus tard.',
+    'e4 d6 d4': 'On prend tout le centre avec deux pions.',
+    'e4 d6 d4 Nf6': 'Le Cavalier attaque e4.',
+    'e4 d6 d4 Nf6 Nc3': 'Le Cavalier défend e4 en se développant.',
+    'e4 d6 d4 Nf6 Nc3 g6': 'Les Noirs préparent Fou g7 : le Fou visera notre centre de loin.',
+    'e4 d6 d4 Nf6 Nc3 g6 Be3':
+      'Le plan d’attaque : Fou e3, Dame d2, puis Fou h6 pour échanger le Fou g7 qui protège le Roi noir.',
+    'e4 d6 d4 Nf6 Nc3 g6 Be3 Bg7 Qd2':
+      'La Dame et le Fou sur la même diagonale : on prépare Fou h6 et le grand roque.',
+    'e4 g6': 'Défense moderne : comme la Pirc, mais le Cavalier g8 attend.',
+    'e4 g6 d4': 'On prend tout le centre.',
+    'e4 g6 d4 Bg7': 'Le Fou vise notre pion d4 de loin.',
+    'e4 g6 d4 Bg7 Nc3': 'Le Cavalier protège e4 et se développe.',
+    'e4 g6 d4 Bg7 Nc3 d6 Be3': 'Même plan que contre la Pirc : Fou e3, Dame d2, grand roque.',
+  },
+  chapitres: [
+    {
+      id: 'pirc',
+      nom: 'Pirc : 1…d6 2.d4 Cf6 3.Cc3 g6',
+      description: 'On joue Fou e3, Dame d2, pion f3 si besoin, grand roque et attaque avec h4-h5.',
+      base: 'e4 d6 d4 Nf6 Nc3',
+      ensuite: {
+        placement: 'Fou e3, Dame d2, pion f3, grand roque, Fou f1 en d3 ou e2. Pion h4 pour attaquer.',
+        plan: 'Échanger le Fou g7 avec Fou h6, puis ouvrir la colonne h avec h4-h5 contre le Roi noir roqué.',
+        piege: 'Le Cavalier noir veut venir en g4 pour attaquer le Fou e3 : le pion f3 lui enlève cette case.',
+      },
+      lignes: [
+        { nom: '4…Fg7 5.Dd2 c6', coups: 'g6 Be3 Bg7 Qd2 c6 Bh6 Bxh6 Qxh6 Qa5 Bd3 c5 d5 Nbd7 Nf3 c4 Bxc4' },
+        { nom: '4…Fg7 5.Dd2 O-O', coups: 'g6 Be3 Bg7 Qd2 O-O O-O-O c6 f3 b5 h4 h5 Kb1 Qc7 g4' },
+        { nom: '4…Fg7 5.Dd2 Cg4', coups: 'g6 Be3 Bg7 Qd2 Ng4 Bg5 h6 Bh4 g5 Bg3 e5 Nf3 exd4 Nxd4 Nc6 Bb5' },
+        { nom: '4…c6', coups: 'g6 Be3 c6 Qd2 b5 Bd3 Nbd7 Nf3 e5 O-O Bb7 dxe5 dxe5 a4 a6 axb5' },
+        { nom: '4…Cg4', coups: 'g6 Be3 Ng4 Bg5 h6 Bh4 Bg7 Qd2 g5 Bg3 e5 Nf3 exd4 Nxd4 Nc6 Bb5' },
+        { nom: '4…a6', coups: 'g6 Be3 a6 h3 Bg7 f4 O-O Nf3 b5 e5 Nfd7 h4 c5 h5 Nc6 hxg6' },
+        { nom: '3…e5', coups: 'e5 Nf3 Nbd7 Bc4 Be7 O-O O-O Re1 c6 a4 b6 d5 cxd5 Nxd5 Bb7 b3' },
+        { nom: '3…c6', coups: 'c6 f4 Qa5 Bd3 e5 Nf3 Bg4 Be3 Nbd7 O-O Be7 h3 Bxf3 Qxf3 O-O Ne2' },
+      ],
+    },
+    {
+      id: 'moderne',
+      nom: 'Moderne : 1…g6',
+      description: 'Le Fou noir sort en g7 avant le Cavalier. Même plan d’attaque.',
+      base: 'e4 g6 d4 Bg7 Nc3',
+      ensuite: {
+        placement: 'Fou e3, Dame d2, pion f3, grand roque. Le Cavalier g1 peut aller en e2 ou f3.',
+        plan: 'Garder le centre solide, puis attaquer à l’aile roi avec h4-h5 et Fou h6.',
+        piege: 'Si les Noirs jouent c5, on garde le centre fermé avec d5 : leur Fou g7 mord alors dans le vide.',
+      },
+      lignes: [
+        { nom: '3…d6 4.Fe3 a6', coups: 'd6 Be3 a6 Qd2 b5 f3 Nd7 h4 h5 Nh3 Bb7 Ng5 Ngf6 O-O-O e6 Kb1' },
+        { nom: '3…d6 4.Fe3 c6', coups: 'd6 Be3 c6 Qd2 b5 Bd3 Nd7 Nf3 Qc7 O-O Ngf6 Bh6 O-O Ne2 c5 c3' },
+        { nom: '3…d6 4.Fe3 Cf6', coups: 'd6 Be3 Nf6 Qd2 c6 Bh6 Bxh6 Qxh6 Qa5 Bd3 c5 d5 Nbd7 Nf3 c4 Bxc4' },
+        { nom: '3…d6 4.Fe3 Cc6', coups: 'd6 Be3 Nc6 Qd2 e5 Nge2 Nf6 f3 O-O O-O-O exd4 Nxd4 Nxd4 Bxd4 Be6 g4' },
+        { nom: '3…d6 4.Fe3 Cd7', coups: 'd6 Be3 Nd7 Qd2 a6 h4 h5 Nh3 b5 Ng5 Bb7 O-O-O e6 Bd3 Qe7 d5' },
+        { nom: '3…c6', coups: 'c6 Nf3 d5 h3 dxe4 Nxe4 Nd7 Bc4 Ngf6 Nxf6+ Nxf6 O-O O-O Re1 Bf5 c3' },
+        { nom: '3…c5', coups: 'c5 dxc5 Qa5 Bd2 Qxc5 Nd5 Na6 Nf3 e6 Bc3 Bxc3+ Nxc3 Nf6 Qd2 O-O' },
+        { nom: '3…a6', coups: 'a6 Be3 b5 Qd2 Bb7 f3 d6 h4 h5 Nh3 Nd7 Ng5 Ngf6 O-O-O e6 Kb1' },
+      ],
+    },
+  ],
+};

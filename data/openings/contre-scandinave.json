@@ -1,0 +1,1524 @@
+{
+ "id": "contre-scandinave",
+ "nom": "Contre la Scandinave",
+ "couleur": "blancs",
+ "description": "Quand les Noirs jouent 1…d5, on prend et on gagne du temps en chassant la Dame.",
+ "chapitres": [
+  {
+   "id": "dxd5",
+   "nom": "2…Dxd5 3.Cc3",
+   "description": "La Dame reprend. Nos pièces sortent en la chassant.",
+   "lignes": [
+    {
+     "id": "dxd5-1",
+     "nom": "3…Da5 4.d4 Cf6 5.Cf3 c6",
+     "coups": [
+      {
+       "san": "e4",
+       "explication": "Le pion du Roi prend le centre. Il ouvre aussi la route à la Dame et au Fou de f1."
+      },
+      {
+       "san": "d5",
+       "explication": "Défense scandinave : les Noirs attaquent e4 dès le premier coup."
+      },
+      {
+       "san": "exd5",
+       "explication": "On prend : le pion noir disparaît du centre."
+      },
+      {
+       "san": "Qxd5",
+       "explication": "La Dame reprend. Elle est sortie très tôt : on va la chasser."
+      },
+      {
+       "san": "Nc3",
+       "explication": "Le Cavalier sort en attaquant la Dame : un développement avec gain de temps."
+      },
+      {
+       "san": "Qa5",
+       "explication": "La case la plus jouée : la Dame cloue le Cavalier c3 si d2 bouge."
+      },
+      {
+       "san": "d4",
+       "explication": "On prend le centre. Le pion d4 ouvre la route au Fou c1."
+      },
+      {
+       "san": "Nf6",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Nf3",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "c6",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      },
+      {
+       "san": "Bc4",
+       "explication": "Développement : une pièce de plus entre dans la partie. Vise le pion f7, le point faible près du Roi. Le petit roque est maintenant possible."
+      },
+      {
+       "san": "Bf5",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Bd2",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "e6",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      },
+      {
+       "san": "Nd5",
+       "explication": "Le Cavalier va sur une case plus active pour la suite."
+      },
+      {
+       "san": "Qd8",
+       "explication": "La Dame était attaquée : elle se met à l’abri en d8."
+      },
+      {
+       "san": "Nxf6+",
+       "explication": "Prend le Cavalier en f6 : c’est un échange, l’autre camp peut reprendre. Échec : le Roi adverse doit réagir tout de suite."
+      },
+      {
+       "san": "gxf6",
+       "explication": "Prend le Cavalier en f6, qui ne peut pas être repris."
+      },
+      {
+       "san": "Bb3",
+       "explication": "Le Fou va sur une case plus active pour la suite."
+      },
+      {
+       "san": "Nd7",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Qe2",
+       "explication": "La Dame va sur une case plus active pour la suite."
+      }
+     ],
+     "ensuite": {
+      "placement": "Pion d4, Cavaliers c3 et f3, Fou c4, Fou d2, petit roque. Parfois Dame e2 et grand roque.",
+      "plan": "Chaque coup qui attaque la Dame est un temps gagné. Puis on joue au centre avec Tour en e1 et d4-d5.",
+      "piege": "Avec la Dame noire en a5, faire attention au Fou b4 qui cloue le Cavalier c3."
+     }
+    },
+    {
+     "id": "dxd5-2",
+     "nom": "3…Da5 4.d4 Cf6 5.Cf3 Ff5",
+     "coups": [
+      {
+       "san": "e4",
+       "explication": "Le pion du Roi prend le centre. Il ouvre aussi la route à la Dame et au Fou de f1."
+      },
+      {
+       "san": "d5",
+       "explication": "Défense scandinave : les Noirs attaquent e4 dès le premier coup."
+      },
+      {
+       "san": "exd5",
+       "explication": "On prend : le pion noir disparaît du centre."
+      },
+      {
+       "san": "Qxd5",
+       "explication": "La Dame reprend. Elle est sortie très tôt : on va la chasser."
+      },
+      {
+       "san": "Nc3",
+       "explication": "Le Cavalier sort en attaquant la Dame : un développement avec gain de temps."
+      },
+      {
+       "san": "Qa5",
+       "explication": "La case la plus jouée : la Dame cloue le Cavalier c3 si d2 bouge."
+      },
+      {
+       "san": "d4",
+       "explication": "On prend le centre. Le pion d4 ouvre la route au Fou c1."
+      },
+      {
+       "san": "Nf6",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Nf3",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Bf5",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Bc4",
+       "explication": "Développement : une pièce de plus entre dans la partie. Vise le pion f7, le point faible près du Roi. Le petit roque est maintenant possible."
+      },
+      {
+       "san": "e6",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      },
+      {
+       "san": "Bd2",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Bb4",
+       "explication": "Développement : une pièce de plus entre dans la partie. Le petit roque est maintenant possible."
+      },
+      {
+       "san": "a3",
+       "explication": "Attaque le Fou en b4, qui vaut plus que la pièce qui l’attaque. Le pion a3 enlève la case b4 au Fou et au Cavalier adverses."
+      },
+      {
+       "san": "Bxc3",
+       "explication": "Prend le Cavalier en c3 : c’est un échange, l’autre camp peut reprendre. Attaque le pion en b2, qui n’est pas défendu : il faut réagir."
+      },
+      {
+       "san": "Bxc3",
+       "explication": "Prend le Fou en c3 : c’est un échange, l’autre camp peut reprendre. Attaque la Dame en a5, qui n’est pas défendue : il faut réagir."
+      },
+      {
+       "san": "Qb6",
+       "explication": "La Dame était attaquée : elle se met à l’abri en b6."
+      },
+      {
+       "san": "O-O",
+       "explication": "Le Roi se met à l’abri et la Tour rejoint le jeu."
+      },
+      {
+       "san": "Nc6",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "a4",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      }
+     ],
+     "ensuite": {
+      "placement": "Pion d4, Cavaliers c3 et f3, Fou c4, Fou d2, petit roque. Parfois Dame e2 et grand roque.",
+      "plan": "Chaque coup qui attaque la Dame est un temps gagné. Puis on joue au centre avec Tour en e1 et d4-d5.",
+      "piege": "Avec la Dame noire en a5, faire attention au Fou b4 qui cloue le Cavalier c3."
+     }
+    },
+    {
+     "id": "dxd5-3",
+     "nom": "3…Da5 4.d4 Cf6 5.Cf3 Fg4",
+     "coups": [
+      {
+       "san": "e4",
+       "explication": "Le pion du Roi prend le centre. Il ouvre aussi la route à la Dame et au Fou de f1."
+      },
+      {
+       "san": "d5",
+       "explication": "Défense scandinave : les Noirs attaquent e4 dès le premier coup."
+      },
+      {
+       "san": "exd5",
+       "explication": "On prend : le pion noir disparaît du centre."
+      },
+      {
+       "san": "Qxd5",
+       "explication": "La Dame reprend. Elle est sortie très tôt : on va la chasser."
+      },
+      {
+       "san": "Nc3",
+       "explication": "Le Cavalier sort en attaquant la Dame : un développement avec gain de temps."
+      },
+      {
+       "san": "Qa5",
+       "explication": "La case la plus jouée : la Dame cloue le Cavalier c3 si d2 bouge."
+      },
+      {
+       "san": "d4",
+       "explication": "On prend le centre. Le pion d4 ouvre la route au Fou c1."
+      },
+      {
+       "san": "Nf6",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Nf3",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Bg4",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "h3",
+       "explication": "Attaque le Fou en g4, qui vaut plus que la pièce qui l’attaque. Le pion h3 enlève la case g4 au Fou et au Cavalier adverses."
+      },
+      {
+       "san": "Bh5",
+       "explication": "Le Fou était attaqué : il se met à l’abri en h5."
+      },
+      {
+       "san": "g4",
+       "explication": "Attaque le Fou en h5, qui vaut plus que la pièce qui l’attaque."
+      },
+      {
+       "san": "Bg6",
+       "explication": "Le Fou était attaqué : il se met à l’abri en g6."
+      },
+      {
+       "san": "Ne5",
+       "explication": "Vise le pion f7, le point faible près du Roi."
+      },
+      {
+       "san": "e6",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      },
+      {
+       "san": "Bg2",
+       "explication": "Développement : une pièce de plus entre dans la partie. Attaque le pion en b7, qui n’est pas défendu : il faut réagir. Le petit roque est maintenant possible."
+      },
+      {
+       "san": "c6",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      },
+      {
+       "san": "h4",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      },
+      {
+       "san": "Nbd7",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Nxd7",
+       "explication": "Prend le Cavalier en d7 : c’est un échange, l’autre camp peut reprendre."
+      }
+     ],
+     "ensuite": {
+      "placement": "Pion d4, Cavaliers c3 et f3, Fou c4, Fou d2, petit roque. Parfois Dame e2 et grand roque.",
+      "plan": "Chaque coup qui attaque la Dame est un temps gagné. Puis on joue au centre avec Tour en e1 et d4-d5.",
+      "piege": "Avec la Dame noire en a5, faire attention au Fou b4 qui cloue le Cavalier c3."
+     }
+    },
+    {
+     "id": "dxd5-4",
+     "nom": "3…Da5 4.d4 c6",
+     "coups": [
+      {
+       "san": "e4",
+       "explication": "Le pion du Roi prend le centre. Il ouvre aussi la route à la Dame et au Fou de f1."
+      },
+      {
+       "san": "d5",
+       "explication": "Défense scandinave : les Noirs attaquent e4 dès le premier coup."
+      },
+      {
+       "san": "exd5",
+       "explication": "On prend : le pion noir disparaît du centre."
+      },
+      {
+       "san": "Qxd5",
+       "explication": "La Dame reprend. Elle est sortie très tôt : on va la chasser."
+      },
+      {
+       "san": "Nc3",
+       "explication": "Le Cavalier sort en attaquant la Dame : un développement avec gain de temps."
+      },
+      {
+       "san": "Qa5",
+       "explication": "La case la plus jouée : la Dame cloue le Cavalier c3 si d2 bouge."
+      },
+      {
+       "san": "d4",
+       "explication": "On prend le centre. Le pion d4 ouvre la route au Fou c1."
+      },
+      {
+       "san": "c6",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      },
+      {
+       "san": "Nf3",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Nf6",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Bc4",
+       "explication": "Développement : une pièce de plus entre dans la partie. Vise le pion f7, le point faible près du Roi. Le petit roque est maintenant possible."
+      },
+      {
+       "san": "Bf5",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Bd2",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "e6",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      },
+      {
+       "san": "Nd5",
+       "explication": "Le Cavalier va sur une case plus active pour la suite."
+      },
+      {
+       "san": "Qd8",
+       "explication": "La Dame était attaquée : elle se met à l’abri en d8."
+      },
+      {
+       "san": "Nxf6+",
+       "explication": "Prend le Cavalier en f6 : c’est un échange, l’autre camp peut reprendre. Échec : le Roi adverse doit réagir tout de suite."
+      },
+      {
+       "san": "gxf6",
+       "explication": "Prend le Cavalier en f6, qui ne peut pas être repris."
+      },
+      {
+       "san": "Bb3",
+       "explication": "Le Fou va sur une case plus active pour la suite."
+      },
+      {
+       "san": "Nd7",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Qe2",
+       "explication": "La Dame va sur une case plus active pour la suite."
+      }
+     ],
+     "ensuite": {
+      "placement": "Pion d4, Cavaliers c3 et f3, Fou c4, Fou d2, petit roque. Parfois Dame e2 et grand roque.",
+      "plan": "Chaque coup qui attaque la Dame est un temps gagné. Puis on joue au centre avec Tour en e1 et d4-d5.",
+      "piege": "Avec la Dame noire en a5, faire attention au Fou b4 qui cloue le Cavalier c3."
+     }
+    },
+    {
+     "id": "dxd5-5",
+     "nom": "3…Dd6 4.d4 Cf6 5.Cf3 a6",
+     "coups": [
+      {
+       "san": "e4",
+       "explication": "Le pion du Roi prend le centre. Il ouvre aussi la route à la Dame et au Fou de f1."
+      },
+      {
+       "san": "d5",
+       "explication": "Défense scandinave : les Noirs attaquent e4 dès le premier coup."
+      },
+      {
+       "san": "exd5",
+       "explication": "On prend : le pion noir disparaît du centre."
+      },
+      {
+       "san": "Qxd5",
+       "explication": "La Dame reprend. Elle est sortie très tôt : on va la chasser."
+      },
+      {
+       "san": "Nc3",
+       "explication": "Le Cavalier sort en attaquant la Dame : un développement avec gain de temps."
+      },
+      {
+       "san": "Qd6",
+       "explication": "Une autre case : la Dame est moins exposée, mais elle reste au milieu."
+      },
+      {
+       "san": "d4",
+       "explication": "Le pion s’installe au centre et prend de l’espace."
+      },
+      {
+       "san": "Nf6",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Nf3",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "a6",
+       "explication": "Le pion a6 enlève la case b5 au Fou et au Cavalier adverses."
+      },
+      {
+       "san": "g3",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      },
+      {
+       "san": "Bg4",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Bg2",
+       "explication": "Développement : une pièce de plus entre dans la partie. Le petit roque est maintenant possible."
+      },
+      {
+       "san": "Nc6",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "O-O",
+       "explication": "Le Roi se met à l’abri et la Tour rejoint le jeu."
+      },
+      {
+       "san": "O-O-O",
+       "explication": "Le Roi se met à l’abri et la Tour rejoint le jeu."
+      },
+      {
+       "san": "d5",
+       "explication": "Le pion s’installe au centre et prend de l’espace. Attaque le Cavalier en c6, qui vaut plus que la pièce qui l’attaque."
+      },
+      {
+       "san": "Ne5",
+       "explication": "Le Cavalier était attaqué : il se met à l’abri en e5."
+      },
+      {
+       "san": "Bf4",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Nxf3+",
+       "explication": "Prend le Cavalier en f3 : c’est un échange, l’autre camp peut reprendre. Échec : le Roi adverse doit réagir tout de suite."
+      },
+      {
+       "san": "Bxf3",
+       "explication": "Prend le Cavalier en f3 : c’est un échange, l’autre camp peut reprendre."
+      }
+     ],
+     "ensuite": {
+      "placement": "Pion d4, Cavaliers c3 et f3, Fou c4, Fou d2, petit roque. Parfois Dame e2 et grand roque.",
+      "plan": "Chaque coup qui attaque la Dame est un temps gagné. Puis on joue au centre avec Tour en e1 et d4-d5.",
+      "piege": "Avec la Dame noire en a5, faire attention au Fou b4 qui cloue le Cavalier c3."
+     }
+    },
+    {
+     "id": "dxd5-6",
+     "nom": "3…Dd6 4.d4 Cf6 5.Cf3 c6",
+     "coups": [
+      {
+       "san": "e4",
+       "explication": "Le pion du Roi prend le centre. Il ouvre aussi la route à la Dame et au Fou de f1."
+      },
+      {
+       "san": "d5",
+       "explication": "Défense scandinave : les Noirs attaquent e4 dès le premier coup."
+      },
+      {
+       "san": "exd5",
+       "explication": "On prend : le pion noir disparaît du centre."
+      },
+      {
+       "san": "Qxd5",
+       "explication": "La Dame reprend. Elle est sortie très tôt : on va la chasser."
+      },
+      {
+       "san": "Nc3",
+       "explication": "Le Cavalier sort en attaquant la Dame : un développement avec gain de temps."
+      },
+      {
+       "san": "Qd6",
+       "explication": "Une autre case : la Dame est moins exposée, mais elle reste au milieu."
+      },
+      {
+       "san": "d4",
+       "explication": "Le pion s’installe au centre et prend de l’espace."
+      },
+      {
+       "san": "Nf6",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Nf3",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "c6",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      },
+      {
+       "san": "Ne5",
+       "explication": "Vise le pion f7, le point faible près du Roi."
+      },
+      {
+       "san": "Nbd7",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Nc4",
+       "explication": "Attaque la Dame en d6, qui vaut plus que la pièce qui l’attaque."
+      },
+      {
+       "san": "Qc7",
+       "explication": "La Dame était attaquée : elle se met à l’abri en c7."
+      },
+      {
+       "san": "Qf3",
+       "explication": "La Dame va sur une case plus active pour la suite."
+      },
+      {
+       "san": "Nb6",
+       "explication": "Le Cavalier va sur une case plus active pour la suite."
+      },
+      {
+       "san": "Bf4",
+       "explication": "Développement : une pièce de plus entre dans la partie. Attaque la Dame en c7, qui n’est pas défendue : il faut réagir."
+      },
+      {
+       "san": "Qd7",
+       "explication": "La Dame était attaquée : elle se met à l’abri en d7. Attaque le pion en d4, qui n’est pas défendu : il faut réagir."
+      },
+      {
+       "san": "Nxb6",
+       "explication": "Prend le Cavalier en b6 : c’est un échange, l’autre camp peut reprendre. Attaque la Dame en d7, qui vaut plus que la pièce qui l’attaque."
+      },
+      {
+       "san": "axb6",
+       "explication": "Prend le Cavalier en b6, qui ne peut pas être repris."
+      },
+      {
+       "san": "O-O-O",
+       "explication": "Le Roi se met à l’abri et la Tour rejoint le jeu. Protège le pion en d4, qui était attaqué."
+      }
+     ],
+     "ensuite": {
+      "placement": "Pion d4, Cavaliers c3 et f3, Fou c4, Fou d2, petit roque. Parfois Dame e2 et grand roque.",
+      "plan": "Chaque coup qui attaque la Dame est un temps gagné. Puis on joue au centre avec Tour en e1 et d4-d5.",
+      "piege": "Avec la Dame noire en a5, faire attention au Fou b4 qui cloue le Cavalier c3."
+     }
+    },
+    {
+     "id": "dxd5-7",
+     "nom": "3…Dd8",
+     "coups": [
+      {
+       "san": "e4",
+       "explication": "Le pion du Roi prend le centre. Il ouvre aussi la route à la Dame et au Fou de f1."
+      },
+      {
+       "san": "d5",
+       "explication": "Défense scandinave : les Noirs attaquent e4 dès le premier coup."
+      },
+      {
+       "san": "exd5",
+       "explication": "On prend : le pion noir disparaît du centre."
+      },
+      {
+       "san": "Qxd5",
+       "explication": "La Dame reprend. Elle est sortie très tôt : on va la chasser."
+      },
+      {
+       "san": "Nc3",
+       "explication": "Le Cavalier sort en attaquant la Dame : un développement avec gain de temps."
+      },
+      {
+       "san": "Qd8",
+       "explication": "La Dame rentre à la maison : solide mais passif."
+      },
+      {
+       "san": "d4",
+       "explication": "Le pion s’installe au centre et prend de l’espace."
+      },
+      {
+       "san": "Nf6",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Nf3",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Bg4",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "h3",
+       "explication": "Attaque le Fou en g4, qui vaut plus que la pièce qui l’attaque. Le pion h3 enlève la case g4 au Fou et au Cavalier adverses."
+      },
+      {
+       "san": "Bxf3",
+       "explication": "Prend le Cavalier en f3 : c’est un échange, l’autre camp peut reprendre. Attaque la Dame en d1, qui vaut plus que la pièce qui l’attaque."
+      },
+      {
+       "san": "Qxf3",
+       "explication": "Prend le Fou en f3, qui ne peut pas être repris. Attaque le pion en b7, qui n’est pas défendu : il faut réagir."
+      },
+      {
+       "san": "c6",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      },
+      {
+       "san": "Be3",
+       "explication": "Développement : une pièce de plus entre dans la partie. Protège le pion en d4, qui était attaqué."
+      },
+      {
+       "san": "e6",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      },
+      {
+       "san": "Bd3",
+       "explication": "Développement : une pièce de plus entre dans la partie. Le petit roque est maintenant possible."
+      },
+      {
+       "san": "Nbd7",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "O-O",
+       "explication": "Le Roi se met à l’abri et la Tour rejoint le jeu."
+      },
+      {
+       "san": "Bd6",
+       "explication": "Développement : une pièce de plus entre dans la partie. Le petit roque est maintenant possible."
+      },
+      {
+       "san": "Rad1",
+       "explication": "La Tour va sur une case plus active pour la suite."
+      }
+     ],
+     "ensuite": {
+      "placement": "Pion d4, Cavaliers c3 et f3, Fou c4, Fou d2, petit roque. Parfois Dame e2 et grand roque.",
+      "plan": "Chaque coup qui attaque la Dame est un temps gagné. Puis on joue au centre avec Tour en e1 et d4-d5.",
+      "piege": "Avec la Dame noire en a5, faire attention au Fou b4 qui cloue le Cavalier c3."
+     }
+    },
+    {
+     "id": "dxd5-8",
+     "nom": "3…De5+",
+     "coups": [
+      {
+       "san": "e4",
+       "explication": "Le pion du Roi prend le centre. Il ouvre aussi la route à la Dame et au Fou de f1."
+      },
+      {
+       "san": "d5",
+       "explication": "Défense scandinave : les Noirs attaquent e4 dès le premier coup."
+      },
+      {
+       "san": "exd5",
+       "explication": "On prend : le pion noir disparaît du centre."
+      },
+      {
+       "san": "Qxd5",
+       "explication": "La Dame reprend. Elle est sortie très tôt : on va la chasser."
+      },
+      {
+       "san": "Nc3",
+       "explication": "Le Cavalier sort en attaquant la Dame : un développement avec gain de temps."
+      },
+      {
+       "san": "Qe5+",
+       "explication": "La Dame était attaquée : elle se met à l’abri en e5. Échec : le Roi adverse doit réagir tout de suite."
+      },
+      {
+       "san": "Be2",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "c6",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      },
+      {
+       "san": "Nf3",
+       "explication": "Développement : une pièce de plus entre dans la partie. Attaque la Dame en e5, qui n’est pas défendue : il faut réagir. Le petit roque est maintenant possible."
+      },
+      {
+       "san": "Qc7",
+       "explication": "La Dame était attaquée : elle se met à l’abri en c7."
+      },
+      {
+       "san": "d4",
+       "explication": "Le pion s’installe au centre et prend de l’espace."
+      },
+      {
+       "san": "Bf5",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Ne5",
+       "explication": "Vise le pion f7, le point faible près du Roi."
+      },
+      {
+       "san": "Nd7",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Bf4",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Nxe5",
+       "explication": "Prend le Cavalier en e5 : c’est un échange, l’autre camp peut reprendre."
+      },
+      {
+       "san": "Bxe5",
+       "explication": "Prend le Cavalier en e5 : c’est un échange, l’autre camp peut reprendre. Attaque la Dame en c7, qui n’est pas défendue : il faut réagir."
+      },
+      {
+       "san": "Qa5",
+       "explication": "La Dame était attaquée : elle se met à l’abri en a5."
+      },
+      {
+       "san": "a3",
+       "explication": "Le pion a3 enlève la case b4 au Fou et au Cavalier adverses."
+      },
+      {
+       "san": "e6",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      },
+      {
+       "san": "O-O",
+       "explication": "Le Roi se met à l’abri et la Tour rejoint le jeu."
+      }
+     ],
+     "ensuite": {
+      "placement": "Pion d4, Cavaliers c3 et f3, Fou c4, Fou d2, petit roque. Parfois Dame e2 et grand roque.",
+      "plan": "Chaque coup qui attaque la Dame est un temps gagné. Puis on joue au centre avec Tour en e1 et d4-d5.",
+      "piege": "Avec la Dame noire en a5, faire attention au Fou b4 qui cloue le Cavalier c3."
+     }
+    }
+   ]
+  },
+  {
+   "id": "cf6",
+   "nom": "2…Cf6 3.d4",
+   "description": "Les Noirs veulent reprendre en d5 avec le Cavalier.",
+   "lignes": [
+    {
+     "id": "cf6-1",
+     "nom": "3…Cxd5 4.Cf3 g6",
+     "coups": [
+      {
+       "san": "e4",
+       "explication": "Le pion du Roi prend le centre. Il ouvre aussi la route à la Dame et au Fou de f1."
+      },
+      {
+       "san": "d5",
+       "explication": "Défense scandinave : les Noirs attaquent e4 dès le premier coup."
+      },
+      {
+       "san": "exd5",
+       "explication": "On prend : le pion noir disparaît du centre."
+      },
+      {
+       "san": "Nf6",
+       "explication": "Les Noirs ne reprennent pas tout de suite : ils veulent reprendre avec le Cavalier."
+      },
+      {
+       "san": "d4",
+       "explication": "On prend le centre. Si le Cavalier reprend en d5, il pourra être chassé par c4."
+      },
+      {
+       "san": "Nxd5",
+       "explication": "Prend le pion en d5, qui ne peut pas être repris."
+      },
+      {
+       "san": "Nf3",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "g6",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      },
+      {
+       "san": "c4",
+       "explication": "Ce pion conteste le centre depuis le côté. Attaque le Cavalier en d5, qui vaut plus que la pièce qui l’attaque."
+      },
+      {
+       "san": "Nb6",
+       "explication": "Le Cavalier était attaqué : il se met à l’abri en b6."
+      },
+      {
+       "san": "Nc3",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Bg7",
+       "explication": "Développement : une pièce de plus entre dans la partie. Le petit roque est maintenant possible."
+      },
+      {
+       "san": "c5",
+       "explication": "Ce pion conteste le centre depuis le côté. Attaque le Cavalier en b6, qui vaut plus que la pièce qui l’attaque."
+      },
+      {
+       "san": "Nd5",
+       "explication": "Le Cavalier était attaqué : il se met à l’abri en d5."
+      },
+      {
+       "san": "Bc4",
+       "explication": "Développement : une pièce de plus entre dans la partie. Le petit roque est maintenant possible."
+      },
+      {
+       "san": "c6",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      },
+      {
+       "san": "O-O",
+       "explication": "Le Roi se met à l’abri et la Tour rejoint le jeu."
+      },
+      {
+       "san": "O-O",
+       "explication": "Le Roi se met à l’abri et la Tour rejoint le jeu."
+      },
+      {
+       "san": "Re1",
+       "explication": "La Tour prend la colonne e, où elle a le champ libre."
+      },
+      {
+       "san": "b6",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      },
+      {
+       "san": "Bg5",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      }
+     ],
+     "ensuite": {
+      "placement": "Pions d4 et c4 au centre, Cavaliers c3 et f3, Fou en d3 ou e2, petit roque.",
+      "plan": "Le centre est à nous : le garder et chasser le Cavalier d5 quand c’est possible.",
+      "piege": "Le Cavalier d5 a peu de cases : c4 puis d5 peut le mettre en difficulté."
+     }
+    },
+    {
+     "id": "cf6-2",
+     "nom": "3…Cxd5 4.Cf3 Fg4",
+     "coups": [
+      {
+       "san": "e4",
+       "explication": "Le pion du Roi prend le centre. Il ouvre aussi la route à la Dame et au Fou de f1."
+      },
+      {
+       "san": "d5",
+       "explication": "Défense scandinave : les Noirs attaquent e4 dès le premier coup."
+      },
+      {
+       "san": "exd5",
+       "explication": "On prend : le pion noir disparaît du centre."
+      },
+      {
+       "san": "Nf6",
+       "explication": "Les Noirs ne reprennent pas tout de suite : ils veulent reprendre avec le Cavalier."
+      },
+      {
+       "san": "d4",
+       "explication": "On prend le centre. Si le Cavalier reprend en d5, il pourra être chassé par c4."
+      },
+      {
+       "san": "Nxd5",
+       "explication": "Prend le pion en d5, qui ne peut pas être repris."
+      },
+      {
+       "san": "Nf3",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Bg4",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Be2",
+       "explication": "Développement : une pièce de plus entre dans la partie. Le petit roque est maintenant possible."
+      },
+      {
+       "san": "e6",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      },
+      {
+       "san": "O-O",
+       "explication": "Le Roi se met à l’abri et la Tour rejoint le jeu."
+      },
+      {
+       "san": "Be7",
+       "explication": "Développement : une pièce de plus entre dans la partie. Le petit roque est maintenant possible."
+      },
+      {
+       "san": "c4",
+       "explication": "Ce pion conteste le centre depuis le côté. Attaque le Cavalier en d5, qui vaut plus que la pièce qui l’attaque."
+      },
+      {
+       "san": "Nb6",
+       "explication": "Le Cavalier était attaqué : il se met à l’abri en b6."
+      },
+      {
+       "san": "Nc3",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "O-O",
+       "explication": "Le Roi se met à l’abri et la Tour rejoint le jeu."
+      },
+      {
+       "san": "Be3",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Nc6",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "b3",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      },
+      {
+       "san": "Qd7",
+       "explication": "La Dame va sur une case plus active pour la suite."
+      }
+     ],
+     "ensuite": {
+      "placement": "Pions d4 et c4 au centre, Cavaliers c3 et f3, Fou en d3 ou e2, petit roque.",
+      "plan": "Le centre est à nous : le garder et chasser le Cavalier d5 quand c’est possible.",
+      "piege": "Le Cavalier d5 a peu de cases : c4 puis d5 peut le mettre en difficulté."
+     }
+    },
+    {
+     "id": "cf6-3",
+     "nom": "3…Cxd5 4.Cf3 Ff5",
+     "coups": [
+      {
+       "san": "e4",
+       "explication": "Le pion du Roi prend le centre. Il ouvre aussi la route à la Dame et au Fou de f1."
+      },
+      {
+       "san": "d5",
+       "explication": "Défense scandinave : les Noirs attaquent e4 dès le premier coup."
+      },
+      {
+       "san": "exd5",
+       "explication": "On prend : le pion noir disparaît du centre."
+      },
+      {
+       "san": "Nf6",
+       "explication": "Les Noirs ne reprennent pas tout de suite : ils veulent reprendre avec le Cavalier."
+      },
+      {
+       "san": "d4",
+       "explication": "On prend le centre. Si le Cavalier reprend en d5, il pourra être chassé par c4."
+      },
+      {
+       "san": "Nxd5",
+       "explication": "Prend le pion en d5, qui ne peut pas être repris."
+      },
+      {
+       "san": "Nf3",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Bf5",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Bd3",
+       "explication": "Développement : une pièce de plus entre dans la partie. Attaque le Fou en f5, qui n’est pas défendu : il faut réagir. Le petit roque est maintenant possible."
+      },
+      {
+       "san": "Bxd3",
+       "explication": "Prend le Fou en d3 : c’est un échange, l’autre camp peut reprendre."
+      },
+      {
+       "san": "Qxd3",
+       "explication": "Prend le Fou en d3, qui ne peut pas être repris. Le petit roque est maintenant possible."
+      },
+      {
+       "san": "e6",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      },
+      {
+       "san": "O-O",
+       "explication": "Le Roi se met à l’abri et la Tour rejoint le jeu."
+      },
+      {
+       "san": "c6",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      },
+      {
+       "san": "c4",
+       "explication": "Ce pion conteste le centre depuis le côté. Attaque le Cavalier en d5, qui vaut plus que la pièce qui l’attaque."
+      },
+      {
+       "san": "Nf6",
+       "explication": "Le Cavalier était attaqué : il se met à l’abri en f6."
+      },
+      {
+       "san": "Nc3",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Be7",
+       "explication": "Développement : une pièce de plus entre dans la partie. Le petit roque est maintenant possible."
+      },
+      {
+       "san": "Bf4",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "O-O",
+       "explication": "Le Roi se met à l’abri et la Tour rejoint le jeu."
+      },
+      {
+       "san": "Rad1",
+       "explication": "La Tour va sur une case plus active pour la suite."
+      }
+     ],
+     "ensuite": {
+      "placement": "Pions d4 et c4 au centre, Cavaliers c3 et f3, Fou en d3 ou e2, petit roque.",
+      "plan": "Le centre est à nous : le garder et chasser le Cavalier d5 quand c’est possible.",
+      "piege": "Le Cavalier d5 a peu de cases : c4 puis d5 peut le mettre en difficulté."
+     }
+    },
+    {
+     "id": "cf6-4",
+     "nom": "3…Cxd5 4.Cf3 c6",
+     "coups": [
+      {
+       "san": "e4",
+       "explication": "Le pion du Roi prend le centre. Il ouvre aussi la route à la Dame et au Fou de f1."
+      },
+      {
+       "san": "d5",
+       "explication": "Défense scandinave : les Noirs attaquent e4 dès le premier coup."
+      },
+      {
+       "san": "exd5",
+       "explication": "On prend : le pion noir disparaît du centre."
+      },
+      {
+       "san": "Nf6",
+       "explication": "Les Noirs ne reprennent pas tout de suite : ils veulent reprendre avec le Cavalier."
+      },
+      {
+       "san": "d4",
+       "explication": "On prend le centre. Si le Cavalier reprend en d5, il pourra être chassé par c4."
+      },
+      {
+       "san": "Nxd5",
+       "explication": "Prend le pion en d5, qui ne peut pas être repris."
+      },
+      {
+       "san": "Nf3",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "c6",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      },
+      {
+       "san": "c4",
+       "explication": "Ce pion conteste le centre depuis le côté. Attaque le Cavalier en d5, qui vaut plus que la pièce qui l’attaque."
+      },
+      {
+       "san": "Nf6",
+       "explication": "Le Cavalier était attaqué : il se met à l’abri en f6."
+      },
+      {
+       "san": "Nc3",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Bg4",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Be2",
+       "explication": "Développement : une pièce de plus entre dans la partie. Le petit roque est maintenant possible."
+      },
+      {
+       "san": "e6",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      },
+      {
+       "san": "O-O",
+       "explication": "Le Roi se met à l’abri et la Tour rejoint le jeu."
+      },
+      {
+       "san": "Be7",
+       "explication": "Développement : une pièce de plus entre dans la partie. Le petit roque est maintenant possible."
+      },
+      {
+       "san": "h3",
+       "explication": "Attaque le Fou en g4, qui vaut plus que la pièce qui l’attaque. Le pion h3 enlève la case g4 au Fou et au Cavalier adverses."
+      },
+      {
+       "san": "Bh5",
+       "explication": "Le Fou était attaqué : il se met à l’abri en h5."
+      },
+      {
+       "san": "Be3",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "O-O",
+       "explication": "Le Roi se met à l’abri et la Tour rejoint le jeu."
+      },
+      {
+       "san": "g4",
+       "explication": "Attaque le Fou en h5, qui vaut plus que la pièce qui l’attaque."
+      }
+     ],
+     "ensuite": {
+      "placement": "Pions d4 et c4 au centre, Cavaliers c3 et f3, Fou en d3 ou e2, petit roque.",
+      "plan": "Le centre est à nous : le garder et chasser le Cavalier d5 quand c’est possible.",
+      "piege": "Le Cavalier d5 a peu de cases : c4 puis d5 peut le mettre en difficulté."
+     }
+    },
+    {
+     "id": "cf6-5",
+     "nom": "3…Fg4 (portugaise)",
+     "coups": [
+      {
+       "san": "e4",
+       "explication": "Le pion du Roi prend le centre. Il ouvre aussi la route à la Dame et au Fou de f1."
+      },
+      {
+       "san": "d5",
+       "explication": "Défense scandinave : les Noirs attaquent e4 dès le premier coup."
+      },
+      {
+       "san": "exd5",
+       "explication": "On prend : le pion noir disparaît du centre."
+      },
+      {
+       "san": "Nf6",
+       "explication": "Les Noirs ne reprennent pas tout de suite : ils veulent reprendre avec le Cavalier."
+      },
+      {
+       "san": "d4",
+       "explication": "On prend le centre. Si le Cavalier reprend en d5, il pourra être chassé par c4."
+      },
+      {
+       "san": "Bg4",
+       "explication": "Développement : une pièce de plus entre dans la partie. Attaque la Dame en d1, qui vaut plus que la pièce qui l’attaque."
+      },
+      {
+       "san": "f3",
+       "explication": "Attaque le Fou en g4, qui vaut plus que la pièce qui l’attaque."
+      },
+      {
+       "san": "Bf5",
+       "explication": "Le Fou était attaqué : il se met à l’abri en f5."
+      },
+      {
+       "san": "Bb5+",
+       "explication": "Échec : le Roi adverse doit réagir tout de suite. Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Nbd7",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "c4",
+       "explication": "Ce pion conteste le centre depuis le côté. Protège le pion en d5, qui était attaqué."
+      },
+      {
+       "san": "e6",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      },
+      {
+       "san": "dxe6",
+       "explication": "Prend le pion en e6 : c’est un échange, l’autre camp peut reprendre. Attaque le Cavalier en d7, qui vaut plus que la pièce qui l’attaque. Vise le pion f7, le point faible près du Roi."
+      },
+      {
+       "san": "Bxe6",
+       "explication": "Prend le pion en e6, qui ne peut pas être repris."
+      },
+      {
+       "san": "d5",
+       "explication": "Le pion s’installe au centre et prend de l’espace. Attaque le Fou en e6, qui vaut plus que la pièce qui l’attaque."
+      },
+      {
+       "san": "Bf5",
+       "explication": "Le Fou était attaqué : il se met à l’abri en f5."
+      },
+      {
+       "san": "Nc3",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Bc5",
+       "explication": "Développement : une pièce de plus entre dans la partie. Le petit roque est maintenant possible."
+      },
+      {
+       "san": "Qe2+",
+       "explication": "Échec : le Roi adverse doit réagir tout de suite."
+      },
+      {
+       "san": "Qe7",
+       "explication": "Le petit roque est maintenant possible."
+      },
+      {
+       "san": "Bf4",
+       "explication": "Développement : une pièce de plus entre dans la partie. Attaque le pion en c7, qui n’est pas défendu : il faut réagir."
+      }
+     ],
+     "ensuite": {
+      "placement": "Pions d4 et c4 au centre, Cavaliers c3 et f3, Fou en d3 ou e2, petit roque.",
+      "plan": "Le centre est à nous : le garder et chasser le Cavalier d5 quand c’est possible.",
+      "piege": "Le Cavalier d5 a peu de cases : c4 puis d5 peut le mettre en difficulté."
+     }
+    },
+    {
+     "id": "cf6-6",
+     "nom": "3…Dxd5",
+     "coups": [
+      {
+       "san": "e4",
+       "explication": "Le pion du Roi prend le centre. Il ouvre aussi la route à la Dame et au Fou de f1."
+      },
+      {
+       "san": "d5",
+       "explication": "Défense scandinave : les Noirs attaquent e4 dès le premier coup."
+      },
+      {
+       "san": "exd5",
+       "explication": "On prend : le pion noir disparaît du centre."
+      },
+      {
+       "san": "Nf6",
+       "explication": "Les Noirs ne reprennent pas tout de suite : ils veulent reprendre avec le Cavalier."
+      },
+      {
+       "san": "d4",
+       "explication": "On prend le centre. Si le Cavalier reprend en d5, il pourra être chassé par c4."
+      },
+      {
+       "san": "Qxd5",
+       "explication": "Prend le pion en d5, qui ne peut pas être repris."
+      },
+      {
+       "san": "Nf3",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Bg4",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Be2",
+       "explication": "Développement : une pièce de plus entre dans la partie. Le petit roque est maintenant possible."
+      },
+      {
+       "san": "Nc6",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "h3",
+       "explication": "Attaque le Fou en g4, qui vaut plus que la pièce qui l’attaque. Le pion h3 enlève la case g4 au Fou et au Cavalier adverses."
+      },
+      {
+       "san": "Bxf3",
+       "explication": "Prend le Cavalier en f3 : c’est un échange, l’autre camp peut reprendre. Attaque le pion en g2, qui n’est pas défendu : il faut réagir."
+      },
+      {
+       "san": "Bxf3",
+       "explication": "Prend le Fou en f3 : c’est un échange, l’autre camp peut reprendre. Attaque la Dame en d5, qui vaut plus que la pièce qui l’attaque."
+      },
+      {
+       "san": "Qd7",
+       "explication": "La Dame était attaquée : elle se met à l’abri en d7."
+      },
+      {
+       "san": "c3",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      },
+      {
+       "san": "e5",
+       "explication": "Le pion s’installe au centre et prend de l’espace."
+      },
+      {
+       "san": "O-O",
+       "explication": "Le Roi se met à l’abri et la Tour rejoint le jeu."
+      },
+      {
+       "san": "O-O-O",
+       "explication": "Le Roi se met à l’abri et la Tour rejoint le jeu."
+      },
+      {
+       "san": "Bg5",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "exd4",
+       "explication": "Prend le pion en d4 : c’est un échange, l’autre camp peut reprendre."
+      },
+      {
+       "san": "Bg4",
+       "explication": "Attaque la Dame en d7, qui vaut plus que la pièce qui l’attaque."
+      }
+     ],
+     "ensuite": {
+      "placement": "Pions d4 et c4 au centre, Cavaliers c3 et f3, Fou en d3 ou e2, petit roque.",
+      "plan": "Le centre est à nous : le garder et chasser le Cavalier d5 quand c’est possible.",
+      "piege": "Le Cavalier d5 a peu de cases : c4 puis d5 peut le mettre en difficulté."
+     }
+    },
+    {
+     "id": "cf6-7",
+     "nom": "3…Fg4 4.f3 Ff5 5.Fb5+ c6",
+     "coups": [
+      {
+       "san": "e4",
+       "explication": "Le pion du Roi prend le centre. Il ouvre aussi la route à la Dame et au Fou de f1."
+      },
+      {
+       "san": "d5",
+       "explication": "Défense scandinave : les Noirs attaquent e4 dès le premier coup."
+      },
+      {
+       "san": "exd5",
+       "explication": "On prend : le pion noir disparaît du centre."
+      },
+      {
+       "san": "Nf6",
+       "explication": "Les Noirs ne reprennent pas tout de suite : ils veulent reprendre avec le Cavalier."
+      },
+      {
+       "san": "d4",
+       "explication": "On prend le centre. Si le Cavalier reprend en d5, il pourra être chassé par c4."
+      },
+      {
+       "san": "Bg4",
+       "explication": "Développement : une pièce de plus entre dans la partie. Attaque la Dame en d1, qui vaut plus que la pièce qui l’attaque."
+      },
+      {
+       "san": "f3",
+       "explication": "Attaque le Fou en g4, qui vaut plus que la pièce qui l’attaque."
+      },
+      {
+       "san": "Bf5",
+       "explication": "Le Fou était attaqué : il se met à l’abri en f5."
+      },
+      {
+       "san": "Bb5+",
+       "explication": "Échec : le Roi adverse doit réagir tout de suite. Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "c6",
+       "explication": "Attaque le Fou en b5, qui n’est pas défendu : il faut réagir."
+      },
+      {
+       "san": "dxc6",
+       "explication": "Prend le pion en c6 : c’est un échange, l’autre camp peut reprendre. Attaque le pion en b7, qui n’est pas défendu : il faut réagir."
+      },
+      {
+       "san": "Qa5+",
+       "explication": "Échec : le Roi adverse doit réagir tout de suite. Attaque le Fou en b5, qui n’est pas défendu : il faut réagir."
+      },
+      {
+       "san": "Nc3",
+       "explication": "Développement : une pièce de plus entre dans la partie. Protège le Fou en b5, qui était attaqué."
+      },
+      {
+       "san": "Nxc6",
+       "explication": "Prend le pion en c6 : c’est un échange, l’autre camp peut reprendre. Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Ne2",
+       "explication": "Développement : une pièce de plus entre dans la partie. Le petit roque est maintenant possible."
+      },
+      {
+       "san": "O-O-O",
+       "explication": "Le Roi se met à l’abri et la Tour rejoint le jeu."
+      },
+      {
+       "san": "Bxc6",
+       "explication": "Prend le Cavalier en c6 : c’est un échange, l’autre camp peut reprendre."
+      },
+      {
+       "san": "bxc6",
+       "explication": "Prend le Fou en c6, qui ne peut pas être repris."
+      },
+      {
+       "san": "Be3",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      }
+     ],
+     "ensuite": {
+      "placement": "Pions d4 et c4 au centre, Cavaliers c3 et f3, Fou en d3 ou e2, petit roque.",
+      "plan": "Le centre est à nous : le garder et chasser le Cavalier d5 quand c’est possible.",
+      "piege": "Le Cavalier d5 a peu de cases : c4 puis d5 peut le mettre en difficulté."
+     },
+     "aVerifier": "Fin de ligne écrite à la main (peu de parties de maîtres) : à vérifier."
+    },
+    {
+     "id": "cf6-8",
+     "nom": "3…Cxd5 4.Cf3 e6",
+     "coups": [
+      {
+       "san": "e4",
+       "explication": "Le pion du Roi prend le centre. Il ouvre aussi la route à la Dame et au Fou de f1."
+      },
+      {
+       "san": "d5",
+       "explication": "Défense scandinave : les Noirs attaquent e4 dès le premier coup."
+      },
+      {
+       "san": "exd5",
+       "explication": "On prend : le pion noir disparaît du centre."
+      },
+      {
+       "san": "Nf6",
+       "explication": "Les Noirs ne reprennent pas tout de suite : ils veulent reprendre avec le Cavalier."
+      },
+      {
+       "san": "d4",
+       "explication": "On prend le centre. Si le Cavalier reprend en d5, il pourra être chassé par c4."
+      },
+      {
+       "san": "Nxd5",
+       "explication": "Prend le pion en d5, qui ne peut pas être repris."
+      },
+      {
+       "san": "Nf3",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "e6",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      },
+      {
+       "san": "c4",
+       "explication": "Ce pion conteste le centre depuis le côté. Attaque le Cavalier en d5, qui vaut plus que la pièce qui l’attaque."
+      },
+      {
+       "san": "Nf6",
+       "explication": "Le Cavalier était attaqué : il se met à l’abri en f6."
+      },
+      {
+       "san": "Nc3",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Be7",
+       "explication": "Développement : une pièce de plus entre dans la partie. Le petit roque est maintenant possible."
+      },
+      {
+       "san": "Bd3",
+       "explication": "Développement : une pièce de plus entre dans la partie. Le petit roque est maintenant possible."
+      },
+      {
+       "san": "O-O",
+       "explication": "Le Roi se met à l’abri et la Tour rejoint le jeu."
+      },
+      {
+       "san": "O-O",
+       "explication": "Le Roi se met à l’abri et la Tour rejoint le jeu."
+      },
+      {
+       "san": "b6",
+       "explication": "Ce pion prépare la suite : il donne de la place aux pièces ou contrôle des cases importantes."
+      },
+      {
+       "san": "Qe2",
+       "explication": "La Dame va sur une case plus active pour la suite."
+      },
+      {
+       "san": "Bb7",
+       "explication": "Développement : une pièce de plus entre dans la partie."
+      },
+      {
+       "san": "Rd1",
+       "explication": "La Tour va sur une case plus active pour la suite."
+      }
+     ],
+     "ensuite": {
+      "placement": "Pions d4 et c4 au centre, Cavaliers c3 et f3, Fou en d3 ou e2, petit roque.",
+      "plan": "Le centre est à nous : le garder et chasser le Cavalier d5 quand c’est possible.",
+      "piege": "Le Cavalier d5 a peu de cases : c4 puis d5 peut le mettre en difficulté."
+     },
+     "aVerifier": "Fin de ligne peu jouée chez les maîtres : à vérifier."
+    }
+   ]
+  }
+ ]
+}
