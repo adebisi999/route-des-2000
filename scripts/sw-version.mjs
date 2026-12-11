@@ -35,7 +35,9 @@ export function computeVersion(swText) {
   // version.json contient la version elle-même : on ne le compte pas dans l'empreinte.
   for (const f of swFiles(swText).filter((f) => f !== './' && f !== 'version.json').sort()) {
     hash.update(f);
-    hash.update(readFileSync(new URL(f, root)));
+    // Fins de ligne normalisées : même empreinte sous Windows (CRLF) et sur GitHub (LF).
+    const bytes = readFileSync(new URL(f, root));
+    hash.update(/\.(png|wasm)$/.test(f) ? bytes : Buffer.from(bytes.toString('utf8').replace(/\r\n/g, '\n')));
   }
   return 'r2000-' + hash.digest('hex').slice(0, 10);
 }
