@@ -2,7 +2,7 @@
 // Quand un fichier change, augmenter VERSION : l'appli se met alors à jour.
 // Un test (tests/sw.test.mjs) vérifie que FILES liste bien tous les fichiers du site.
 
-const VERSION = 'r2000-51ef996a0d';
+const VERSION = 'r2000-e82f4fba81';
 
 const FILES = [
   './',

@@ -1155,3 +1155,14 @@ html[data-theme='light'] {
 .reglage.row > span {
   flex: 1;
 }
+
+/* Texte noir sur les fonds verts et orange (meilleur contraste que le blanc) */
+.btn.primary,
+.mode,
+.mode small,
+.chip.on,
+.avatar,
+.streak-num,
+.task.done .check {
+  color: #1a1a1a;
+}
