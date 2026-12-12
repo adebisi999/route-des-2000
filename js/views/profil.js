@@ -3,6 +3,7 @@
 import { getStore } from '../cartes.js';
 import { h, toast } from '../dom.js';
 import { storageInfo } from '../pwa.js';
+import { DEFAUT, PIECES, PLATEAUX, getReglages, setReglage } from '../reglages.js';
 import { exportJson, getState, importJson, resetAll, update } from '../storage.js';
 
 /** Sauvegarde complète : progression (localStorage) + positions de l'entraînement rapide (IndexedDB). */
@@ -19,6 +20,56 @@ async function importAll(text) {
   const store = await getStore();
   if (pratique) store.importData(pratique);
   else store.clear();
+}
+
+/** Pastilles de choix (une seule active) qui se redessinent quand on touche. */
+function choix(titre, cle, options, aide) {
+  const host = h('div.chips');
+  const draw = () => {
+    const actuel = getReglages()[cle];
+    host.replaceChildren(
+      ...Object.entries(options).map(([val, label]) =>
+        h('button.chip', { class: actuel === val ? 'on' : '', 'aria-pressed': actuel === val, onclick: () => (setReglage(cle, val), draw()) }, label),
+      ),
+    );
+  };
+  draw();
+  return h('div.reglage', h('b', titre), aide ? h('p.muted.small', aide) : null, host);
+}
+
+function interrupteur(titre, cle, aide) {
+  const box = h('input', { type: 'checkbox', checked: !!getReglages()[cle], 'aria-label': titre, onchange: () => setReglage(cle, box.checked) });
+  return h('label.reglage.row.between', h('span', h('b', titre), aide ? h('div.muted.small', aide) : null), box);
+}
+
+function apercuPlateau() {
+  return h('div.apercu-plateaux', ...Object.keys(PLATEAUX).map((k) => h('span.mini-plateau', { 'data-b': k })));
+}
+
+function reglagesCards() {
+  return h(
+    'div',
+    h('section.card', h('h2', 'Apparence'), choix('Thème', 'theme', { systeme: 'Système', clair: 'Clair', sombre: 'Sombre' })),
+    h(
+      'section.card',
+      h('h2', 'Échiquier'),
+      choix('Plateau', 'plateau', PLATEAUX),
+      apercuPlateau(),
+      choix('Pièces', 'pieces', PIECES, 'Dessins libres de Lichess (voir CREDITS.md).'),
+      h('div.apercu-pieces', ...Object.keys(PIECES).map((k) => h('span', { class: 'mini-piece', style: `background-image:url(icons/pieces/${k}/wN.svg)` }))),
+    ),
+    h(
+      'section.card',
+      h('h2', 'Retour'),
+      interrupteur('Effets sonores', 'sons', 'Sons courts et doux (ils démarrent après ton premier toucher).'),
+      interrupteur('Vibrations', 'vibrations', 'Si ton téléphone l’accepte.'),
+      interrupteur('Célébrations', 'celebrations', 'Confettis en fin de séance.'),
+      interrupteur('Mouvement réduit', 'mouvementReduit', 'Moins d’animations (suit aussi le réglage de ton téléphone).'),
+      interrupteur('Variante suivante automatique', 'suiteAuto'),
+      choix('Vitesse des animations', 'vitesse', { lente: 'Lente', normale: 'Normale', rapide: 'Rapide' }),
+      h('a.btn', { href: '#/labo-echiquier' }, 'Labo de l’échiquier'),
+    ),
+  );
 }
 
 const mo = (n) => `${(n / 1048576).toFixed(n > 10485760 ? 0 : 1)} Mo`;
@@ -46,18 +97,13 @@ function storageCard() {
 }
 
 export function render(view) {
-  const sons = h('input', { type: 'checkbox', 'aria-label': 'Sons de l’entraînement' });
-  getStore().then((st) => {
-    sons.checked = !!st.meta.sons;
-    sons.onchange = () => ((st.meta.sons = sons.checked), st.saveMeta());
-  });
   const out = h('textarea.input.code', { rows: 4, readonly: true, 'aria-label': 'Ma sauvegarde' });
   const inp = h('textarea.input.code', { rows: 4, placeholder: 'Colle ici une sauvegarde…', 'aria-label': 'Sauvegarde à importer' });
 
   view.append(
-    h('header.page-head', h('h1', 'Profil et paramètres')),
+    h('header.page-head', h('h1', 'Paramètres')),
+    reglagesCards(),
     storageCard(),
-    h('section.card', h('h2', 'Pratiquer'), h('label.row', sons, h('span', ' Petits sons (juste / faux). Désactivés par défaut.'))),
     h(
       'section.card',
       h('h2', 'Mes initiales'),

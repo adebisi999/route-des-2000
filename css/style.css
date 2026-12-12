@@ -547,7 +547,7 @@ a {
   right: 0;
   bottom: 0;
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(5, 1fr);
   background: var(--bg-raised);
   border-top: 1px solid var(--line);
   padding-bottom: env(safe-area-inset-bottom);
@@ -564,7 +564,7 @@ a {
   gap: 2px;
   color: var(--muted);
   text-decoration: none;
-  font-size: 0.72rem;
+  font-size: 0.68rem;
 }
 .tabbar svg {
   fill: none;
@@ -949,4 +949,209 @@ body {
 }
 .warn {
   color: var(--gold);
+}
+
+/* ===== Échiquier Chessground ===== */
+
+.board-cg {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.board-cg .cg-stage,
+.board-cg .cg-wrap {
+  width: 100%;
+  height: 100%;
+}
+.board-cg cg-board {
+  background: repeating-conic-gradient(var(--sq-light) 0% 25%, var(--sq-dark) 0% 50%) 0 0 / 25% 25%;
+}
+/* Dernier coup, case choisie, coups possibles (nos couleurs) */
+.board-cg cg-board square.last-move {
+  background-color: var(--last-move);
+}
+.board-cg cg-board square.selected {
+  background-color: var(--selected);
+  animation: pulse-sel 1.4s ease-in-out infinite;
+}
+.board-cg cg-board square.check {
+  background: radial-gradient(ellipse at center, rgba(230, 60, 60, 0.9) 0%, rgba(230, 60, 60, 0.5) 40%, transparent 80%);
+  animation: pulse-check 0.9s ease-in-out infinite;
+}
+.board-cg cg-board square.move-dest {
+  background: radial-gradient(rgba(20, 30, 40, 0.3) 22%, transparent 24%);
+}
+.board-cg cg-board square.oc.move-dest {
+  background: radial-gradient(transparent 0%, transparent 78%, rgba(20, 30, 40, 0.3) 80%);
+}
+.board-cg cg-board square.move-dest:hover {
+  background: rgba(255, 235, 80, 0.45);
+}
+.board-cg piece {
+  will-change: transform;
+}
+.board-cg piece.dragging {
+  filter: drop-shadow(0 6px 6px rgba(0, 0, 0, 0.4));
+}
+.board-cg piece.anim {
+  transition: none;
+}
+.board-cg coords {
+  font-weight: 600;
+}
+@keyframes pulse-sel {
+  50% {
+    filter: brightness(1.15);
+  }
+}
+@keyframes pulse-check {
+  50% {
+    opacity: 0.65;
+  }
+}
+.board-fx {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+.wave {
+  position: absolute;
+  width: 12.5%;
+  height: 12.5%;
+  border-radius: 50%;
+}
+.wave-good {
+  background: rgba(129, 182, 76, 0.55);
+}
+.wave-bad {
+  background: rgba(230, 60, 60, 0.55);
+  border-radius: 0;
+}
+.promo-piece {
+  padding: 0;
+}
+.promo-piece piece {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+}
+.confettis {
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: 30%;
+  height: 0;
+  pointer-events: none;
+  z-index: 50;
+}
+.confettis i {
+  position: absolute;
+  width: 8px;
+  height: 12px;
+  border-radius: 2px;
+}
+.reduit * {
+  animation-duration: 0.001ms !important;
+}
+.cg-wrap piece {
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+/* ===== Paramètres ===== */
+
+.reglage {
+  display: block;
+  margin: 12px 0;
+}
+.reglage.row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 44px;
+}
+.reglage input[type='checkbox'] {
+  width: 26px;
+  height: 26px;
+  accent-color: var(--green);
+  flex: none;
+}
+.apercu-plateaux,
+.apercu-pieces {
+  display: flex;
+  gap: 8px;
+  margin: 0 0 14px;
+}
+.mini-plateau {
+  width: 44px;
+  height: 44px;
+  border-radius: 8px;
+  background: repeating-conic-gradient(var(--l) 0% 25%, var(--d) 0% 50%) 0 0 / 50% 50%;
+}
+.mini-plateau[data-b='foret'] { --l: #eeeed2; --d: #769656; }
+.mini-plateau[data-b='bois'] { --l: #f0d9b5; --d: #b58863; }
+.mini-plateau[data-b='nuit'] { --l: #c9d3e3; --d: #4a6a94; }
+.mini-plateau[data-b='rose'] { --l: #f6e3e8; --d: #d98ba3; }
+.mini-piece {
+  width: 44px;
+  height: 44px;
+  border-radius: 8px;
+  background-color: var(--sq-dark);
+  background-size: cover;
+}
+.streak-badge {
+  min-height: 2rem;
+  font-weight: 800;
+  font-size: calc(1.2rem * var(--grow, 1));
+  color: var(--orange);
+}
+.streak-badge.paliers {
+  text-shadow: 0 0 12px var(--gold);
+}
+/* ===== Thème clair ===== */
+html[data-theme='light'] {
+  --bg: #f3f1ec;
+  --bg-raised: #ffffff;
+  --card: #ffffff;
+  --card-hover: #ece9e2;
+  --border: #ddd9d0;
+  --text: #1d1c1a;
+  --text-muted: #5f5b54;
+  --green-soft: #dcefc9;
+  --green-text: #3d6a1c;
+  --red-soft: #f8dcdc;
+  --red-text: #8a2b2b;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: light) {
+  html[data-theme='systeme'] {
+    --bg: #f3f1ec;
+    --bg-raised: #ffffff;
+    --card: #ffffff;
+    --card-hover: #ece9e2;
+    --border: #ddd9d0;
+    --text: #1d1c1a;
+    --text-muted: #5f5b54;
+    --green-soft: #dcefc9;
+    --green-text: #3d6a1c;
+    --red-soft: #f8dcdc;
+    --red-text: #8a2b2b;
+    color-scheme: light;
+  }
+}
+.board-cg coords {
+  font-size: 11px;
+  text-transform: lowercase;
+  opacity: 0.85;
+}
+.reglage.row {
+  flex-wrap: nowrap;
+}
+.reglage.row > span {
+  flex: 1;
 }

@@ -70,6 +70,7 @@ export async function startPwa() {
   } catch {
     return;
   }
+  if (!registration) return;
   watch(registration);
   // On cherche du nouveau au démarrage et chaque fois que l'appli revient au premier plan.
   const look = () => registration.update().catch(() => {});

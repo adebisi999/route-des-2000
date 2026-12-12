@@ -91,6 +91,7 @@ export function markActivity(kind, n = 1, now = new Date()) {
     if (s.serie.dernier !== day) {
       const hier = today(new Date(now.getFullYear(), now.getMonth(), now.getDate() - 1));
       s.serie.jours = s.serie.dernier === hier ? s.serie.jours + 1 : 1;
+      s.serie.record = Math.max(s.serie.record ?? 0, s.serie.jours);
       s.serie.dernier = day;
     }
   });

@@ -3,12 +3,16 @@
 
 import { h } from './dom.js';
 import { startPwa } from './pwa.js';
+import { applyReglages } from './reglages.js';
 import { currentStreak, getState, restoreFromMirror } from './storage.js';
 import * as accueil from './views/accueil.js';
 import * as bibliotheque from './views/bibliotheque.js';
+import * as classement from './views/classement.js';
 import * as entrainement from './views/entrainement.js';
 import * as essai from './views/essai.js';
+import * as labo from './views/labo.js';
 import * as ouverture from './views/ouverture.js';
+import * as parties from './views/parties.js';
 import * as pratique from './views/pratique.js';
 import * as profil from './views/profil.js';
 import * as tactique from './views/tactique.js';
@@ -16,7 +20,12 @@ import * as tactique from './views/tactique.js';
 // Adresse → page. « :id » est une partie variable de l'adresse.
 const ROUTES = [
   ['accueil', accueil],
+  ['bibliotheque', bibliotheque],
   ['ouvertures', bibliotheque],
+  ['parties', parties],
+  ['classement', classement],
+  ['parametres', profil],
+  ['labo-echiquier', labo],
   ['ouverture/:id', ouverture],
   ['ouverture/:id/pratiquer', pratique],
   ['ouverture/:id/:mode', entrainement],
@@ -29,11 +38,15 @@ const ROUTES = [
 
 const TABS = [
   ['accueil', 'Accueil', 'M4 11 L12 4 L20 11 V20 H14 V14 H10 V20 H4 Z'],
-  ['ouvertures', 'Ouvertures', 'M5 4 H17 A2 2 0 0 1 19 6 V20 H7 A2 2 0 0 1 5 18 Z M7 16 H19'],
-  ['tactique', 'Tactique', 'M12 3 L14.5 9 L21 9.5 L16 13.8 L17.6 20 L12 16.6 L6.4 20 L8 13.8 L3 9.5 L9.5 9 Z'],
-  ['profil', 'Profil', 'M12 12 A4 4 0 1 0 12 4 A4 4 0 1 0 12 12 Z M4 20 C4 15.5 8 14 12 14 C16 14 20 15.5 20 20 Z'],
+  ['bibliotheque', 'Bibliothèque', 'M5 4 H17 A2 2 0 0 1 19 6 V20 H7 A2 2 0 0 1 5 18 Z M7 16 H19'],
+  ['parties', 'Parties', 'M6 3 V21 M6 4 H18 L15 8.5 L18 13 H6'],
+  ['classement', 'Classement', 'M4 20 V13 H9 V20 Z M9.500 20 V5 H14.500 V20 Z M15 20 V9 H20 V20 Z'],
+  ['parametres', 'Paramètres', 'M4 7 H20 M4 12 H20 M4 17 H20 M9 4.500 V9.500 M15 9.500 V14.500 M8 14.500 V19.500'],
 ];
+// Quelle icône est allumée selon l'adresse (les anciennes adresses restent valables).
+const TAB_OF = { ouverture: 'bibliotheque', ouvertures: 'bibliotheque', tactique: 'accueil', pratiquer: 'accueil', profil: 'parametres', 'labo-echiquier': 'parametres', essai: 'parametres' };
 
+applyReglages(); // thème, plateau, pièces
 const view = document.getElementById('view');
 const tabbar = document.getElementById('tabbar');
 const topbar = document.getElementById('topbar');
@@ -81,7 +94,7 @@ async function show() {
   view.replaceChildren();
   window.scrollTo(0, 0);
   const top = path.split('/')[0];
-  for (const b of tabbar.querySelectorAll('a')) b.classList.toggle('on', b.dataset.tab === (top === 'ouverture' ? 'ouvertures' : top));
+  for (const b of tabbar.querySelectorAll('a')) b.classList.toggle('on', b.dataset.tab === (TAB_OF[top] ?? top));
   drawTopbar();
   cleanup = await found.mod.render(view, found.params);
 }

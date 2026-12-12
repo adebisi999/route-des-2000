@@ -8,6 +8,7 @@ import { h, progressBar } from '../dom.js';
 import { moveFr } from '../francais.js';
 import { loadIndex } from '../openings.js';
 import { loadCards, seenLinesOf } from '../positions.js';
+import { retour } from '../retour.js';
 import { Session, movesOf, newLeft, pickSession, stats } from '../pratique.js';
 import { getState, markActivity } from '../storage.js';
 import { Chess } from '../vendor/chess.js';
@@ -23,22 +24,6 @@ export function shortIdea(text) {
 
 const sideName = (c) => (c === 'w' ? 'Les Blancs jouent' : 'Les Noirs jouent');
 const clock = (ms) => `${Math.floor(ms / 60000)} min ${String(Math.round((ms % 60000) / 1000)).padStart(2, '0')} s`;
-
-function bip(store, ok) {
-  if (!store.meta.sons) return;
-  try {
-    const ctx = (bip.ctx ??= new (window.AudioContext || window.webkitAudioContext)());
-    const o = ctx.createOscillator();
-    const g = ctx.createGain();
-    o.frequency.value = ok ? 660 : 220;
-    g.gain.value = 0.08;
-    o.connect(g).connect(ctx.destination);
-    o.start();
-    o.stop(ctx.currentTime + 0.12);
-  } catch {
-    /* pas de son possible : tant pis */
-  }
-}
 
 /** Les ouvertures d'une séance « Pratiquer tout » : celles où j'ai appris une ligne, sinon toutes. */
 export async function openingsForAll() {
@@ -175,7 +160,7 @@ export async function render(view, { id } = {}) {
       refresh(m.from + m.to);
       board.setMarks([{ square: m.to, kind: 'good' }]);
       flash('good');
-      bip(store, true);
+      retour('good');
       card.replaceChildren(h('p', h('b', 'Bien. '), shortIdea(exp.card.explication)));
       card.hidden = false;
       actions.replaceChildren();
@@ -192,7 +177,7 @@ export async function render(view, { id } = {}) {
       board.setMarks(m ? [{ square: m.to, kind: 'bad' }] : []);
       board.setArrows([...(m ? [{ from: m.from, to: m.to, color: 'red' }] : []), { from: good.from, to: good.to, color: 'green' }]);
       flash('bad');
-      bip(store, false);
+      retour('bad');
       card.replaceChildren(
         h('p', h('b', m ? 'Pas ce coup. ' : 'Le coup était '), m ? ['Le bon coup : ', h('b', moveFr(good)), '.'] : h('b', moveFr(good))),
         h('p', exp.card.explication),

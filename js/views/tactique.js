@@ -2,7 +2,7 @@
 // Je joue mes coups, l'adversaire répond tout seul. Un autre coup aussi gagnant est accepté
 // (vérifié par Stockfish dans le navigateur). Après une erreur : un indice, puis la solution.
 
-import { Board } from '../board.js';
+import { Board } from '../board-cg.js';
 import { h, toast } from '../dom.js';
 import { engineReady, evaluate, scoreOf } from '../engine.js';
 import { moveFr } from '../francais.js';

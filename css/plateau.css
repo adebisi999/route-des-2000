@@ -1,0 +1,57 @@
+/* Généré par scripts/pieces-css.mjs : ne pas modifier à la main. */
+
+/* Pièces */
+html[data-pieces='cburnett'] piece.white.king { background-image: url('../icons/pieces/cburnett/wK.svg'); }
+html[data-pieces='cburnett'] piece.white.queen { background-image: url('../icons/pieces/cburnett/wQ.svg'); }
+html[data-pieces='cburnett'] piece.white.rook { background-image: url('../icons/pieces/cburnett/wR.svg'); }
+html[data-pieces='cburnett'] piece.white.bishop { background-image: url('../icons/pieces/cburnett/wB.svg'); }
+html[data-pieces='cburnett'] piece.white.knight { background-image: url('../icons/pieces/cburnett/wN.svg'); }
+html[data-pieces='cburnett'] piece.white.pawn { background-image: url('../icons/pieces/cburnett/wP.svg'); }
+html[data-pieces='cburnett'] piece.black.king { background-image: url('../icons/pieces/cburnett/bK.svg'); }
+html[data-pieces='cburnett'] piece.black.queen { background-image: url('../icons/pieces/cburnett/bQ.svg'); }
+html[data-pieces='cburnett'] piece.black.rook { background-image: url('../icons/pieces/cburnett/bR.svg'); }
+html[data-pieces='cburnett'] piece.black.bishop { background-image: url('../icons/pieces/cburnett/bB.svg'); }
+html[data-pieces='cburnett'] piece.black.knight { background-image: url('../icons/pieces/cburnett/bN.svg'); }
+html[data-pieces='cburnett'] piece.black.pawn { background-image: url('../icons/pieces/cburnett/bP.svg'); }
+html[data-pieces='merida'] piece.white.king { background-image: url('../icons/pieces/merida/wK.svg'); }
+html[data-pieces='merida'] piece.white.queen { background-image: url('../icons/pieces/merida/wQ.svg'); }
+html[data-pieces='merida'] piece.white.rook { background-image: url('../icons/pieces/merida/wR.svg'); }
+html[data-pieces='merida'] piece.white.bishop { background-image: url('../icons/pieces/merida/wB.svg'); }
+html[data-pieces='merida'] piece.white.knight { background-image: url('../icons/pieces/merida/wN.svg'); }
+html[data-pieces='merida'] piece.white.pawn { background-image: url('../icons/pieces/merida/wP.svg'); }
+html[data-pieces='merida'] piece.black.king { background-image: url('../icons/pieces/merida/bK.svg'); }
+html[data-pieces='merida'] piece.black.queen { background-image: url('../icons/pieces/merida/bQ.svg'); }
+html[data-pieces='merida'] piece.black.rook { background-image: url('../icons/pieces/merida/bR.svg'); }
+html[data-pieces='merida'] piece.black.bishop { background-image: url('../icons/pieces/merida/bB.svg'); }
+html[data-pieces='merida'] piece.black.knight { background-image: url('../icons/pieces/merida/bN.svg'); }
+html[data-pieces='merida'] piece.black.pawn { background-image: url('../icons/pieces/merida/bP.svg'); }
+html[data-pieces='chessnut'] piece.white.king { background-image: url('../icons/pieces/chessnut/wK.svg'); }
+html[data-pieces='chessnut'] piece.white.queen { background-image: url('../icons/pieces/chessnut/wQ.svg'); }
+html[data-pieces='chessnut'] piece.white.rook { background-image: url('../icons/pieces/chessnut/wR.svg'); }
+html[data-pieces='chessnut'] piece.white.bishop { background-image: url('../icons/pieces/chessnut/wB.svg'); }
+html[data-pieces='chessnut'] piece.white.knight { background-image: url('../icons/pieces/chessnut/wN.svg'); }
+html[data-pieces='chessnut'] piece.white.pawn { background-image: url('../icons/pieces/chessnut/wP.svg'); }
+html[data-pieces='chessnut'] piece.black.king { background-image: url('../icons/pieces/chessnut/bK.svg'); }
+html[data-pieces='chessnut'] piece.black.queen { background-image: url('../icons/pieces/chessnut/bQ.svg'); }
+html[data-pieces='chessnut'] piece.black.rook { background-image: url('../icons/pieces/chessnut/bR.svg'); }
+html[data-pieces='chessnut'] piece.black.bishop { background-image: url('../icons/pieces/chessnut/bB.svg'); }
+html[data-pieces='chessnut'] piece.black.knight { background-image: url('../icons/pieces/chessnut/bN.svg'); }
+html[data-pieces='chessnut'] piece.black.pawn { background-image: url('../icons/pieces/chessnut/bP.svg'); }
+html[data-pieces='rhosgfx'] piece.white.king { background-image: url('../icons/pieces/rhosgfx/wK.svg'); }
+html[data-pieces='rhosgfx'] piece.white.queen { background-image: url('../icons/pieces/rhosgfx/wQ.svg'); }
+html[data-pieces='rhosgfx'] piece.white.rook { background-image: url('../icons/pieces/rhosgfx/wR.svg'); }
+html[data-pieces='rhosgfx'] piece.white.bishop { background-image: url('../icons/pieces/rhosgfx/wB.svg'); }
+html[data-pieces='rhosgfx'] piece.white.knight { background-image: url('../icons/pieces/rhosgfx/wN.svg'); }
+html[data-pieces='rhosgfx'] piece.white.pawn { background-image: url('../icons/pieces/rhosgfx/wP.svg'); }
+html[data-pieces='rhosgfx'] piece.black.king { background-image: url('../icons/pieces/rhosgfx/bK.svg'); }
+html[data-pieces='rhosgfx'] piece.black.queen { background-image: url('../icons/pieces/rhosgfx/bQ.svg'); }
+html[data-pieces='rhosgfx'] piece.black.rook { background-image: url('../icons/pieces/rhosgfx/bR.svg'); }
+html[data-pieces='rhosgfx'] piece.black.bishop { background-image: url('../icons/pieces/rhosgfx/bB.svg'); }
+html[data-pieces='rhosgfx'] piece.black.knight { background-image: url('../icons/pieces/rhosgfx/bN.svg'); }
+html[data-pieces='rhosgfx'] piece.black.pawn { background-image: url('../icons/pieces/rhosgfx/bP.svg'); }
+
+/* Plateaux */
+html[data-board='foret'] { --sq-light: #eeeed2; --sq-dark: #769656; }
+html[data-board='bois'] { --sq-light: #f0d9b5; --sq-dark: #b58863; }
+html[data-board='nuit'] { --sq-light: #c9d3e3; --sq-dark: #4a6a94; }
+html[data-board='rose'] { --sq-light: #f6e3e8; --sq-dark: #d98ba3; }

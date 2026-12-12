@@ -116,3 +116,18 @@ test('aucun chemin absolu (commençant par « / ») dans le code publié', () =>
   }
   assert.deepEqual(bad, []);
 });
+
+test('échiquier Chessground : jeux de pièces complets, licences et crédits', () => {
+  const css = read('css/plateau.css');
+  const credits = read('CREDITS.md');
+  assert.match(read('LICENSE'), /GNU GENERAL PUBLIC LICENSE/);
+  for (const set of ['cburnett', 'merida', 'chessnut', 'rhosgfx']) {
+    for (const p of ['wK', 'wQ', 'wR', 'wB', 'wN', 'wP', 'bK', 'bQ', 'bR', 'bB', 'bN', 'bP'])
+      assert.ok(existsSync(join(ROOT, `icons/pieces/${set}/${p}.svg`)), `pièce manquante : ${set}/${p}`);
+    assert.ok(css.includes(`data-pieces='${set}'`), `${set} absent de plateau.css`);
+    assert.ok(credits.includes(set), `${set} absent de CREDITS.md`);
+  }
+  for (const b of ['foret', 'bois', 'nuit', 'rose']) assert.ok(css.includes(`data-board='${b}'`));
+  assert.ok(!credits.includes('| oui |') || !/staunty[^\n]*\| oui/.test(credits), 'staunty (NC) ne doit pas être gardé');
+  assert.ok(!existsSync(join(ROOT, 'icons/pieces/staunty')), 'jeu non compatible GPL présent');
+});
